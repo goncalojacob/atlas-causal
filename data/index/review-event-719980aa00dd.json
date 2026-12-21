@@ -12534,10 +12534,7 @@
       "origin": {
         "tool": "wikidata"
       },
-      "parent": [
-        "english-wars-scandinavia",
-        "gunboat-war"
-      ],
+      "parent": "gunboat-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -12546,7 +12543,7 @@
         ],
         "status": "draft"
       },
-      "revised": null,
+      "revised": "2026-12-21",
       "status": "active",
       "title": "Action of 2 March 1808"
     },
