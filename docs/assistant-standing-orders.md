@@ -708,9 +708,22 @@ direction from the start dates, and the first readers did not catch it. The
 32 are retracted. Since then the readers always name the cause blind, and a
 link stands only where both name its own start.
 
+The second round read all 7,535 articles in the cache with `--between`
+(`node --max-old-space-size=8500`, since the default heap ran out). It sent
+6,161 sentences that no reader had seen to the readers: those that name a
+third event, those that pair two linked events, and those with only a wider
+causal word. Both readers named the same cause and type for 691. 187 of
+those were dropped because the cause they named starts after the effect.
+460 links went to the writers and 448 were written. The atlas went from
+1,447 to 1,950 active links in the day. A sample of fifteen read by the
+assistant had one or two weak links, where the sentence names a policy
+rather than a cause.
+
 **Mistakes the check caught.** Pull request #92 failed three tests at first:
 the writer's recache had moved two lead caches off their most cited
-revision, six events kept a parent that a new filing already contained, and
+revision (it did so again in the second round; `checkin.sh` now runs
+`tools/cache-evidence.mjs --fill` over the whole corpus, which puts each
+lead back), six events kept a parent that a new filing already contained, and
 `CLAUDE.md` did not name the new module. All three are fixed, and
 `checkin.sh` and `land.sh` now catch the first two kinds.
 
