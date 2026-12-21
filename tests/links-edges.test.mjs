@@ -370,3 +370,18 @@ test('the writer accepts a third event only when the edge lists every one it fin
   const after = 'After the Peace Treaty, the Great War gave way to the Spring Revolt in the city.';
   assert.equal(ask({ ...edge, quote: after, thirdEvents: ['treaty'] }).ok, false);
 });
+
+test('with between, two events a sentence links may be the ends, though neither is the article', () => {
+  const two = `<p>The ${link('Spring Revolt')} was caused by the ${link('Winter Famine')} in the north of the country.</p>`;
+  const plain = buildCandidates({ articles: [{ ...article, html: two }], qidOfTitle: qids, atlas, third: true });
+  assert.ok(!plain.candidates.some((c) => c.between));
+  const { candidates } = buildCandidates({ articles: [{ ...article, html: two }], qidOfTitle: qids, atlas, third: true, between: true });
+  const pair = candidates.find((c) => c.between);
+  assert.deepEqual([pair.from, pair.to], ['revolt', 'famine']);
+  assert.equal(pair.article, 'Great War');
+  // The article's own event is not named in the sentence, so it is not a third event.
+  assert.deepEqual(pair.thirds, []);
+  const queue = buildQueue({ candidates: [pair], judgments: { [pair.key]: { accept: true, type: 'caused' } }, atlas, date: '2026-12-21', planned: '2026-12-21T10:00Z' });
+  assert.equal(queue.queue.items[0].existing, 'revolt');
+  assert.deepEqual(checkQueue('q.json', queue.queue, { regions: [{ id: 'europe' }] }), []);
+});

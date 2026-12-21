@@ -2,7 +2,7 @@
 // Causal links between events the atlas holds. Part 2 of the links plan, M105.
 //
 //   node tools/links/edges.mjs candidates --out <file> [--limit 50] [--data data]
-//        [--cache /tmp/oc-m105-cache] [--budget 3000] [--wikidata-articles 25] [--third] [--json]
+//        [--cache /tmp/oc-m105-cache] [--budget 3000] [--wikidata-articles 25] [--third] [--between] [--json]
 //   node tools/links/edges.mjs queue --candidates <file> --judgments <file> --out <queue.json>
 //        [--date YYYY-MM-DD] [--data data] [--used <queue-or-log.json>]...
 //
@@ -429,7 +429,7 @@ const bump = (counts, key, n = 1) => { counts[key] = (counts[key] ?? 0) + n; };
 // article it is and `only` (optional) is a set of record ids: the sentence
 // must be about one of those. `qidOfTitle` maps a linked title to a Wikidata
 // id. `wikidataTags` maps an unordered pair to `[{ property, from, to }]`.
-export function buildCandidates({ articles, qidOfTitle, atlas, wikidataTags = new Map(), third = false }) {
+export function buildCandidates({ articles, qidOfTitle, atlas, wikidataTags = new Map(), third = false, between = false }) {
   const { events, byId } = atlas;
   const heldByQid = new Map(events.filter((r) => qidOf(r)).map((r) => [qidOf(r), r]));
   const index = nameIndex(events);
@@ -480,7 +480,20 @@ export function buildCandidates({ articles, qidOfTitle, atlas, wikidataTags = ne
           ...row.others.filter((id) => id !== other),
           ...thirdEvents(row.s.sentence, index, ends).map((r) => r.id),
         ])].filter((id) => !ends.includes(id)).sort();
-        afterThird.push({ ...row, others: [other], thirds });
+        afterThird.push({ ...row, owner: row.article.owner, others: [other], thirds });
+      }
+      // With `between`, two events the sentence links may be the two ends
+      // themselves, and the article's own event is then one of the others.
+      if (!between) continue;
+      for (const [i, a] of row.others.entries()) {
+        for (const b of row.others.slice(i + 1)) {
+          const ends = [a, b];
+          const thirds = [...new Set([
+            ...row.others.filter((id) => !ends.includes(id)),
+            ...thirdEvents(row.s.sentence, index, ends).map((r) => r.id),
+          ])].filter((id) => !ends.includes(id)).sort();
+          afterThird.push({ ...row, owner: a, others: [b], thirds, between: true });
+        }
       }
     }
     counts.thirdEvent = afterThird.filter((row) => row.thirds.length).length;
@@ -488,7 +501,7 @@ export function buildCandidates({ articles, qidOfTitle, atlas, wikidataTags = ne
     afterThird = usable.filter((row) => {
       if (row.others.length !== 1) return false;
       return thirdEvents(row.s.sentence, index, [row.article.owner, row.others[0]]).length === 0;
-    });
+    }).map((row) => ({ ...row, owner: row.article.owner }));
     counts.thirdEvent = usable.length - afterThird.length;
   }
   funnel.afterThirdEvent = afterThird.length;
@@ -502,14 +515,14 @@ export function buildCandidates({ articles, qidOfTitle, atlas, wikidataTags = ne
   const directed = [];
   for (const row of afterChronology) {
     const other = row.others[0];
-    const directions = directionsFor(row.article.owner, other, whenOf);
+    const directions = directionsFor(row.owner, other, whenOf);
     if (directions.length) directed.push({ ...row, other, directions });
   }
   counts.arrow = afterChronology.length - directed.length;
   funnel.afterArrow = directed.length;
 
   // Step 5: a pair that an active edge of any type already joins.
-  const fresh = directed.filter((row) => !joined.has(unordered(row.article.owner, row.other)));
+  const fresh = directed.filter((row) => !joined.has(unordered(row.owner, row.other)));
   counts.pairDedupe = directed.length - fresh.length;
   funnel.afterPairDedupe = fresh.length;
 
@@ -522,7 +535,7 @@ export function buildCandidates({ articles, qidOfTitle, atlas, wikidataTags = ne
     const [from, to] = free[0];
     graph.set(from, [...(graph.get(from) ?? []), to]);
     const quote = row.s.sentence;
-    const subject = row.article.owner;
+    const subject = row.owner;
     const tags = wikidataTags.get(unordered(subject, row.other)) ?? [];
     if (tags.length) counts.tagged += 1;
     const marker = hasMarker(quote);
@@ -542,6 +555,7 @@ export function buildCandidates({ articles, qidOfTitle, atlas, wikidataTags = ne
       namesSubject: mentions(quote, byId.get(subject)?.title ?? ''),
       wikidata: tags.map((t) => t.property),
       thirds: row.thirds ?? [],
+      ...(row.between ? { between: true } : {}),
     });
   }
   funnel.afterCycle = candidates.length;
@@ -575,7 +589,7 @@ export async function run({
   dataDir = path.join(ROOT, 'data'), cacheDir = DEFAULT_CACHE, limit = DEFAULT_LIMIT, budget = DEFAULT_BUDGET,
   wikidataArticles = DEFAULT_WIKIDATA_ARTICLES, maxlag = MAXLAG,
   wikipedia = createWikipediaFetcher({ budget }), wikidata = createWikidataFetcher({ budget: 200 }),
-  log = () => {}, third = false,
+  log = () => {}, third = false, between = false,
 } = {}) {
   const atlas = await loadAtlas(dataDir);
   const subjects = chooseSubjects(atlas.events, limit);
@@ -598,7 +612,7 @@ export async function run({
     return resolveTitles(titles, { fetcher: wikipedia, cacheDir });
   };
   let qidOfTitle = await collect(articles);
-  let built = buildCandidates({ articles, qidOfTitle, atlas, wikidataTags: tags, third });
+  let built = buildCandidates({ articles, qidOfTitle, atlas, wikidataTags: tags, third: third || between, between });
 
   const subjectIds = new Set(subjects.map((r) => r.id));
   const covered = new Set(built.candidates.map((c) => unordered(c.subject, c.other)));
@@ -620,7 +634,7 @@ export async function run({
   if (extra.length) {
     const more = await collect(extra);
     qidOfTitle = new Map([...qidOfTitle, ...more]);
-    built = buildCandidates({ articles: [...articles, ...extra], qidOfTitle, atlas, wikidataTags: tags, third });
+    built = buildCandidates({ articles: [...articles, ...extra], qidOfTitle, atlas, wikidataTags: tags, third: third || between, between });
   }
   const bySubject = new Map(subjects.map((r, i) => [r.id, i]));
   built.candidates.sort((a, b) => (bySubject.get(a.subject) ?? 1e9) - (bySubject.get(b.subject) ?? 1e9));
@@ -732,7 +746,7 @@ export function buildQueue({ candidates, judgments, atlas, date, planned, used =
 // --- the command line -------------------------------------------------------
 
 export const USAGE = 'usage: node tools/links/edges.mjs candidates --out <file> [--limit 50] [--data <dir>] [--cache <dir>]'
-  + ' [--budget 3000] [--wikidata-articles 25] [--maxlag 5] [--third] [--json]\n'
+  + ' [--budget 3000] [--wikidata-articles 25] [--maxlag 5] [--third] [--between] [--json]\n'
   + '       node tools/links/edges.mjs queue --candidates <file> --judgments <file> --out <queue.json>'
   + ' [--date YYYY-MM-DD] [--data <dir>] [--used <queue-or-log.json>]...';
 
@@ -763,6 +777,7 @@ export async function main(argv) {
     else if (arg === '--used') used.push(path.resolve(rest[++i]));
     else if (arg === '--json') asJson = true;
     else if (arg === '--third') opts.third = true;
+    else if (arg === '--between') opts.between = true;
     else { console.error(`unknown argument ${arg}\n${USAGE}`); return 2; }
   }
   if (command === 'candidates') {
