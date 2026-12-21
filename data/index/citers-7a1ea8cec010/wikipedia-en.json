@@ -1886,18 +1886,6 @@
     },
     {
       "dissent": false,
-      "id": "american-civil-war--world-war-i--caused",
-      "kind": "edge",
-      "locator": "\"American Civil War\", revision 1379354095"
-    },
-    {
-      "dissent": false,
-      "id": "american-revolution--gordon-riots--caused",
-      "kind": "edge",
-      "locator": "\"American Revolution\", revision 1378206757"
-    },
-    {
-      "dissent": false,
       "id": "american-revolution--whiskey-rebellion--inspired",
       "kind": "edge",
       "locator": "\"Whiskey Rebellion\", revision 1377157978"
@@ -2114,12 +2102,6 @@
     },
     {
       "dissent": false,
-      "id": "arab-spring--libyan-civil-war--inspired",
-      "kind": "edge",
-      "locator": "\"Libyan civil war (2011)\", revision 1374512354"
-    },
-    {
-      "dissent": false,
       "id": "armenian-genocide--battle-of-musa-dagh--reacted-to",
       "kind": "edge",
       "locator": "\"Musa Dagh\", revision 1370628972, § lead"
@@ -2273,12 +2255,6 @@
       "id": "baring-crisis--panic-of-1893--precondition-of",
       "kind": "edge",
       "locator": "\"Panic of 1893\", revision 1374530409, § Causes"
-    },
-    {
-      "dissent": false,
-      "id": "baroque--romanticism--inspired",
-      "kind": "edge",
-      "locator": "\"Baroque\", revision 1382386305"
     },
     {
       "dissent": false,
@@ -2678,12 +2654,6 @@
     },
     {
       "dissent": false,
-      "id": "battle-of-copenhagen-1801--treaty-of-amiens--caused",
-      "kind": "edge",
-      "locator": "\"Treaty of Amiens\", revision 1369821972"
-    },
-    {
-      "dissent": false,
       "id": "battle-of-cowpens--battle-of-guilford-court-house--caused",
       "kind": "edge",
       "locator": "\"Battle of Cowpens\", revision 1376280446"
@@ -3014,12 +2984,6 @@
     },
     {
       "dissent": false,
-      "id": "battle-of-kursk--allied-invasion-of-sicily--caused",
-      "kind": "edge",
-      "locator": "\"Battle of Kursk\", revision 1373344662"
-    },
-    {
-      "dissent": false,
       "id": "battle-of-la-guaira--battle-of-puerto-cabello--precondition-of",
       "kind": "edge",
       "locator": "\"Battle of La Guaira\", revision 1370446747"
@@ -3197,12 +3161,6 @@
       "id": "battle-of-modder-river--battle-of-magersfontein--precondition-of",
       "kind": "edge",
       "locator": "\"Battle of Modder River\", revision 1370450027, § Aftermath"
-    },
-    {
-      "dissent": false,
-      "id": "battle-of-mogadishu-1993--1994-genocide-against-tutsi--caused",
-      "kind": "edge",
-      "locator": "\"Rwandan genocide\", revision 1376069741"
     },
     {
       "dissent": false,
@@ -3692,12 +3650,6 @@
     },
     {
       "dissent": false,
-      "id": "battle-of-the-atlantic--eastern-front--caused",
-      "kind": "edge",
-      "locator": "\"Eastern Front (World War II)\", revision 1373107377"
-    },
-    {
-      "dissent": false,
       "id": "battle-of-the-bay-of-velez--battle-of-taza-1553--enabled",
       "kind": "edge",
       "locator": "\"Battle of Taza (1553)\", revision 1370590714"
@@ -3926,12 +3878,6 @@
     },
     {
       "dissent": false,
-      "id": "battle-of-varna--fall-of-constantinople--caused",
-      "kind": "edge",
-      "locator": "\"Fall of Constantinople\", revision 1380471388"
-    },
-    {
-      "dissent": false,
       "id": "battle-of-vienna--september-11-attacks--inspired",
       "kind": "edge",
       "locator": "\"Battle of Vienna\", revision 1379748814"
@@ -3965,12 +3911,6 @@
       "id": "battle-of-wartenburg--battle-of-leipzig--enabled",
       "kind": "edge",
       "locator": "\"Battle of Wartenburg\", revision 1370276737"
-    },
-    {
-      "dissent": false,
-      "id": "battle-of-waterloo--battle-of-wavre--caused",
-      "kind": "edge",
-      "locator": "\"Battle of Waterloo\", revision 1380652941"
     },
     {
       "dissent": false,
@@ -4025,12 +3965,6 @@
       "id": "battle-of-zusmarshausen--battle-of-prague-1648--enabled",
       "kind": "edge",
       "locator": "\"Battle of Zusmarshausen\", revision 1370597065, § Aftermath"
-    },
-    {
-      "dissent": false,
-      "id": "battles-of-lexington-and-concord--american-revolution--caused",
-      "kind": "edge",
-      "locator": "\"American Revolution\", revision 1378206757"
     },
     {
       "dissent": false,
@@ -4820,12 +4754,6 @@
     },
     {
       "dissent": false,
-      "id": "counter-reformation--age-of-enlightenment--reacted-to",
-      "kind": "edge",
-      "locator": "\"Age of Enlightenment\", revision 1379866058"
-    },
-    {
-      "dissent": false,
       "id": "coup-28-may-1926--ditadura-nacional-1926-1933--caused",
       "kind": "edge",
       "locator": "\"Ditadura Nacional\", revision 1365513062, § lead"
@@ -5027,12 +4955,6 @@
       "id": "declaration-by-united-nations--charter-of-the-united-nations--precondition-of",
       "kind": "edge",
       "locator": "\"Declaration by United Nations\", revision 1369044189, § lead"
-    },
-    {
-      "dissent": false,
-      "id": "decolonisation-of-asia--world-war-ii--caused",
-      "kind": "edge",
-      "locator": "\"World War II\", revision 1372726772"
     },
     {
       "dissent": false,
@@ -5270,12 +5192,6 @@
     },
     {
       "dissent": false,
-      "id": "empire-of-brazil-1822-1889--revolutions-of-1848--caused",
-      "kind": "edge",
-      "locator": "\"Revolutions of 1848\", revision 1379173550"
-    },
-    {
-      "dissent": false,
       "id": "english-settlement-of-barbados-1627--the-atlantic-slave-trade-to-the-caribbean--precondition-of",
       "kind": "edge",
       "locator": "\"History of Barbados\", revision 1368569649"
@@ -5375,12 +5291,6 @@
       "id": "euromaidan--russo-ukrainian-war--caused",
       "kind": "edge",
       "locator": "\"Russo-Ukrainian war\", revision 1372896482"
-    },
-    {
-      "dissent": false,
-      "id": "european-colonization-of-the-americas--french-colonization-of-the-americas--caused",
-      "kind": "edge",
-      "locator": "\"European colonization of the Americas\", revision 1378300694"
     },
     {
       "dissent": false,
@@ -6218,12 +6128,6 @@
     },
     {
       "dissent": false,
-      "id": "greek-war-of-independence--greek-civil-wars-of-1823-1825--caused",
-      "kind": "edge",
-      "locator": "\"Greek War of Independence\", revision 1379883159"
-    },
-    {
-      "dissent": false,
       "id": "guinea-bissau-war-of-independence--carnation-revolution-1974--caused",
       "kind": "edge",
       "locator": "\"Guinea-Bissau War of Independence\", revision 1372113350, \"Carnation Revolution and independence\""
@@ -6950,12 +6854,6 @@
     },
     {
       "dissent": false,
-      "id": "lebanese-civil-war--iranian-revolution--inspired",
-      "kind": "edge",
-      "locator": "\"Lebanese Civil War\", revision 1370626682"
-    },
-    {
-      "dissent": false,
       "id": "lebanese-civil-war--taif-agreement--caused",
       "kind": "edge",
       "locator": "\"Taif Agreement\", revision 1369818876, lead"
@@ -7028,12 +6926,6 @@
     },
     {
       "dissent": false,
-      "id": "long-march--great-leap-forward--inspired",
-      "kind": "edge",
-      "locator": "\"Great Leap Forward\", revision 1379962036"
-    },
-    {
-      "dissent": false,
       "id": "long-turkish-war--ottoman-safavid-war-1603-1612--enabled",
       "kind": "edge",
       "locator": "\"Ottoman–Safavid war (1603–1612)\", revision 1382224417"
@@ -7097,18 +6989,6 @@
       "id": "mali-war--2020-malian-coup-d-etat--caused",
       "kind": "edge",
       "locator": "\"2020 Malian coup d'état\", revision 1370424404, § Background"
-    },
-    {
-      "dissent": false,
-      "id": "manhattan-project--attack-on-pearl-harbor--reacted-to",
-      "kind": "edge",
-      "locator": "\"Manhattan Project\", revision 1376923826"
-    },
-    {
-      "dissent": false,
-      "id": "manhattan-project--cold-war--caused",
-      "kind": "edge",
-      "locator": "\"Cold War\", revision 1379050893"
     },
     {
       "dissent": false,
@@ -7391,12 +7271,6 @@
       "id": "new-york-and-new-jersey-campaign--battle-of-trenton--caused",
       "kind": "edge",
       "locator": "\"New York and New Jersey campaign\", revision 1370629551"
-    },
-    {
-      "dissent": false,
-      "id": "nine-years-war--war-of-the-spanish-succession--caused",
-      "kind": "edge",
-      "locator": "\"Nine Years' War\", revision 1378306590"
     },
     {
       "dissent": false,
@@ -7889,12 +7763,6 @@
       "id": "philippeville-massacre--battle-of-algiers-1956-1957--precondition-of",
       "kind": "edge",
       "locator": "\"Battle of Algiers (1956–1957)\", revision 1374865618, § Background"
-    },
-    {
-      "dissent": false,
-      "id": "philippine-american-war--boxer-rebellion--enabled",
-      "kind": "edge",
-      "locator": "\"Boxer Rebellion\", revision 1372943833"
     },
     {
       "dissent": false,
@@ -8432,12 +8300,6 @@
     },
     {
       "dissent": false,
-      "id": "sack-of-delhi-1757--battle-of-plassey--enabled",
-      "kind": "edge",
-      "locator": "\"Battle of Plassey\", revision 1370586228"
-    },
-    {
-      "dissent": false,
       "id": "sacking-of-lawrence--pottawatomie-massacre--reacted-to",
       "kind": "edge",
       "locator": "\"Pottawatomie massacre\", revision 1374859516"
@@ -8507,12 +8369,6 @@
       "id": "scramble-for-africa--world-war-i--precondition-of",
       "kind": "edge",
       "locator": "\"Scramble for Africa\", revision 1373841219"
-    },
-    {
-      "dissent": false,
-      "id": "second-anglo-dutch-war--great-fire-of-london--caused",
-      "kind": "edge",
-      "locator": "\"Great Fire of London\", revision 1376270657"
     },
     {
       "dissent": false,
@@ -8642,12 +8498,6 @@
     },
     {
       "dissent": false,
-      "id": "second-schleswig-war--world-war-i--caused",
-      "kind": "edge",
-      "locator": "\"Second Schleswig War\", revision 1376567600"
-    },
-    {
-      "dissent": false,
       "id": "second-sino-japanese-war--chinese-civil-war--precondition-of",
       "kind": "edge",
       "locator": "\"Chinese Civil War\", revision 1372330605"
@@ -8723,18 +8573,6 @@
       "id": "seven-years-war--battle-of-plassey--caused",
       "kind": "edge",
       "locator": "\"Battle of Plassey\", revision 1370586228"
-    },
-    {
-      "dissent": false,
-      "id": "seven-years-war--french-revolutionary-wars--caused",
-      "kind": "edge",
-      "locator": "\"French Revolutionary Wars\", revision 1373816386"
-    },
-    {
-      "dissent": false,
-      "id": "seven-years-war--treaty-of-paris-1763--caused",
-      "kind": "edge",
-      "locator": "\"Seven Years' War\", revision 1380112554"
     },
     {
       "dissent": false,
@@ -9284,12 +9122,6 @@
     },
     {
       "dissent": false,
-      "id": "sino-indian-war--india-pakistan-war-of-1971--caused",
-      "kind": "edge",
-      "locator": "\"Sino-Indian War\", revision 1374100162"
-    },
-    {
-      "dissent": false,
       "id": "sino-indian-war--indo-pakistani-war-of-1965--enabled",
       "kind": "edge",
       "locator": "\"India–Pakistan war of 1965\", revision 1371230624, § Background"
@@ -9305,12 +9137,6 @@
       "id": "sino-vietnamese-war--soviet-afghan-war--enabled",
       "kind": "edge",
       "locator": "\"Soviet–Afghan War\", revision 1375699993"
-    },
-    {
-      "dissent": false,
-      "id": "six-day-war--first-intifada--caused",
-      "kind": "edge",
-      "locator": "\"First Intifada\", revision 1378812902"
     },
     {
       "dissent": false,
@@ -10352,18 +10178,6 @@
     },
     {
       "dissent": false,
-      "id": "thirty-years-war--1629-1631-italian-plague--caused",
-      "kind": "edge",
-      "locator": "\"Thirty Years' War\", revision 1376022805"
-    },
-    {
-      "dissent": false,
-      "id": "thirty-years-war--age-of-enlightenment--reacted-to",
-      "kind": "edge",
-      "locator": "\"Age of Enlightenment\", revision 1379866058"
-    },
-    {
-      "dissent": false,
       "id": "thirty-years-war--portuguese-restoration-war--enabled",
       "kind": "edge",
       "locator": "\"Restoration War\", revision 1370704737"
@@ -11097,12 +10911,6 @@
     {
       "dissent": false,
       "id": "war-of-jenkins-ear--war-of-the-austrian-succession--enabled",
-      "kind": "edge",
-      "locator": "\"War of the Austrian Succession\", revision 1375907167"
-    },
-    {
-      "dissent": false,
-      "id": "war-of-the-austrian-succession--seven-years-war--caused",
       "kind": "edge",
       "locator": "\"War of the Austrian Succession\", revision 1375907167"
     },

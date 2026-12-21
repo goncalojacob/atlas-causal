@@ -1,28 +1,20 @@
 {
-  "from": 1700,
+  "from": 2000,
   "kind": "edge",
   "records": {
-    "1770-1772-russian-plague--moscow-plague-riot-of-1771--caused": {
+    "2001-portuguese-local-elections--2002-portuguese-legislative-election--caused": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "action-of-6-july-1746--battle-of-madras--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
+          "on": "2026-09-04"
         },
         {
           "fields": [
-            "sources"
+            "origin",
+            "review"
           ],
-          "on": "2026-09-29"
+          "on": "2026-09-04"
         },
         {
           "fields": [
@@ -32,12 +24,19 @@
         }
       ]
     },
-    "action-of-9-february-1799-south-africa--battle-of-port-louis--precondition-of": {
+    "2002-portuguese-legislative-election--2005-portuguese-legislative-election--caused": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-29"
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-04"
         },
         {
           "fields": [
@@ -47,67 +46,7 @@
         }
       ]
     },
-    "age-of-enlightenment--french-revolution--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "age-of-enlightenment--romanticism--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "american-revolution--gordon-riots--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "american-revolution--whiskey-rebellion--inspired": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "american-revolutionary-war--american-algerian-war--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "american-revolutionary-war--british-intervention-in-spanish-american-independence--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-10-01"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "american-revolutionary-war--french-revolution--inspired": {
+    "2003-invasion-of-iraq--iraqi-insurgency--enabled": {
       "from": "git",
       "versions": [
         {
@@ -122,12 +61,19 @@
         }
       ]
     },
-    "american-revolutionary-war--inconfidencia-mineira--inspired": {
+    "2005-portuguese-legislative-election--2007-portuguese-abortion-referendum--caused": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-23"
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-04"
         },
         {
           "fields": [
@@ -137,21 +83,12 @@
         }
       ]
     },
-    "american-revolutionary-war--northwest-indian-war--caused": {
+    "2005-portuguese-legislative-election--2009-portuguese-legislative-election--precondition-of": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "american-revolutionary-war--treaty-of-paris-1783--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-23"
+          "on": "2026-09-21"
         },
         {
           "fields": [
@@ -161,1033 +98,7 @@
         }
       ]
     },
-    "anglo-french-war-1778-1783--battle-of-fort-royal--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "anglo-french-war-1778-1783--estates-general-of-1789--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "anglo-french-war-1778-1783--french-revolution--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "anglo-french-war-1778-1783--invasion-of-dominica-1778--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "anglo-french-war-1778-1783--spain-and-the-american-revolutionary-war--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "bali-strait-incident--battle-of-port-louis--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "bali-strait-incident--macau-incident-1799--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "bali-strait-incident--raid-on-manila--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-bennington--battles-of-saratoga--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-bunker-hill--new-york-and-new-jersey-campaign--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-buxar--treaty-of-allahabad--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "battle-of-camden--battle-of-cowpens--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-cartagena-de-indias--invasion-of-cuba-1741--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-24"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-cowpens--battle-of-guilford-court-house--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-fontenoy--battle-of-melle--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-fort-charlotte--siege-of-pensacola--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-fort-washington--battle-of-trenton--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-grand-turk--treaty-of-paris-1783--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        }
-      ]
-    },
-    "battle-of-guilford-court-house--siege-of-yorktown--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-harlem-heights--battle-of-white-plains--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-ile-ronde--bali-strait-incident--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        }
-      ]
-    },
-    "battle-of-kozludzha--treaty-of-kucuk-kaynarca--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "battle-of-krtsanisi--persian-expedition-of-1796--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "battle-of-la-guaira--battle-of-puerto-cabello--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-24"
-        }
-      ]
-    },
-    "battle-of-lauffeld--siege-of-maastricht-1748--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-long-island--battle-of-harlem-heights--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-long-island--battle-of-trenton--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-madras--battle-of-adyar--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-10-01"
-        }
-      ]
-    },
-    "battle-of-madras--siege-of-cuddalore-1748--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-10-01"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-malplaquet--peace-of-utrecht--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "battle-of-manila-1762--british-occupation-of-manila--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "battle-of-melle--fall-of-ghent--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        }
-      ]
-    },
-    "battle-of-mollwitz--siege-of-brieg--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-negapatam-1782--battle-of-trincomalee--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-pfaffenhofen--treaty-of-fussen--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-pillpinto--siege-of-cusco-1781--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-24"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-poltava--siege-of-viborg-1710--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "battle-of-porto-bello-1739--battle-of-cartagena-de-indias--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-24"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-providien--battle-of-negapatam-1782--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-sadras--battle-of-providien--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-samarra-1733--mohammad-khan-baluch-s-rebellion--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "battle-of-sangarara--siege-of-cusco-1781--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-24"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-santiago-de-cuba-1748--battle-of-havana-1748--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-24"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-saylla--siege-of-cusco-1781--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-24"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-shubra-khit--battle-of-the-pyramids--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-st-lucia--capture-of-st-lucia--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-the-assunpink-creek--battle-of-princeton--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-the-chesapeake--siege-of-yorktown--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-the-nile--revolt-of-cairo--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-the-pyramids--revolt-of-cairo--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-the-saintes--battle-of-the-mona-passage--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-trenton--battle-of-the-assunpink-creek--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-trincomalee--battle-of-cuddalore-1783--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-white-plains--battle-of-fort-washington--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-white-plains--battle-of-trenton--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battle-of-winterthur--first-battle-of-zurich--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "battles-of-lexington-and-concord--american-revolution--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "battles-of-lexington-and-concord--siege-of-boston--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "battles-of-saratoga--anglo-french-war-1778-1783--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "boston-massacre--american-revolutionary-war--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "brabant-revolution--belgian-revolution--inspired": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "capture-of-alexandria-1798--battle-of-shubra-khit--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "capture-of-alexandria-1798--battle-of-the-nile--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "capture-of-ayaviri--siege-of-cusco-1781--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-24"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "capture-of-cayo-cocina--battle-of-roatan--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-10-01"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "capture-of-demerara-and-essequibo--treaty-of-paris-1783--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-10-02"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "capture-of-fort-bute--battle-of-baton-rouge-1779--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "capture-of-grenada-1779--battle-of-grenada--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "capture-of-st-lucia--battle-of-martinique-1779--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-10-01"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "christmas-flood-of-1717--appeal-war--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "civil-constitution-of-the-clergy--war-in-the-vendee--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "eden-agreement--french-revolution--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "execution-of-louis-xvi--insurrection-of-31-may-2-june-1793--reacted-to": {
+    "2006-hezbollah-cross-border-raid--2006-lebanon-war--caused": {
       "from": "git",
       "versions": [
         {
@@ -1202,25 +113,29 @@
         }
       ]
     },
-    "fall-of-maximilien-robespierre--thermidorian-reaction--caused": {
+    "2009-portuguese-legislative-election--troika-bailout-2011--precondition-of": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "first-cevallos-expedition--first-treaty-of-san-ildefonso--caused": {
-      "from": "git",
-      "versions": [
+          "on": "2026-09-04"
+        },
         {
-          "first": true,
-          "on": "2026-11-03"
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
         }
       ]
     },
-    "flight-to-varennes--champ-de-mars-massacre--precondition-of": {
+    "2011-egyptian-revolution--2011-bahraini-uprising--inspired": {
       "from": "git",
       "versions": [
         {
@@ -1235,36 +150,12 @@
         }
       ]
     },
-    "flight-to-varennes--execution-of-louis-xvi--caused": {
+    "2011-egyptian-revolution--2011-yemeni-revolution--inspired": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "french-and-indian-war--french-revolution--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "french-invasion-of-egypt-and-syria--macau-incident-1799--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-29"
+          "on": "2026-09-21"
         },
         {
           "fields": [
@@ -1274,30 +165,12 @@
         }
       ]
     },
-    "french-invasion-of-egypt-and-syria--nahda--caused": {
+    "2011-egyptian-revolution--2013-egyptian-coup-d-etat--precondition-of": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "french-invasion-of-malta--french-occupation-of-malta--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "french-revolution--action-of-31-july-1793--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
+          "on": "2026-09-21"
         },
         {
           "fields": [
@@ -1307,58 +180,7 @@
         }
       ]
     },
-    "french-revolution--argentine-war-of-independence--inspired": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-10-01"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-10-01"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "french-revolution--battle-of-ile-ronde--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "french-revolution--battle-of-martinique-1794--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "french-revolution--haitian-revolution-1791-1804--inspired": {
+    "2011-military-intervention-in-libya--second-battle-of-benghazi--reacted-to": {
       "from": "git",
       "versions": [
         {
@@ -1373,12 +195,19 @@
         }
       ]
     },
-    "french-revolution--napoleonic-wars--enabled": {
+    "2011-portuguese-legislative-election--2011-portuguese-socialist-party-leadership-election--caused": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-23"
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-04"
         },
         {
           "fields": [
@@ -1388,30 +217,19 @@
         }
       ]
     },
-    "french-revolution--revolutions-of-1848--precondition-of": {
+    "2011-portuguese-legislative-election--troika-programme-ends-2014--enabled": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "french-revolution--romanticism--inspired": {
-      "from": "git",
-      "versions": [
+          "on": "2026-09-04"
+        },
         {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "french-revolution--venezuelan-war-of-independence--inspired": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-04"
         },
         {
           "fields": [
@@ -1421,45 +239,19 @@
         }
       ]
     },
-    "french-revolutionary-wars--reign-of-terror--enabled": {
+    "2011-portuguese-socialist-party-leadership-election--2014-portuguese-socialist-party-prime-ministerial-primary--precondition-of": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "great-northern-war--russo-swedish-war-1741-1743--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "great-northern-war--russo-swedish-war-1788-1790--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "great-siege-of-gibraltar--action-of-16-march-1782--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
+          "on": "2026-09-04"
         },
         {
           "fields": [
-            "sources"
+            "origin",
+            "review"
           ],
-          "on": "2026-09-29"
+          "on": "2026-09-04"
         },
         {
           "fields": [
@@ -1469,12 +261,12 @@
         }
       ]
     },
-    "great-siege-of-gibraltar--action-of-8-january-1780--enabled": {
+    "2011-south-sudanese-independence-referendum--south-sudanese-civil-war--precondition-of": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-25"
+          "on": "2026-09-21"
         },
         {
           "fields": [
@@ -1484,226 +276,7 @@
         }
       ]
     },
-    "haitian-revolution-1791-1804--the-cuban-sugar-boom--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-16"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "indian-campaign-of-ahmad-shah-durrani--battle-of-plassey--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "indian-independence-movement--civil-rights-movement--inspired": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "insurrection-of-10-august-1792--execution-of-louis-xvi--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "invasion-of-dominica-1778--capture-of-st-lucia--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "invasion-of-georgia-1742--battle-of-bloody-marsh--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-10-02"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "invasion-of-minorca-1781--treaty-of-paris-1783--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "invasion-of-the-cape-colony--action-of-9-february-1799-south-africa--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "invasion-of-the-cape-colony--battle-of-port-louis--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "irish-rebellion-of-1798--easter-rising--inspired": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "lefebvre-s-charles-town-expedition--siege-of-pensacola-1707--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "macau-incident-1799--battle-of-port-louis--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "new-york-and-new-jersey-campaign--battle-of-trenton--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "north-channel-naval-duel--battle-of-flamborough-head--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-13"
-        }
-      ]
-    },
-    "northwest-indian-war--treaty-of-greenville--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-10-16"
-        }
-      ]
-    },
-    "ottoman-persian-war-1730-1735--russo-turkish-war-1735-1739--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "peace-of-utrecht--war-of-the-catalans--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "rebellion-of-tupac-amaru-ii--siege-of-cusco-1781--enabled": {
+    "2012-malian-coup-d-etat--battle-of-kidal-2012--enabled": {
       "from": "git",
       "versions": [
         {
@@ -1714,173 +287,26 @@
           "fields": [
             "explanation"
           ],
-          "on": "2026-10-14"
+          "on": "2026-10-13"
         }
       ]
     },
-    "rebellion-of-tupac-amaru-ii--spanish-american-wars-of-independence--precondition-of": {
+    "2012-tuareg-rebellion--2012-malian-coup-d-etat--caused": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-23"
+          "on": "2026-09-21"
         },
         {
           "fields": [
             "explanation"
           ],
-          "on": "2026-10-14"
+          "on": "2026-10-13"
         }
       ]
     },
-    "regulator-movement-in-north-carolina--shays-s-rebellion--inspired": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "revolt-of-cairo--siege-of-el-arish--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "revolt-of-the-comuneros-new-granada--spanish-american-wars-of-independence--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-23"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "russo-persian-war-1722-1723--treaty-of-saint-petersburg-1723--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-02"
-        }
-      ]
-    },
-    "russo-swedish-war-1741-1743--dalecarlian-rebellion-of-1743--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "sack-of-delhi-1757--battle-of-plassey--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "seven-years-war--battle-of-plassey--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "seven-years-war--french-revolutionary-wars--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "seven-years-war--treaty-of-paris-1763--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "siege-of-acre-1799--battle-of-mount-tabor-1799--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "siege-of-boston--battle-of-bunker-hill--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "siege-of-brimstone-hill--battle-of-saint-kitts--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        }
-      ]
-    },
-    "siege-of-brimstone-hill--treaty-of-paris-1783--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "siege-of-cusco-1781--battle-of-pucacasa--enabled": {
+    "2012-tuareg-rebellion--battle-of-gao--precondition-of": {
       "from": "git",
       "versions": [
         {
@@ -1891,80 +317,26 @@
           "fields": [
             "explanation"
           ],
-          "on": "2026-10-14"
+          "on": "2026-10-13"
         }
       ]
     },
-    "siege-of-el-arish--second-siege-of-el-arish--precondition-of": {
+    "2012-tuareg-rebellion--operation-barkhane--precondition-of": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-29"
+          "on": "2026-09-23"
         },
         {
           "fields": [
             "explanation"
           ],
-          "on": "2026-10-14"
+          "on": "2026-10-13"
         }
       ]
     },
-    "siege-of-el-arish--siege-of-jaffa--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "siege-of-jaffa--battle-of-abukir-1799--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "siege-of-jaffa--siege-of-acre-1799--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "siege-of-louisbourg-1745--northeast-coast-campaign-1745--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "siege-of-namur-1746--battle-of-rocoux--precondition-of": {
+    "2014-gaza-war--operation-northern-shield--precondition-of": {
       "from": "git",
       "versions": [
         {
@@ -1975,209 +347,33 @@
           "fields": [
             "explanation"
           ],
-          "on": "2026-10-14"
+          "on": "2026-10-13"
         }
       ]
     },
-    "siege-of-pondicherry-1778--battle-of-sadras--precondition-of": {
+    "2014-portuguese-socialist-party-prime-ministerial-primary--geringonca-2015--enabled": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-29"
+          "on": "2026-09-04"
         },
         {
           "fields": [
-            "sources"
+            "origin",
+            "review"
           ],
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "siege-of-pondicherry-1793--sunda-strait-campaign-of-january-1794--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-29"
-        },
-        {
-          "fields": [
-            "sources"
-          ],
-          "on": "2026-09-29"
+          "on": "2026-09-04"
         },
         {
           "fields": [
             "explanation"
           ],
-          "on": "2026-10-14"
+          "on": "2026-10-13"
         }
       ]
     },
-    "siege-of-port-au-prince-1793--battle-of-cap-francais-1793--precondition-of": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-24"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "siege-of-st-augustine-1740--battle-of-bloody-mose--reacted-to": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-10-02"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "siege-of-st-augustine-1740--invasion-of-georgia-1742--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-10-02"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "siege-of-tournai-1745--battle-of-fontenoy--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "siege-of-yorktown--battle-of-roatan--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-10-01"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "siege-of-yorktown--treaty-of-paris-1783--caused": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "spain-and-the-american-revolutionary-war--armada-of-1779--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        }
-      ]
-    },
-    "spain-and-the-american-revolutionary-war--battle-of-san-fernando-de-omoa--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        }
-      ]
-    },
-    "spain-and-the-american-revolutionary-war--capture-of-cayo-cocina--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        }
-      ]
-    },
-    "spain-and-the-american-revolutionary-war--capture-of-fort-bute--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-30"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "spain-and-the-american-revolutionary-war--great-siege-of-gibraltar--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        },
-        {
-          "fields": [
-            "explanation"
-          ],
-          "on": "2026-10-14"
-        }
-      ]
-    },
-    "spain-and-the-american-revolutionary-war--invasion-of-minorca-1781--enabled": {
-      "from": "git",
-      "versions": [
-        {
-          "first": true,
-          "on": "2026-09-25"
-        }
-      ]
-    },
-    "storming-of-the-bastille--french-revolution--caused": {
+    "2014-pro-russian-unrest-in-ukraine--war-in-donbas--enabled": {
       "from": "git",
       "versions": [
         {
@@ -2188,25 +384,1071 @@
           "fields": [
             "explanation"
           ],
-          "on": "2026-10-14"
+          "on": "2026-10-13"
         }
       ]
     },
-    "storming-of-the-bastille--women-s-march-on-versailles--precondition-of": {
+    "2020-malian-coup-d-etat--2021-malian-coup-d-etat--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-22"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "2020-malian-coup-d-etat--moura-massacre--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "2021-malian-coup-d-etat--french-military-withdrawal-from-west-africa--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "2021-malian-coup-d-etat--kidal-offensive--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "2021-myanmar-coup-d-etat--myanmar-civil-war--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "2022-brazilian-general-election--2023-brazilian-congress-attack--reacted-to": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "2022-brazilian-general-election--lula-returns-to-the-presidency-2023--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "2022-portuguese-social-democratic-party-leadership-election--legislative-election-2022--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "2022-portuguese-social-democratic-party-leadership-election-q111182017--montenegro-government-2024--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "2023-madeiran-regional-election--2024-madeiran-regional-election--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "2024-madeiran-regional-election--2025-madeiran-regional-election--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "arab-spring--libyan-civil-war--inspired": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-12-21"
+        },
+        {
+          "fields": [
+            "retraction",
+            "status"
+          ],
+          "on": "2026-12-21"
+        }
+      ]
+    },
+    "battle-of-ajdabiya--first-gulf-of-sidra-offensive--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-bin-jawad--second-battle-of-benghazi--enabled": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-bin-jawad--second-battle-of-brega--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-brega-ajdabiya-road--fourth-battle-of-brega--reacted-to": {
       "from": "git",
       "versions": [
         {
           "first": true,
           "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
         }
       ]
     },
-    "the-british-industrial-revolution--slave-trade-act-1807--enabled": {
+    "battle-of-diabaly--battle-of-ifoghas--precondition-of": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-16"
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-diabaly--second-battle-of-gao--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-gao--battle-of-in-delimane-2012--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-gao--second-battle-of-menaka--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-gao--tagarangabotte-ambush--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-imenas--battle-of-tin-keraten--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-in-delimane-2012--second-battle-of-menaka--enabled": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-konna--battle-of-ifoghas--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        }
+      ]
+    },
+    "battle-of-konna--operation-serval--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-misrata-2011--battle-of-the-misrata-frontline--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-misrata-2011--zliten-uprising--enabled": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-ras-lanuf--battle-of-bin-jawad--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-ras-lanuf--second-battle-of-benghazi--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-sirte-2011--killing-of-muammar-gaddafi--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-timbuktu--second-battle-of-timbuktu--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-tripoli-2011--battle-of-bani-walid--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-tripoli-2011--killing-of-muammar-gaddafi--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-22"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "battle-of-tripoli-2011--tripoli-clashes-mid-october-2011--reacted-to": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "bpn-nationalisation-2008--troika-bailout-2011--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-02"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-02"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "chadian-intervention-in-northern-mali--battle-of-ifoghas--enabled": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "colombian-peace-process--catatumbo-campaign--enabled": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-22"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "comprehensive-peace-agreement--2011-south-sudanese-independence-referendum--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-22"
+        }
+      ]
+    },
+    "costa-resigns-2023--legislative-election-2024--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "covid-19-pandemic--covid-19-pandemic-in-europe--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "covid-19-pandemic--covid-19-pandemic-in-the-united-states--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "covid-19-pandemic--tigray-war--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-30"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "covid-19-pandemic-in-europe--covid-19-pandemic-in-brazil--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "covid-19-pandemic-in-europe--covid-19-pandemic-in-chile--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "covid-19-pandemic-in-europe--covid-19-pandemic-in-peru--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "covid-19-pandemic-in-europe--covid-19-pandemic-in-south-america--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "covid-19-pandemic-in-europe--covid-state-of-emergency-2020--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "covid-19-pandemic-in-the-united-states--covid-19-pandemic-in-guyana--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "covid-state-of-emergency-2020--marcelo-reelected-2021--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "covid-state-of-emergency-2020--world-youth-day-2023--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "crisis-portugal--2011-portuguese-legislative-election--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-08"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-08"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "crisis-portugal--troika-bailout-2011--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-08"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-08"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "euromaidan--2014-pro-russian-unrest-in-ukraine--reacted-to": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "euromaidan--russo-ukrainian-war--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "fall-of-kabul-2021--full-scale-russo-ukrainian-war--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-12-21"
+        }
+      ]
+    },
+    "fall-of-kabul-2021--republican-insurgency-in-afghanistan--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "first-battle-of-benghazi--second-battle-of-benghazi--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "first-battle-of-brega--battle-of-ras-lanuf--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "first-gulf-of-sidra-offensive--third-battle-of-brega--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "fourth-battle-of-brega--battle-of-sirte-2011--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "fourth-battle-of-gao--battle-of-imenas--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "full-scale-russo-ukrainian-war--bucha-massacre--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "full-scale-russo-ukrainian-war--wagner-group-rebellion--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "gaza-war--2024-lebanon-electronic-device-attacks--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "gaza-war--gaza-genocide--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-05"
         },
         {
           "fields": [
@@ -2217,109 +1459,147 @@
         }
       ]
     },
-    "the-cuban-sugar-boom--cuban-revolution--precondition-of": {
+    "gaza-war--hezbollah-israel-conflict-2023-present--caused": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-16"
+          "on": "2026-10-12"
         },
         {
           "fields": [
             "explanation"
           ],
-          "on": "2026-10-14"
+          "on": "2026-10-13"
         }
       ]
     },
-    "the-cuban-sugar-boom--cuban-war-of-independence-1895-1898--caused": {
+    "gaza-war--red-sea-crisis--reacted-to": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-16"
+          "on": "2026-10-12"
         },
         {
           "fields": [
             "explanation"
           ],
-          "on": "2026-10-14"
+          "on": "2026-10-13"
         }
       ]
     },
-    "the-cuban-sugar-boom--platt-amendment-1901--precondition-of": {
+    "gaza-war--twelve-day-war--precondition-of": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-16"
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-05"
         },
         {
           "fields": [
             "explanation"
           ],
-          "on": "2026-10-14"
+          "on": "2026-10-13"
         }
       ]
     },
-    "the-cuban-sugar-boom--spanish-american-war-1898--precondition-of": {
+    "geringonca-2015--legislative-election-2019--precondition-of": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-16"
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "dispute"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "geringonca-2015--legislative-election-2022--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
         },
         {
           "fields": [
             "explanation"
           ],
-          "on": "2026-10-14"
+          "on": "2026-10-13"
         }
       ]
     },
-    "transfer-of-the-colonial-capital-to-rio-de-janeiro-1763--transfer-of-the-portuguese-court-to-brazil-1807--precondition-of": {
+    "geringonca-2015--marcelo-elected-president-2016--precondition-of": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-16"
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
         },
         {
           "fields": [
             "explanation"
           ],
-          "on": "2026-10-14"
+          "on": "2026-10-13"
         }
       ]
     },
-    "treaty-of-berlin-1742--battle-of-dettingen--enabled": {
+    "government-falls-2025--legislative-election-2025--caused": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-11-03"
-        }
-      ]
-    },
-    "treaty-of-madrid-13-january-1750--first-treaty-of-san-ildefonso--precondition-of": {
-      "from": "git",
-      "versions": [
+          "on": "2026-09-03"
+        },
         {
-          "first": true,
-          "on": "2026-09-23"
-        }
-      ]
-    },
-    "treaty-of-madrid-13-january-1750--guarani-war--caused": {
-      "from": "git",
-      "versions": [
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
         {
-          "first": true,
-          "on": "2026-09-23"
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
         }
       ]
     },
-    "united-states-declaration-of-independence--decembrist-revolt--inspired": {
+    "iraq-war--2008-financial-crisis--caused": {
       "from": "git",
       "versions": [
         {
@@ -2328,7 +1608,449 @@
         }
       ]
     },
-    "united-states-declaration-of-independence--treaty-of-paris-1783--precondition-of": {
+    "iraq-war--iraqi-insurgency--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        }
+      ]
+    },
+    "iraqi-insurgency--iraqi-civil-war-of-2006-2008--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-22"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "kidal-offensive--abeibara-massacres--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "kidal-offensive--battle-of-tinzaouaten-2024--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "legislative-election-2015--geringonca-2015--enabled": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "legislative-election-2019--legislative-election-2022--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "legislative-election-2022--2022-portuguese-social-democratic-party-leadership-election-q111182017--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-04"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "legislative-election-2022--costa-resigns-2023--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "legislative-election-2022--legislative-election-2024--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "dispute"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "legislative-election-2024--montenegro-government-2024--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "libyan-civil-war--2011-military-intervention-in-libya--reacted-to": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "confidence",
+            "dispute",
+            "review"
+          ],
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "dispute",
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "libyan-civil-war--2012-malian-coup-d-etat--enabled": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "libyan-civil-war--2012-tuareg-rebellion--enabled": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "libyan-civil-war--mali-war--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "libyan-civil-war--operation-odyssey-dawn--reacted-to": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "mahsa-amini-protests--2025-2026-iranian-protests--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-15"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "mali-war--2020-malian-coup-d-etat--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "marcelo-elected-president-2016--marcelo-reelected-2021--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "montenegro-government-2024--government-falls-2025--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "operation-car-wash-2014--lula-returns-to-the-presidency-2023--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-18"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "operation-car-wash-2014--the-2018-brazilian-general-election--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-18"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "operation-car-wash-2014--the-impeachment-of-dilma-rousseff-2016--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-18"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "operation-jaque--colombian-peace-process--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "operation-odyssey-dawn--operation-unified-protector--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "operation-serval--battle-of-diabaly--reacted-to": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "operation-serval--operation-barkhane--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-22"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "operation-unified-protector--battle-of-tripoli-2011--precondition-of": {
       "from": "git",
       "versions": [
         {
@@ -2343,12 +2065,19 @@
         }
       ]
     },
-    "war-of-jenkins-ear--battle-of-cartagena-de-indias--enabled": {
+    "orange-revolution--euromaidan--precondition-of": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-23"
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-05"
         },
         {
           "fields": [
@@ -2358,34 +2087,29 @@
         }
       ]
     },
-    "war-of-jenkins-ear--war-of-the-austrian-succession--enabled": {
+    "pedrogao-grande-fires-2017--october-fires-2017--precondition-of": {
       "from": "git",
       "versions": [
         {
           "first": true,
-          "on": "2026-09-23"
-        }
-      ]
-    },
-    "war-of-the-austrian-succession--seven-years-war--caused": {
-      "from": "git",
-      "versions": [
+          "on": "2026-09-03"
+        },
         {
-          "first": true,
-          "on": "2026-12-21"
-        }
-      ]
-    },
-    "war-of-the-austrian-succession--treaty-of-aix-la-chapelle-1748--caused": {
-      "from": "git",
-      "versions": [
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
         {
-          "first": true,
-          "on": "2026-12-21"
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
         }
       ]
     },
-    "war-of-the-south--saint-domingue-expedition--precondition-of": {
+    "prelude-to-the-russian-invasion-of-ukraine--full-scale-russo-ukrainian-war--precondition-of": {
       "from": "git",
       "versions": [
         {
@@ -2399,8 +2123,562 @@
           "on": "2026-10-14"
         }
       ]
+    },
+    "raid-on-dioura-2023--kidal-offensive--reacted-to": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "revolution-of-dignity--2014-pro-russian-unrest-in-ukraine--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        }
+      ]
+    },
+    "revolution-of-dignity--russo-ukrainian-war--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        }
+      ]
+    },
+    "rose-revolution--orange-revolution--inspired": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        }
+      ]
+    },
+    "rose-revolution--tulip-revolution--inspired": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        }
+      ]
+    },
+    "russo-georgian-war--russo-ukrainian-war--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "russo-ukrainian-war--full-scale-russo-ukrainian-war--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-05"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "second-battle-of-brega--battle-of-ajdabiya--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        }
+      ]
+    },
+    "second-battle-of-gao--fourth-battle-of-gao--reacted-to": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "second-battle-of-gao--third-battle-of-gao--reacted-to": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "second-gulf-of-sidra-offensive--battle-of-sirte-2011--enabled": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "second-gulf-of-sidra-offensive--killing-of-muammar-gaddafi--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "second-intifada--gaza-war--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "second-intifada--gaza-war-2008-2009--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "second-intifada--september-11-attacks--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-12-21"
+        }
+      ]
+    },
+    "september-11-attacks--iraq-war--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "september-11-attacks--war-in-afghanistan-2001-2021--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-10-13"
+        }
+      ]
+    },
+    "september-11-attacks--war-on-terror--reacted-to": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-11-02"
+        }
+      ]
+    },
+    "siege-of-tessalit--tinsalane-ambush--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "taliban-insurgency--republican-insurgency-in-afghanistan--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-10-12"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "the-2018-brazilian-general-election--2022-brazilian-general-election--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        }
+      ]
+    },
+    "the-2018-brazilian-general-election--lula-returns-to-the-presidency-2023--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-18"
+        }
+      ]
+    },
+    "the-commodity-boom-and-the-chinese-buyer--the-impeachment-of-dilma-rousseff-2016--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-18"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "the-impeachment-of-dilma-rousseff-2016--the-2018-brazilian-general-election--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-18"
+        }
+      ]
+    },
+    "third-battle-of-brega--battle-of-brega-ajdabiya-road--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-25"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "third-battle-of-gao--fourth-battle-of-gao--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-24"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "treaty-establishing-a-constitution-for-europe--treaty-of-lisbon--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "treaty-of-nice--treaty-establishing-a-constitution-for-europe--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "troika-bailout-2011--bes-resolution-2014--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "troika-bailout-2011--troika-programme-ends-2014--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        }
+      ]
+    },
+    "troika-programme-ends-2014--legislative-election-2015--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "origin",
+            "review"
+          ],
+          "on": "2026-09-03"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "tunisian-revolution--2010-2012-algerian-protests--inspired": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        }
+      ]
+    },
+    "tunisian-revolution--2011-bahraini-uprising--inspired": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-22"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "tunisian-revolution--2011-egyptian-revolution--inspired": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "tunisian-revolution--2011-yemeni-revolution--inspired": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        }
+      ]
+    },
+    "tunisian-revolution--libyan-civil-war--inspired": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "twelve-day-war--iran-internal-crisis-2025-present--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-10-12"
+        }
+      ]
+    },
+    "war-in-afghanistan-2001-2021--insurgency-in-khyber-pakhtunkhwa--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        }
+      ]
+    },
+    "war-in-afghanistan-2001-2021--republican-insurgency-in-afghanistan--caused": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-21"
+        },
+        {
+          "fields": [
+            "explanation"
+          ],
+          "on": "2026-10-14"
+        }
+      ]
+    },
+    "war-in-darfur--2020-darfur-attacks--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        }
+      ]
+    },
+    "war-in-darfur--south-sudanese-civil-war--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        }
+      ]
+    },
+    "war-in-somalia--operation-linda-nchi--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-23"
+        }
+      ]
+    },
+    "war-in-somalia--somali-civil-war-2009-present--precondition-of": {
+      "from": "git",
+      "versions": [
+        {
+          "first": true,
+          "on": "2026-09-22"
+        }
+      ]
     }
   },
   "schema": 1,
-  "to": 1799
+  "to": 2099
 }

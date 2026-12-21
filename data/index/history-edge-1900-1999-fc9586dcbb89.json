@@ -2190,6 +2190,13 @@
         {
           "first": true,
           "on": "2026-12-21"
+        },
+        {
+          "fields": [
+            "retraction",
+            "status"
+          ],
+          "on": "2026-12-21"
         }
       ]
     },
@@ -2216,6 +2223,13 @@
       "versions": [
         {
           "first": true,
+          "on": "2026-12-21"
+        },
+        {
+          "fields": [
+            "retraction",
+            "status"
+          ],
           "on": "2026-12-21"
         }
       ]
@@ -2471,6 +2485,13 @@
       "versions": [
         {
           "first": true,
+          "on": "2026-12-21"
+        },
+        {
+          "fields": [
+            "retraction",
+            "status"
+          ],
           "on": "2026-12-21"
         }
       ]
@@ -6371,6 +6392,13 @@
         {
           "first": true,
           "on": "2026-12-21"
+        },
+        {
+          "fields": [
+            "retraction",
+            "status"
+          ],
+          "on": "2026-12-21"
         }
       ]
     },
@@ -6461,6 +6489,13 @@
         {
           "first": true,
           "on": "2026-12-21"
+        },
+        {
+          "fields": [
+            "retraction",
+            "status"
+          ],
+          "on": "2026-12-21"
         }
       ]
     },
@@ -6522,6 +6557,13 @@
         {
           "first": true,
           "on": "2026-12-21"
+        },
+        {
+          "fields": [
+            "retraction",
+            "status"
+          ],
+          "on": "2026-12-21"
         }
       ]
     },
@@ -6530,6 +6572,13 @@
       "versions": [
         {
           "first": true,
+          "on": "2026-12-21"
+        },
+        {
+          "fields": [
+            "retraction",
+            "status"
+          ],
           "on": "2026-12-21"
         }
       ]
@@ -8825,6 +8874,13 @@
         {
           "first": true,
           "on": "2026-12-21"
+        },
+        {
+          "fields": [
+            "retraction",
+            "status"
+          ],
+          "on": "2026-12-21"
         }
       ]
     },
@@ -8868,6 +8924,13 @@
       "versions": [
         {
           "first": true,
+          "on": "2026-12-21"
+        },
+        {
+          "fields": [
+            "retraction",
+            "status"
+          ],
           "on": "2026-12-21"
         }
       ]

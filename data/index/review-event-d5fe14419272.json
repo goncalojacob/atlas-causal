@@ -1135,7 +1135,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-28",
-      "degree": 1,
       "id": "1629-1631-italian-plague",
       "kind": "event",
       "origin": {
@@ -8868,7 +8867,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-05",
-      "degree": 6,
+      "degree": 5,
       "id": "1994-genocide-against-tutsi",
       "kind": "event",
       "origin": {
@@ -14017,7 +14016,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 4,
+      "degree": 2,
       "id": "age-of-enlightenment",
       "kind": "event",
       "origin": {
@@ -14781,7 +14780,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-22",
-      "degree": 3,
+      "degree": 2,
       "id": "allied-invasion-of-sicily",
       "kind": "event",
       "origin": {
@@ -15047,7 +15046,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 6,
+      "degree": 5,
       "id": "american-civil-war",
       "kind": "event",
       "origin": {
@@ -15141,7 +15140,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 3,
+      "degree": 1,
       "id": "american-revolution",
       "kind": "event",
       "origin": {
@@ -17601,7 +17600,6 @@
         "wikipedia-en"
       ],
       "created": "2026-09-21",
-      "degree": 1,
       "id": "arab-spring",
       "kind": "event",
       "origin": {
@@ -19467,7 +19465,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 1,
       "id": "attack-on-pearl-harbor",
       "kind": "event",
       "origin": {
@@ -21105,7 +21102,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-28",
-      "degree": 1,
       "id": "baroque",
       "kind": "event",
       "origin": {
@@ -38680,7 +38676,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-28",
-      "degree": 1,
       "id": "battle-of-copenhagen-1801",
       "kind": "event",
       "origin": {
@@ -61032,7 +61027,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-22",
-      "degree": 2,
+      "degree": 1,
       "id": "battle-of-kursk",
       "kind": "event",
       "origin": {
@@ -69683,7 +69678,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-22",
-      "degree": 5,
+      "degree": 4,
       "id": "battle-of-mogadishu-1993",
       "kind": "event",
       "origin": {
@@ -78912,7 +78907,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-17",
-      "degree": 3,
+      "degree": 2,
       "id": "battle-of-plassey",
       "kind": "event",
       "origin": {
@@ -95402,7 +95397,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-14",
-      "degree": 1,
       "id": "battle-of-the-atlantic",
       "kind": "event",
       "origin": {
@@ -102773,7 +102767,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-28",
-      "degree": 1,
       "id": "battle-of-varna",
       "kind": "event",
       "origin": {
@@ -104888,7 +104881,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-17",
-      "degree": 1,
       "id": "battle-of-waterloo",
       "kind": "event",
       "origin": {
@@ -104983,7 +104975,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-29",
-      "degree": 1,
       "id": "battle-of-wavre",
       "kind": "event",
       "origin": {
@@ -108879,7 +108870,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-30",
-      "degree": 2,
+      "degree": 1,
       "id": "battles-of-lexington-and-concord",
       "kind": "event",
       "origin": {
@@ -112046,7 +112037,7 @@
         "wikidata"
       ],
       "created": "2026-09-05",
-      "degree": 5,
+      "degree": 4,
       "id": "boxer-rebellion",
       "kind": "event",
       "origin": {
@@ -120482,7 +120473,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 3,
+      "degree": 2,
       "id": "cold-war",
       "kind": "event",
       "origin": {
@@ -123816,7 +123807,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 2,
+      "degree": 1,
       "id": "counter-reformation",
       "kind": "event",
       "origin": {
@@ -126943,7 +126934,6 @@
         "wikidata"
       ],
       "created": "2026-09-30",
-      "degree": 1,
       "id": "decolonisation-of-asia",
       "kind": "event",
       "origin": {
@@ -129161,7 +129151,7 @@
         "wikidata"
       ],
       "created": "2026-09-05",
-      "degree": 2,
+      "degree": 1,
       "id": "eastern-front",
       "kind": "event",
       "origin": {
@@ -130093,7 +130083,7 @@
         "wikipedia-pt"
       ],
       "created": "2026-09-20",
-      "degree": 3,
+      "degree": 2,
       "id": "empire-of-brazil-1822-1889",
       "kind": "event",
       "origin": {
@@ -131075,7 +131065,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 1,
       "id": "european-colonization-of-the-americas",
       "kind": "event",
       "origin": {
@@ -131886,7 +131875,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-16",
-      "degree": 2,
+      "degree": 1,
       "id": "fall-of-constantinople",
       "kind": "event",
       "origin": {
@@ -135864,7 +135853,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-14",
-      "degree": 1,
       "id": "first-intifada",
       "kind": "event",
       "origin": {
@@ -138486,7 +138474,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-17",
-      "degree": 1,
       "id": "french-colonization-of-the-americas",
       "kind": "event",
       "origin": {
@@ -139284,7 +139271,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-29",
-      "degree": 2,
+      "degree": 1,
       "id": "french-revolutionary-wars",
       "kind": "event",
       "origin": {
@@ -141002,7 +140989,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-28",
-      "degree": 1,
       "id": "gordon-riots",
       "kind": "event",
       "origin": {
@@ -141686,7 +141672,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-29",
-      "degree": 2,
+      "degree": 1,
       "id": "great-fire-of-london",
       "kind": "event",
       "origin": {
@@ -142066,7 +142052,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 2,
+      "degree": 1,
       "id": "great-leap-forward",
       "kind": "event",
       "origin": {
@@ -143162,7 +143148,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-29",
-      "degree": 1,
       "id": "greek-civil-wars-of-1823-1825",
       "kind": "event",
       "origin": {
@@ -143285,7 +143270,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 2,
+      "degree": 1,
       "id": "greek-war-of-independence",
       "kind": "event",
       "origin": {
@@ -146650,7 +146635,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-23",
-      "degree": 4,
+      "degree": 3,
       "id": "india-pakistan-war-of-1971",
       "kind": "event",
       "origin": {
@@ -148403,7 +148388,7 @@
         "wikidata"
       ],
       "created": "2026-09-05",
-      "degree": 9,
+      "degree": 8,
       "id": "iranian-revolution",
       "kind": "event",
       "origin": {
@@ -154582,7 +154567,7 @@
         "wikidata"
       ],
       "created": "2026-09-05",
-      "degree": 7,
+      "degree": 6,
       "id": "lebanese-civil-war",
       "kind": "event",
       "origin": {
@@ -155209,7 +155194,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-05",
-      "degree": 7,
+      "degree": 6,
       "id": "libyan-civil-war",
       "kind": "event",
       "origin": {
@@ -156216,7 +156201,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-14",
-      "degree": 1,
       "id": "long-march",
       "kind": "event",
       "origin": {
@@ -157643,7 +157627,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 2,
       "id": "manhattan-project",
       "kind": "event",
       "origin": {
@@ -164513,7 +164496,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-15",
-      "degree": 1,
       "id": "nine-years-war",
       "kind": "event",
       "origin": {
@@ -172072,7 +172054,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-15",
-      "degree": 3,
+      "degree": 2,
       "id": "philippine-american-war",
       "kind": "event",
       "origin": {
@@ -179570,7 +179552,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 4,
+      "degree": 3,
       "id": "revolutions-of-1848",
       "kind": "event",
       "origin": {
@@ -180145,7 +180127,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-30",
-      "degree": 4,
+      "degree": 3,
       "id": "romanticism",
       "kind": "event",
       "origin": {
@@ -182103,7 +182085,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-31",
-      "degree": 1,
       "id": "sack-of-delhi-1757",
       "kind": "event",
       "origin": {
@@ -183952,7 +183933,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-17",
-      "degree": 2,
+      "degree": 1,
       "id": "second-anglo-dutch-war",
       "kind": "event",
       "origin": {
@@ -187255,7 +187236,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-17",
-      "degree": 1,
       "id": "second-schleswig-war",
       "kind": "event",
       "origin": {
@@ -188445,7 +188425,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 4,
+      "degree": 1,
       "id": "seven-years-war",
       "kind": "event",
       "origin": {
@@ -210672,7 +210652,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-15",
-      "degree": 2,
+      "degree": 1,
       "id": "sino-indian-war",
       "kind": "event",
       "origin": {
@@ -210962,7 +210942,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-22",
-      "degree": 4,
+      "degree": 3,
       "id": "six-day-war",
       "kind": "event",
       "origin": {
@@ -218402,7 +218382,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-22",
-      "degree": 8,
+      "degree": 6,
       "id": "thirty-years-war",
       "kind": "event",
       "origin": {
@@ -220171,7 +220151,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-17",
-      "degree": 1,
       "id": "treaty-of-amiens",
       "kind": "event",
       "origin": {
@@ -227243,7 +227222,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-28",
-      "degree": 1,
       "id": "treaty-of-paris-1763",
       "kind": "event",
       "origin": {
@@ -236129,7 +236107,7 @@
         "wikipedia-en"
       ],
       "created": "2026-09-23",
-      "degree": 3,
+      "degree": 2,
       "id": "war-of-the-austrian-succession",
       "kind": "event",
       "origin": {
@@ -237161,7 +237139,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 1,
       "id": "war-of-the-spanish-succession",
       "kind": "event",
       "origin": {
@@ -238535,7 +238512,7 @@
         "wikidata"
       ],
       "created": "2026-09-05",
-      "degree": 31,
+      "degree": 29,
       "id": "world-war-i",
       "kind": "event",
       "origin": {
@@ -238574,7 +238551,7 @@
         "wikidata"
       ],
       "created": "2026-09-05",
-      "degree": 34,
+      "degree": 33,
       "id": "world-war-ii",
       "kind": "event",
       "origin": {
@@ -239890,6 +239867,12 @@
     },
     {
       "id": "1611-sanriku-earthquake",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "1629-1631-italian-plague",
       "kind": "event",
       "message": "event has no edges and began no tenure",
       "rule": "degree-zero"
@@ -242151,6 +242134,12 @@
       "rule": "degree-zero"
     },
     {
+      "id": "arab-spring",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
       "id": "arana-southern-treaty",
       "kind": "event",
       "message": "event has no edges and began no tenure",
@@ -242445,6 +242434,12 @@
       "rule": "degree-zero"
     },
     {
+      "id": "attack-on-pearl-harbor",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
       "id": "attack-on-selarong",
       "kind": "event",
       "message": "event has no edges and began no tenure",
@@ -242692,6 +242687,12 @@
     },
     {
       "id": "barbary-wars",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "baroque",
       "kind": "event",
       "message": "event has no edges and began no tenure",
       "rule": "degree-zero"
@@ -245686,6 +245687,12 @@
     },
     {
       "id": "battle-of-coolela",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "battle-of-copenhagen-1801",
       "kind": "event",
       "message": "event has no edges and began no tenure",
       "rule": "degree-zero"
@@ -255411,6 +255418,12 @@
       "rule": "degree-zero"
     },
     {
+      "id": "battle-of-the-atlantic",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
       "id": "battle-of-the-badlands",
       "kind": "event",
       "message": "event has no edges and began no tenure",
@@ -256581,6 +256594,12 @@
       "rule": "degree-zero"
     },
     {
+      "id": "battle-of-varna",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
       "id": "battle-of-varvarin",
       "kind": "event",
       "message": "event has no edges and began no tenure",
@@ -256929,6 +256948,12 @@
       "rule": "degree-zero"
     },
     {
+      "id": "battle-of-waterloo",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
       "id": "battle-of-wattignies",
       "kind": "event",
       "message": "event has no edges and began no tenure",
@@ -256936,6 +256961,12 @@
     },
     {
       "id": "battle-of-wauhatchie",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "battle-of-wavre",
       "kind": "event",
       "message": "event has no edges and began no tenure",
       "rule": "degree-zero"
@@ -260301,6 +260332,12 @@
       "rule": "degree-zero"
     },
     {
+      "id": "decolonisation-of-asia",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
       "id": "decolonization-of-the-americas",
       "kind": "event",
       "message": "event has no edges and began no tenure",
@@ -260872,6 +260909,12 @@
     },
     {
       "id": "european-civil-war",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "european-colonization-of-the-americas",
       "kind": "event",
       "message": "event has no edges and began no tenure",
       "rule": "degree-zero"
@@ -261567,6 +261610,12 @@
       "rule": "degree-zero"
     },
     {
+      "id": "first-intifada",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
       "id": "first-italian-war-of-independence",
       "kind": "event",
       "message": "event has no edges and began no tenure",
@@ -261945,6 +261994,12 @@
       "rule": "degree-zero"
     },
     {
+      "id": "french-colonization-of-the-americas",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
       "id": "french-conquest-of-algeria",
       "kind": "event",
       "message": "event has no edges and began no tenure",
@@ -262258,6 +262313,12 @@
     },
     {
       "id": "golub-war",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "gordon-riots",
       "kind": "event",
       "message": "event has no edges and began no tenure",
       "rule": "degree-zero"
@@ -262606,6 +262667,12 @@
     },
     {
       "id": "greater-poland-uprising-1848",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "greek-civil-wars-of-1823-1825",
       "kind": "event",
       "message": "event has no edges and began no tenure",
       "rule": "degree-zero"
@@ -264423,6 +264490,12 @@
       "rule": "degree-zero"
     },
     {
+      "id": "long-march",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
       "id": "lord-dunmore-s-war",
       "kind": "event",
       "message": "event has no edges and began no tenure",
@@ -264634,6 +264707,12 @@
     },
     {
       "id": "mandingo-wars",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "manhattan-project",
       "kind": "event",
       "message": "event has no edges and began no tenure",
       "rule": "degree-zero"
@@ -265696,6 +265775,12 @@
     },
     {
       "id": "nile-expedition",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "nine-years-war",
       "kind": "event",
       "message": "event has no edges and began no tenure",
       "rule": "degree-zero"
@@ -268269,6 +268354,12 @@
       "rule": "degree-zero"
     },
     {
+      "id": "sack-of-delhi-1757",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
       "id": "sack-of-madeira",
       "kind": "event",
       "message": "event has no edges and began no tenure",
@@ -269014,6 +269105,12 @@
     },
     {
       "id": "second-samoan-civil-war",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "second-schleswig-war",
       "kind": "event",
       "message": "event has no edges and began no tenure",
       "rule": "degree-zero"
@@ -274317,6 +274414,12 @@
       "rule": "degree-zero"
     },
     {
+      "id": "treaty-of-amiens",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
       "id": "treaty-of-amity-and-commerce-between-france-and-japan",
       "kind": "event",
       "message": "event has no edges and began no tenure",
@@ -275566,6 +275669,12 @@
     },
     {
       "id": "treaty-of-oliva",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "treaty-of-paris-1763",
       "kind": "event",
       "message": "event has no edges and began no tenure",
       "rule": "degree-zero"
@@ -277027,6 +277136,12 @@
       "kind": "event",
       "message": "nobody has written a summary: this is still the sentence the import wrote about its own item",
       "rule": "summary-imported"
+    },
+    {
+      "id": "war-of-the-spanish-succession",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
     },
     {
       "id": "war-of-the-succession-of-landshut",

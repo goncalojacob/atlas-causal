@@ -3557,66 +3557,6 @@
       "cites": [
         "wikipedia-en"
       ],
-      "created": "2026-12-21",
-      "from": "american-civil-war",
-      "id": "american-civil-war--world-war-i--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "world-war-i",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "american-revolution",
-      "id": "american-revolution--gordon-riots--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "gordon-riots",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
       "created": "2026-11-02",
       "from": "american-revolution",
       "id": "american-revolution--whiskey-rebellion--inspired",
@@ -4631,36 +4571,6 @@
       "cites": [
         "wikipedia-en"
       ],
-      "created": "2026-12-21",
-      "from": "arab-spring",
-      "id": "arab-spring--libyan-civil-war--inspired",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "libyan-civil-war",
-      "type": "inspired"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
       "created": "2026-09-22",
       "from": "armenian-genocide",
       "id": "armenian-genocide--battle-of-musa-dagh--reacted-to",
@@ -5245,36 +5155,6 @@
       "status": "active",
       "to": "panic-of-1893",
       "type": "precondition-of"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "baroque",
-      "id": "baroque--romanticism--inspired",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "romanticism",
-      "type": "inspired"
     },
     {
       "authors": [
@@ -6679,36 +6559,6 @@
       "cites": [
         "wikipedia-en"
       ],
-      "created": "2026-12-21",
-      "from": "battle-of-copenhagen-1801",
-      "id": "battle-of-copenhagen-1801--treaty-of-amiens--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "treaty-of-amiens",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
       "created": "2026-09-30",
       "from": "battle-of-cowpens",
       "id": "battle-of-cowpens--battle-of-guilford-court-house--caused",
@@ -7940,36 +7790,6 @@
       "cites": [
         "wikipedia-en"
       ],
-      "created": "2026-12-21",
-      "from": "battle-of-kursk",
-      "id": "battle-of-kursk--allied-invasion-of-sicily--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "allied-invasion-of-sicily",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
       "created": "2026-09-24",
       "from": "battle-of-la-guaira",
       "id": "battle-of-la-guaira--battle-of-puerto-cabello--precondition-of",
@@ -8648,36 +8468,6 @@
       "status": "active",
       "to": "battle-of-magersfontein",
       "type": "precondition-of"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "battle-of-mogadishu-1993",
-      "id": "battle-of-mogadishu-1993--1994-genocide-against-tutsi--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "1994-genocide-against-tutsi",
-      "type": "caused"
     },
     {
       "authors": [
@@ -10646,36 +10436,6 @@
       "cites": [
         "wikipedia-en"
       ],
-      "created": "2026-12-21",
-      "from": "battle-of-the-atlantic",
-      "id": "battle-of-the-atlantic--eastern-front--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "eastern-front",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
       "created": "2026-10-02",
       "from": "battle-of-the-bay-of-velez",
       "id": "battle-of-the-bay-of-velez--battle-of-taza-1553--enabled",
@@ -11556,36 +11316,6 @@
         "wikipedia-en"
       ],
       "created": "2026-12-21",
-      "from": "battle-of-varna",
-      "id": "battle-of-varna--fall-of-constantinople--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "fall-of-constantinople",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
       "from": "battle-of-vienna",
       "id": "battle-of-vienna--september-11-attacks--inspired",
       "kind": "edge",
@@ -11748,36 +11478,6 @@
       "status": "active",
       "to": "battle-of-leipzig",
       "type": "enabled"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "battle-of-waterloo",
-      "id": "battle-of-waterloo--battle-of-wavre--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "battle-of-wavre",
-      "type": "caused"
     },
     {
       "authors": [
@@ -11982,36 +11682,6 @@
       "status": "active",
       "to": "battle-of-prague-1648",
       "type": "enabled"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "battles-of-lexington-and-concord",
-      "id": "battles-of-lexington-and-concord--american-revolution--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "american-revolution",
-      "type": "caused"
     },
     {
       "authors": [
@@ -15664,36 +15334,6 @@
         }
       ],
       "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "counter-reformation",
-      "id": "counter-reformation--age-of-enlightenment--reacted-to",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "age-of-enlightenment",
-      "type": "reacted-to"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
         "rosas-1994-estado-novo",
         "meneses-2009-salazar"
       ],
@@ -16669,36 +16309,6 @@
       "status": "active",
       "to": "charter-of-the-united-nations",
       "type": "precondition-of"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "decolonisation-of-asia",
-      "id": "decolonisation-of-asia--world-war-ii--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "world-war-ii",
-      "type": "caused"
     },
     {
       "authors": [
@@ -17827,36 +17437,6 @@
       "cites": [
         "wikipedia-en"
       ],
-      "created": "2026-12-21",
-      "from": "empire-of-brazil-1822-1889",
-      "id": "empire-of-brazil-1822-1889--revolutions-of-1848--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "revolutions-of-1848",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
       "created": "2026-09-16",
       "from": "english-settlement-of-barbados-1627",
       "id": "english-settlement-of-barbados-1627--the-atlantic-slave-trade-to-the-caribbean--precondition-of",
@@ -18271,36 +17851,6 @@
       "revised": "2026-10-13",
       "status": "active",
       "to": "russo-ukrainian-war",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "european-colonization-of-the-americas",
-      "id": "european-colonization-of-the-americas--french-colonization-of-the-americas--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "french-colonization-of-the-americas",
       "type": "caused"
     },
     {
@@ -21697,36 +21247,6 @@
         }
       ],
       "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "greek-war-of-independence",
-      "id": "greek-war-of-independence--greek-civil-wars-of-1823-1825--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "greek-civil-wars-of-1823-1825",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
         "maxwell-1995-making-of-portuguese-democracy"
       ],
       "created": "2026-09-02",
@@ -24568,36 +24088,6 @@
         }
       ],
       "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "lebanese-civil-war",
-      "id": "lebanese-civil-war--iranian-revolution--inspired",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "iranian-revolution",
-      "type": "inspired"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
         "wikipedia-en",
         "wikidata"
       ],
@@ -25132,36 +24622,6 @@
       "cites": [
         "wikipedia-en"
       ],
-      "created": "2026-12-21",
-      "from": "long-march",
-      "id": "long-march--great-leap-forward--inspired",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "great-leap-forward",
-      "type": "inspired"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
       "created": "2026-11-03",
       "from": "long-turkish-war",
       "id": "long-turkish-war--ottoman-safavid-war-1603-1612--enabled",
@@ -25383,66 +24843,6 @@
       "revised": "2026-10-13",
       "status": "active",
       "to": "2020-malian-coup-d-etat",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "manhattan-project",
-      "id": "manhattan-project--attack-on-pearl-harbor--reacted-to",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "attack-on-pearl-harbor",
-      "type": "reacted-to"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "manhattan-project",
-      "id": "manhattan-project--cold-war--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "cold-war",
       "type": "caused"
     },
     {
@@ -26811,36 +26211,6 @@
       "revised": "2026-10-13",
       "status": "active",
       "to": "battle-of-trenton",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "nine-years-war",
-      "id": "nine-years-war--war-of-the-spanish-succession--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "war-of-the-spanish-succession",
       "type": "caused"
     },
     {
@@ -28776,36 +28146,6 @@
       "status": "active",
       "to": "battle-of-algiers-1956-1957",
       "type": "precondition-of"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "philippine-american-war",
-      "id": "philippine-american-war--boxer-rebellion--enabled",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "boxer-rebellion",
-      "type": "enabled"
     },
     {
       "authors": [
@@ -31124,36 +30464,6 @@
       "cites": [
         "wikipedia-en"
       ],
-      "created": "2026-12-21",
-      "from": "sack-of-delhi-1757",
-      "id": "sack-of-delhi-1757--battle-of-plassey--enabled",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "battle-of-plassey",
-      "type": "enabled"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
       "created": "2026-11-03",
       "from": "sacking-of-lawrence",
       "id": "sacking-of-lawrence--pottawatomie-massacre--reacted-to",
@@ -31512,36 +30822,6 @@
       "status": "active",
       "to": "world-war-i",
       "type": "precondition-of"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "second-anglo-dutch-war",
-      "id": "second-anglo-dutch-war--great-fire-of-london--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "great-fire-of-london",
-      "type": "caused"
     },
     {
       "authors": [
@@ -32127,36 +31407,6 @@
       "cites": [
         "wikipedia-en"
       ],
-      "created": "2026-12-21",
-      "from": "second-schleswig-war",
-      "id": "second-schleswig-war--world-war-i--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "world-war-i",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
       "created": "2026-09-05",
       "from": "second-sino-japanese-war",
       "id": "second-sino-japanese-war--chinese-civil-war--precondition-of",
@@ -32435,66 +31685,6 @@
       "revised": null,
       "status": "active",
       "to": "battle-of-plassey",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "seven-years-war",
-      "id": "seven-years-war--french-revolutionary-wars--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "french-revolutionary-wars",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "seven-years-war",
-      "id": "seven-years-war--treaty-of-paris-1763--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "treaty-of-paris-1763",
       "type": "caused"
     },
     {
@@ -34588,36 +33778,6 @@
       "cites": [
         "wikipedia-en"
       ],
-      "created": "2026-12-21",
-      "from": "sino-indian-war",
-      "id": "sino-indian-war--india-pakistan-war-of-1971--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "india-pakistan-war-of-1971",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
       "created": "2026-09-21",
       "from": "sino-indian-war",
       "id": "sino-indian-war--indo-pakistani-war-of-1965--enabled",
@@ -34695,36 +33855,6 @@
       "status": "active",
       "to": "soviet-afghan-war",
       "type": "enabled"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "six-day-war",
-      "id": "six-day-war--first-intifada--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "first-intifada",
-      "type": "caused"
     },
     {
       "authors": [
@@ -38134,66 +37264,6 @@
       "cites": [
         "wikipedia-en"
       ],
-      "created": "2026-12-21",
-      "from": "thirty-years-war",
-      "id": "thirty-years-war--1629-1631-italian-plague--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "1629-1631-italian-plague",
-      "type": "caused"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "thirty-years-war",
-      "id": "thirty-years-war--age-of-enlightenment--reacted-to",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-B",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "age-of-enlightenment",
-      "type": "reacted-to"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
       "created": "2026-09-25",
       "from": "thirty-years-war",
       "id": "thirty-years-war--portuguese-restoration-war--enabled",
@@ -41170,36 +40240,6 @@
       "status": "active",
       "to": "war-of-the-austrian-succession",
       "type": "enabled"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "war-of-the-austrian-succession",
-      "id": "war-of-the-austrian-succession--seven-years-war--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "seven-years-war",
-      "type": "caused"
     },
     {
       "authors": [

@@ -1091,49 +1091,49 @@
   },
   "explanationShards": [
     {
-      "file": "index/explanations-1400-1499-4cabed6f7650.json",
+      "file": "index/explanations-1400-1499-4c7290db04b6.json",
       "from": 1400,
       "to": 1499
     },
     {
-      "file": "index/explanations-1500-1599-a68a1977e60e.json",
+      "file": "index/explanations-1500-1599-4a414c0bbbff.json",
       "from": 1500,
       "to": 1599
     },
     {
-      "file": "index/explanations-1600-1699-bd00b4b36b3b.json",
+      "file": "index/explanations-1600-1699-57b57d3e4b37.json",
       "from": 1600,
       "to": 1699
     },
     {
-      "file": "index/explanations-1700-1799-266e0fd97e7f.json",
+      "file": "index/explanations-1700-1799-cc5f5c669b4a.json",
       "from": 1700,
       "to": 1799
     },
     {
-      "file": "index/explanations-1800-1899-2f7b08a424a6.json",
+      "file": "index/explanations-1800-1899-22843002d724.json",
       "from": 1800,
       "to": 1899
     },
     {
-      "file": "index/explanations-1900-1999-a5491dfc4459.json",
+      "file": "index/explanations-1900-1999-636ae9ce1372.json",
       "from": 1900,
       "to": 1999
     },
     {
-      "file": "index/explanations-2000-2099-2c122e6f4caa.json",
+      "file": "index/explanations-2000-2099-962c0548537e.json",
       "from": 2000,
       "to": 2099
     }
   ],
   "files": {
-    "citers": "index/citers-e4c957ecbb4c",
-    "core": "index/core-9bb619eadcdd.json",
+    "citers": "index/citers-7a1ea8cec010",
+    "core": "index/core-67f5572f5b3a.json",
     "grounds": "index/grounds-2f59ca9d4d5c.json",
     "presences": "index/presences-8ed0e0b86ad1.json",
-    "review": "index/review-5a5a415d22ea.json",
-    "search": "index/search-cbe4c07b4c2d.json",
-    "sources": "index/sources-4a1f2b62bdb7.json",
+    "review": "index/review-1065380aa358.json",
+    "search": "index/search-a9d1250305bd.json",
+    "sources": "index/sources-1f8e816d7ef3.json",
     "territories": "index/territories-826f06a57284.json"
   },
   "historyShards": [
@@ -1187,49 +1187,49 @@
       "to": 2099
     },
     {
-      "file": "index/history-edge-1400-1499-ca7c7f55b50f.json",
+      "file": "index/history-edge-1400-1499-ab45322103fc.json",
       "from": 1400,
       "key": "1400-1499",
       "kind": "edge",
       "to": 1499
     },
     {
-      "file": "index/history-edge-1500-1599-f2aa4f892817.json",
+      "file": "index/history-edge-1500-1599-cb79c771bf25.json",
       "from": 1500,
       "key": "1500-1599",
       "kind": "edge",
       "to": 1599
     },
     {
-      "file": "index/history-edge-1600-1699-e6832f2a7d41.json",
+      "file": "index/history-edge-1600-1699-ee67c4f2242a.json",
       "from": 1600,
       "key": "1600-1699",
       "kind": "edge",
       "to": 1699
     },
     {
-      "file": "index/history-edge-1700-1799-2735ad2f56dc.json",
+      "file": "index/history-edge-1700-1799-ade9a3468b3a.json",
       "from": 1700,
       "key": "1700-1799",
       "kind": "edge",
       "to": 1799
     },
     {
-      "file": "index/history-edge-1800-1899-a4a65e0ec956.json",
+      "file": "index/history-edge-1800-1899-376d4f4ac544.json",
       "from": 1800,
       "key": "1800-1899",
       "kind": "edge",
       "to": 1899
     },
     {
-      "file": "index/history-edge-1900-1999-3adb20ed525c.json",
+      "file": "index/history-edge-1900-1999-fc9586dcbb89.json",
       "from": 1900,
       "key": "1900-1999",
       "kind": "edge",
       "to": 1999
     },
     {
-      "file": "index/history-edge-2000-2099-28a9d09c531e.json",
+      "file": "index/history-edge-2000-2099-b980e809ff35.json",
       "from": 2000,
       "key": "2000-2099",
       "kind": "edge",
@@ -1571,8 +1571,8 @@
     }
   },
   "links": {
-    "active": 1522,
-    "explained": 1522
+    "active": 1490,
+    "explained": 1490
   },
   "officesByEvent": {
     "1908-portuguese-legislative-election": [
