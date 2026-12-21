@@ -714,8 +714,11 @@ The second round read all 7,535 articles in the cache with `--between`
 third event, those that pair two linked events, and those with only a wider
 causal word. Both readers named the same cause and type for 691. 187 of
 those were dropped because the cause they named starts after the effect.
-460 links went to the writers and 448 were written. The atlas went from
-1,447 to 1,950 active links in the day. A sample of fifteen read by the
+460 links went to the writers and 448 were written. Two of them were then
+retracted: they quote "Battle of Vienna" for the record
+`second-turkish-siege-of-vienna`, whose English title redirects there, at a
+later revision than `battle-of-vienna` cites. The atlas went from 1,447 to
+1,948 active links in the day. A sample of fifteen read by the
 assistant had one or two weak links, where the sentence names a policy
 rather than a cause.
 
@@ -730,6 +733,9 @@ lead back), six events kept a parent that a new filing already contained, and
 **What waits for the owner.**
 - The first screen: about 2,500 main events at rest. The proposal is to draw
   the 150 to 200 with the most Wikipedia sitelinks and the rest on zoom.
+- `second-turkish-siege-of-vienna` (Q7222682) and `battle-of-vienna`
+  (Q200855) are one article on English Wikipedia. One of them should be
+  merged into the other.
 - `list-of-indigenous-rebellions-in-mexico-and-central-america` is a list
   page held as an event, and the 28 United States Congress terms are
   legislatures. Both should be retracted.
