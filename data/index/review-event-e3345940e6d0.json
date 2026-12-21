@@ -79160,10 +79160,7 @@
       "origin": {
         "tool": "wikidata"
       },
-      "parent": [
-        "great-turkish-war",
-        "polish-ottoman-war-1683-1699"
-      ],
+      "parent": "polish-ottoman-war-1683-1699",
       "review": {
         "flags": [
           "imported-facts",
@@ -79172,7 +79169,7 @@
         ],
         "status": "draft"
       },
-      "revised": null,
+      "revised": "2026-12-21",
       "status": "active",
       "title": "Battle of Podhajce (1698)"
     },
@@ -85473,10 +85470,7 @@
       "origin": {
         "tool": "wikidata"
       },
-      "parent": [
-        "english-wars-scandinavia",
-        "gunboat-war"
-      ],
+      "parent": "gunboat-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -85486,7 +85480,7 @@
         ],
         "status": "draft"
       },
-      "revised": null,
+      "revised": "2026-12-21",
       "status": "active",
       "title": "Battle of Saltholm"
     },
@@ -99732,10 +99726,7 @@
       "origin": {
         "tool": "wikidata"
       },
-      "parent": [
-        "irish-rebellion-of-1798",
-        "french-revolutionary-wars"
-      ],
+      "parent": "irish-rebellion-of-1798",
       "review": {
         "flags": [
           "imported-facts",
@@ -99745,7 +99736,7 @@
         ],
         "status": "draft"
       },
-      "revised": null,
+      "revised": "2026-12-21",
       "status": "active",
       "title": "Battle of Tory Island"
     },
@@ -106595,10 +106586,7 @@
       "origin": {
         "tool": "wikidata"
       },
-      "parent": [
-        "wars-of-the-three-kingdoms",
-        "english-civil-war"
-      ],
+      "parent": "english-civil-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -106608,7 +106596,7 @@
         ],
         "status": "draft"
       },
-      "revised": null,
+      "revised": "2026-12-21",
       "status": "active",
       "title": "Battle of Worcester"
     },
@@ -107671,10 +107659,7 @@
       "origin": {
         "tool": "wikidata"
       },
-      "parent": [
-        "english-wars-scandinavia",
-        "gunboat-war"
-      ],
+      "parent": "gunboat-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -107684,7 +107669,7 @@
         ],
         "status": "draft"
       },
-      "revised": null,
+      "revised": "2026-12-21",
       "status": "active",
       "title": "Battle of Zealand Point"
     },
