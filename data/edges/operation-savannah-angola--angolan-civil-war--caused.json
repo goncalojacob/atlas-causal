@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "operation-savannah-angola--angolan-civil-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Operation Savannah (Angola)\", revision 1370699279"
+    }
+  ],
+  "from": "operation-savannah-angola",
+  "to": "angolan-civil-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Operation Savannah (Angola)\" (revision 1370699279) says: \"The operation also materially influenced the subsequent Angolan Civil War.\" The edge reads that sentence as: Operation Savannah (Angola) caused Angolan Civil War, and nothing more.",
+  "dispute": null
+}

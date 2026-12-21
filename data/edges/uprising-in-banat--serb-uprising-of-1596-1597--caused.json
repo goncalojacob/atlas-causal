@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "uprising-in-banat--serb-uprising-of-1596-1597--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Serb uprising of 1596–1597\", revision 1370737834"
+    }
+  ],
+  "from": "uprising-in-banat",
+  "to": "serb-uprising-of-1596-1597",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Serb uprising of 1596–1597\" (revision 1370737834) says: \"The uprising broke out in the aftermath of the failed Banat Uprising in 1594 and the burning of Saint Sava's relics on 27 April 1595; it included the tribes of Bjelopavlići, Drobnjaci, Nikšić, and Piva.\" The edge reads that sentence as: Uprising in Banat caused Serb uprising of 1596–1597, and nothing more.",
+  "dispute": null
+}

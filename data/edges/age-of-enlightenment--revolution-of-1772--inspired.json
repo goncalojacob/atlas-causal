@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "age-of-enlightenment--revolution-of-1772--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Revolution of 1772\", revision 1370707002"
+    }
+  ],
+  "from": "age-of-enlightenment",
+  "to": "revolution-of-1772",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Revolution of 1772\" (revision 1370707002) says: \"Gustav approached this task with great enthusiasm, inspired as much by a burning zeal for his country's welfare as by the reformist fervor of the Age of Enlightenment.\" The edge reads that sentence as: Age of Enlightenment inspired Revolution of 1772, and nothing more.",
+  "dispute": null
+}

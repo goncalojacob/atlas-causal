@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-york--battle-of-lake-erie--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of York\", revision 1379529290"
+    }
+  ],
+  "from": "battle-of-york",
+  "to": "battle-of-lake-erie",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of York\" (revision 1379529290) says: \"The effects of the capture of York were probably most significant on Lake Erie; the capture of the ordnance and supplies destined for the British squadron there contributed to the defeat of the British squadron at the Battle of Lake Erie.\" The edge reads that sentence as: Battle of York caused Battle of Lake Erie, and nothing more.",
+  "dispute": null
+}

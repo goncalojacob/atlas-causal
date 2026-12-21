@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "age-of-enlightenment--venezuelan-war-of-independence--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Venezuelan War of Independence\", revision 1376108556"
+    }
+  ],
+  "from": "age-of-enlightenment",
+  "to": "venezuelan-war-of-independence",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Venezuelan War of Independence\" (revision 1376108556) says: \"Persons such as Francisco de Miranda, a long-term Venezuelan expatriate, and Simón Bolívar, a young, Criollo aristocrat—both influenced by Age of Enlightenment ideas and the example of the French Revolution—led the movement.\" The edge reads that sentence as: Age of Enlightenment inspired Venezuelan War of Independence, and nothing more.",
+  "dispute": null
+}

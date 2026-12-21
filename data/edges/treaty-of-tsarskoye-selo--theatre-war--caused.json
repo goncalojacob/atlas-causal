@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-tsarskoye-selo--theatre-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Tsarskoye Selo\", revision 1350773552"
+    }
+  ],
+  "from": "treaty-of-tsarskoye-selo",
+  "to": "theatre-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Tsarskoye Selo\" (revision 1350773552) says: \"The alliance which shortly followed (contemporaneously called the \"Eternal Alliance\" (Danish: Den Evige Alliance)) tied Denmark's foreign policy to Russia's and led directly to Danish-Norwegian involvement in the Theatre War of 1788–1789 and the Dano-Swedish War of 1808–09.\" The edge reads that sentence as: Treaty of Tsarskoye Selo caused Theatre War, and nothing more.",
+  "dispute": null
+}

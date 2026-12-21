@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-wilson-s-creek--first-battle-of-lexington--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Wilson's Creek\", revision 1381887028"
+    }
+  ],
+  "from": "battle-of-wilson-s-creek",
+  "to": "first-battle-of-lexington",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Wilson's Creek\" (revision 1381887028) says: \"The victory at Wilson's Creek also allowed Price to lead the Missouri State Guard north in a campaign culminating at the siege of Lexington, Missouri.\" The edge reads that sentence as: Battle of Wilson's Creek made First Battle of Lexington possible, and nothing more.",
+  "dispute": null
+}

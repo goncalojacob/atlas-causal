@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "polish-russian-war-of-1792--grodno-sejm--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Grodno Sejm\", revision 1363791922"
+    }
+  ],
+  "from": "polish-russian-war-of-1792",
+  "to": "grodno-sejm",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Grodno Sejm\" (revision 1363791922) says: \"The Sejm was called to Grodno by the Russian Empire after the Polish–Russian War of 1792 ended with the victory of Russia and its allies, the Targowica Confederation, in order to confirm Russian demands.\" The edge reads that sentence as: Grodno Sejm was a response to Polish–Russian War of 1792, and nothing more.",
+  "dispute": null
+}

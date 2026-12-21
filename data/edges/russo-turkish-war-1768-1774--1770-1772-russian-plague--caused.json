@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "russo-turkish-war-1768-1774--1770-1772-russian-plague--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"1770–1772 Russian plague\", revision 1379719836"
+    }
+  ],
+  "from": "russo-turkish-war-1768-1774",
+  "to": "1770-1772-russian-plague",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"1770–1772 Russian plague\" (revision 1379719836) says: \"The bubonic plague epidemic that originated in the Moldavian theatre of the 1768–1774 Russian-Turkish war in January 1770 swept northward through Ukraine and central Russia, peaking in Moscow in September 1771 and causing the Plague Riot.\" The edge reads that sentence as: Russo-Turkish War (1768–1774) caused 1770–1772 Russian plague, and nothing more.",
+  "dispute": null
+}

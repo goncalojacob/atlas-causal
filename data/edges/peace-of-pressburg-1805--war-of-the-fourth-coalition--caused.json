@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "peace-of-pressburg-1805--war-of-the-fourth-coalition--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Ulm campaign\", revision 1370752254"
+    }
+  ],
+  "from": "peace-of-pressburg-1805",
+  "to": "war-of-the-fourth-coalition",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Ulm campaign\" (revision 1370752254) says: \"The resulting Treaty of Pressburg in late December brought the Third Coalition to an end and established Napoleonic France as the major power in Central Europe, which led to the War of the Fourth Coalition against the Kingdom of Prussia and Russia the following year.\" The edge reads that sentence as: Peace of Pressburg (1805) caused War of the Fourth Coalition, and nothing more.",
+  "dispute": null
+}

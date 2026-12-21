@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "five-days-of-milan--first-italian-war-of-independence--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"First Italian War of Independence\", revision 1379230956"
+    }
+  ],
+  "from": "five-days-of-milan",
+  "to": "first-italian-war-of-independence",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"First Italian War of Independence\" (revision 1379230956) says: \"It was precipitated by riots in the cities of Milan (Five Days) and Venice, which rebelled against Austria and established governments.\" The edge reads that sentence as: Five Days of Milan caused First Italian War of Independence, and nothing more.",
+  "dispute": null
+}

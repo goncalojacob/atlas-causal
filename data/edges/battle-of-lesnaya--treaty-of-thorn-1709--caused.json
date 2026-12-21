@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-lesnaya--treaty-of-thorn-1709--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Lesnaya\", revision 1374674376"
+    }
+  ],
+  "from": "battle-of-lesnaya",
+  "to": "treaty-of-thorn-1709",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Lesnaya\" (revision 1374674376) says: \"As a result, the anti-Swedish coalition resurrected with the treaties of Thorn and Copenhagen later that year.\" The edge reads that sentence as: Battle of Lesnaya caused Treaty of Thorn (1709), and nothing more.",
+  "dispute": null
+}

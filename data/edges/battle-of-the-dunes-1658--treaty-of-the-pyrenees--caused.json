@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-the-dunes-1658--treaty-of-the-pyrenees--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Rocroi\", revision 1370587621"
+    }
+  ],
+  "from": "battle-of-the-dunes-1658",
+  "to": "treaty-of-the-pyrenees",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Rocroi\" (revision 1370587621) says: \"Turning to alliance with England, he defeated the Spanish at the Battle of the Dunes and took Dunkirk in 1658, leading to the Treaty of the Pyrenees in 1659.\" The edge reads that sentence as: Battle of the Dunes (1658) caused Treaty of the Pyrenees, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "kinmon-incident--first-choshu-expedition--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Kinmon incident\", revision 1370625872"
+    }
+  ],
+  "from": "kinmon-incident",
+  "to": "first-choshu-expedition",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Kinmon incident\" (revision 1370625872) says: \"The shogunate followed the incident with a retaliatory armed expedition, the First Chōshū expedition, in September 1864.\" The edge reads that sentence as: First Chōshū expedition was a response to Kinmon incident, and nothing more.",
+  "dispute": null
+}

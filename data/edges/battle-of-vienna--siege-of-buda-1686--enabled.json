@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-vienna--siege-of-buda-1686--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Buda (1686)\", revision 1370739853"
+    }
+  ],
+  "from": "battle-of-vienna",
+  "to": "siege-of-buda-1686",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Buda (1686)\" (revision 1370739853) says: \"Following the Ottoman failure in the second siege of Vienna, which started the Great Turkish War, Emperor Leopold I saw the opportunity for a counter-strike and the conquest of Hungary, so that the Hungarian capital Buda could be gained from the Ottomans.\" The edge reads that sentence as: Battle of Vienna made Siege of Buda (1686) possible, and nothing more.",
+  "dispute": null
+}

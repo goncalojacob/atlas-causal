@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-doak-s-stand--treaty-of-dancing-rabbit-creek--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Doak's Stand\", revision 1375720862"
+    }
+  ],
+  "from": "treaty-of-doak-s-stand",
+  "to": "treaty-of-dancing-rabbit-creek",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Doak's Stand\" (revision 1375720862) says: \"This article would later influence Article XIV in the 1830 Treaty of Dancing Rabbit Creek.\" The edge reads that sentence as: Treaty of Doak's Stand inspired Treaty of Dancing Rabbit Creek, and nothing more.",
+  "dispute": null
+}

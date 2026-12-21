@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-revolutionary-wars--sunda-strait-campaign-of-january-1794--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Sunda Strait campaign of January 1794\", revision 1370749005"
+    }
+  ],
+  "from": "french-revolutionary-wars",
+  "to": "sunda-strait-campaign-of-january-1794",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Sunda Strait campaign of January 1794\" (revision 1370749005) says: \"The campaign developed as French forces based on Isle de France reacted more quickly than the British forces in the Indian Ocean to the expansion of the French Revolutionary Wars on 1 February 1793.\" The edge reads that sentence as: Sunda Strait campaign of January 1794 was a response to French Revolutionary Wars, and nothing more.",
+  "dispute": null
+}

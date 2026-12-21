@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "weenen-massacre--battle-of-blood-river--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Blood River\", revision 1370434619"
+    }
+  ],
+  "from": "weenen-massacre",
+  "to": "battle-of-blood-river",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Blood River\" (revision 1370434619) says: \"The trekkers—called Voortrekkers after 1880—chose to retaliate after the betrayal murder of chief Trekker leader Piet Retief and his entire entourage, and ten days later the Weenen/Bloukrans massacre where \"not a soul was spared.\"\" The edge reads that sentence as: Weenen massacre caused Battle of Blood River, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "herzegovina-uprising-1875-1877--april-uprising-of-1876--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Kumanovo uprising\", revision 1379322708"
+    }
+  ],
+  "from": "herzegovina-uprising-1875-1877",
+  "to": "april-uprising-of-1876",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Kumanovo uprising\" (revision 1379322708) says: \"The Herzegovina Uprising (1875–1877), backed unofficially by the states of Serbia and Montenegro, sparked a series of rebellions against the Ottoman Empire throughout Europe, such as the Bulgarian April Uprising and that of Velika Begovica.\" The edge reads that sentence as: Herzegovina uprising (1875–1877) caused April Uprising of 1876, and nothing more.",
+  "dispute": null
+}

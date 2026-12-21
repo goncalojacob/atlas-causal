@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "italian-campaigns-of-the-french-revolutionary-wars--second-treaty-of-san-ildefonso--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Anglo-Spanish War (1796–1808)\", revision 1370428620"
+    }
+  ],
+  "from": "italian-campaigns-of-the-french-revolutionary-wars",
+  "to": "second-treaty-of-san-ildefonso",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Anglo-Spanish War (1796–1808)\" (revision 1370428620) says: \"In 1796, encouraged by massive French gains in the Rhine campaign and the Italian campaign, Spanish prime minister Manuel Godoy signed the Second Treaty of San Ildefonso, establishing a Franco-Spanish alliance and common war against Great Britain.\" The edge reads that sentence as: Italian campaigns of the French Revolutionary Wars caused Second Treaty of San Ildefonso, and nothing more.",
+  "dispute": null
+}

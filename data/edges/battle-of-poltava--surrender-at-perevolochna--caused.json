@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-poltava--surrender-at-perevolochna--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Great Northern War\", revision 1379314713"
+    }
+  ],
+  "from": "battle-of-poltava",
+  "to": "surrender-at-perevolochna",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Great Northern War\" (revision 1379314713) says: \"Charles was crushingly defeated by a larger Russian force under Peter in the Battle of Poltava and fled to the Ottoman Empire while the remains of his army surrendered at Perevolochna.\" The edge reads that sentence as: Battle of Poltava caused Surrender at Perevolochna, and nothing more.",
+  "dispute": null
+}

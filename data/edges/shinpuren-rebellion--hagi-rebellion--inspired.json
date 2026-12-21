@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "shinpuren-rebellion--hagi-rebellion--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Hagi Rebellion\", revision 1370622353"
+    }
+  ],
+  "from": "shinpuren-rebellion",
+  "to": "hagi-rebellion",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Hagi Rebellion\" (revision 1370622353) says: \"Maebara Issei, a disillusioned hero of the Meiji Restoration and former samurai of the Chōshū Domain, planned an attack on Yamaguchi Prefecture officials inspired by the Shinpūren rebellion four days earlier.\" The edge reads that sentence as: Shinpūren rebellion inspired Hagi Rebellion, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-fort-jackson--indian-removal--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Burnt Corn\", revision 1370108303"
+    }
+  ],
+  "from": "treaty-of-fort-jackson",
+  "to": "indian-removal",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Burnt Corn\" (revision 1370108303) says: \"This led to the signing of the Treaty of Fort Jackson and the Muscogee's eventual forced removal to Indian Territory.\" The edge reads that sentence as: Treaty of Fort Jackson caused Indian removal, and nothing more.",
+  "dispute": null
+}

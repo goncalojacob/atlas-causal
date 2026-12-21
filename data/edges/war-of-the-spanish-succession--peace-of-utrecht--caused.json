@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-the-spanish-succession--peace-of-utrecht--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"War of the Quadruple Alliance\", revision 1380426399"
+    }
+  ],
+  "from": "war-of-the-spanish-succession",
+  "to": "peace-of-utrecht",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"War of the Quadruple Alliance\" (revision 1380426399) says: \"Under the 1713 Peace of Utrecht, which ended the War of the Spanish Succession, Spain ceded Sardinia to Austria and Sicily to Savoy.\" The edge reads that sentence as: War of the Spanish Succession caused Peace of Utrecht, and nothing more.",
+  "dispute": null
+}

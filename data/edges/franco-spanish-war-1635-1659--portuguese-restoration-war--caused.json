@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "franco-spanish-war-1635-1659--portuguese-restoration-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Franco-Spanish War (1635–1659)\", revision 1377785411"
+    }
+  ],
+  "from": "franco-spanish-war-1635-1659",
+  "to": "portuguese-restoration-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Franco-Spanish War (1635–1659)\" (revision 1377785411) says: \"Damage to the economy and tax increases imposed to pay for the war led to protests throughout Spanish territories, which in 1640 erupted into open revolts in Portugal and Catalonia.\" The edge reads that sentence as: Franco-Spanish War (1635–1659) caused Portuguese Restoration War, and nothing more.",
+  "dispute": null
+}

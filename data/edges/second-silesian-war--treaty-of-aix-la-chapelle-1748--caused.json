@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "second-silesian-war--treaty-of-aix-la-chapelle-1748--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Kunersdorf\", revision 1380516441"
+    }
+  ],
+  "from": "second-silesian-war",
+  "to": "treaty-of-aix-la-chapelle-1748",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Kunersdorf\" (revision 1380516441) says: \"The 1748 Treaty of Aix-la-Chapelle gave Frederick II of Prussia, known as Frederick the Great, the prosperous province of Silesia as a consequence of the First and Second Silesian Wars.\" The edge reads that sentence as: Second Silesian War caused Treaty of Aix-la-Chapelle (1748), and nothing more.",
+  "dispute": null
+}

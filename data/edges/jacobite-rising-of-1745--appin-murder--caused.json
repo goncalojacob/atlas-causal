@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "jacobite-rising-of-1745--appin-murder--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Appin Murder\", revision 1381283248"
+    }
+  ],
+  "from": "jacobite-rising-of-1745",
+  "to": "appin-murder",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Appin Murder\" (revision 1381283248) says: \"The murder, which took place on the confiscated estate of Clan Stewart of Appin in Lochaber in the west of Scotland, was an act of violent resistance against the large scale clearances taking place on the estate during the aftermath of the Jacobite Rising of 1745.\" The edge reads that sentence as: Jacobite rising of 1745 caused Appin Murder, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "may-revolution--argentine-declaration-of-independence--precondition-of",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"British invasions of the River Plate\", revision 1380767737"
+    }
+  ],
+  "from": "may-revolution",
+  "to": "argentine-declaration-of-independence",
+  "type": "precondition-of",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"British invasions of the River Plate\" (revision 1380767737) says: \"In 1808, Napoleon placed his brother Joseph Bonaparte on the throne of Spain giving the chance in 1810 for the May Revolution to take place, as a prelude to the Declaration of Independence of Argentina of 1816.\" The edge reads that sentence as: May Revolution was a precondition of Argentine Declaration of Independence, and nothing more.",
+  "dispute": null
+}

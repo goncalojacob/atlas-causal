@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "time-of-troubles--treaty-of-stolbovo--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Great Northern War\", revision 1379314713"
+    }
+  ],
+  "from": "time-of-troubles",
+  "to": "treaty-of-stolbovo",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Great Northern War\" (revision 1379314713) says: \"The foreign interventions in Russia during the Time of Troubles resulted in Swedish gains in the Treaty of Stolbovo (1617).\" The edge reads that sentence as: Time of Troubles caused Treaty of Stolbovo, and nothing more.",
+  "dispute": null
+}

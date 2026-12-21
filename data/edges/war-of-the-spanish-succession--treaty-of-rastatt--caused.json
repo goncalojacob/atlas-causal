@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-the-spanish-succession--treaty-of-rastatt--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Rastatt\", revision 1352206476"
+    }
+  ],
+  "from": "war-of-the-spanish-succession",
+  "to": "treaty-of-rastatt",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Rastatt\" (revision 1352206476) says: \"The Treaty of Rastatt was a peace treaty between France and Austria that was concluded on 7 March 1714 in the Baden city of Rastatt to end the War of the Spanish Succession between both countries.\" The edge reads that sentence as: War of the Spanish Succession caused Treaty of Rastatt, and nothing more.",
+  "dispute": null
+}

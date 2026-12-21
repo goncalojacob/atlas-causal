@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-cross-keys--seven-days-battles--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Cross Keys\", revision 1381880366"
+    }
+  ],
+  "from": "battle-of-cross-keys",
+  "to": "seven-days-battles",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Cross Keys\" (revision 1381880366) says: \"Together, the battles of Cross Keys and Port Republic the following day were the decisive victories in Jackson's Valley campaign, forcing the Union armies to retreat and leaving Jackson free to reinforce Gen. Robert E. Lee for the Seven Days Battles outside Richmond, Virginia.\" The edge reads that sentence as: Battle of Cross Keys made Seven Days Battles possible, and nothing more.",
+  "dispute": null
+}

@@ -9998,3 +9998,19 @@ Writer B filed it there because the planner's queue asked for it in item `2026-1
 ## Writer B, 2026-12-21: `atlantic-revolutions`, filed under `age-of-enlightenment` with neither an actor nor a place
 
 Writer B filed it there because the planner's queue asked for it in item `2026-12-21-europe-074`, rank `child-of:age-of-enlightenment`. Its span and its subject put it inside the umbrella.
+
+## Writer A, 2026-12-21: `dutch-portuguese-war`, bare
+
+Writer A imported it from the planner's queue as item `2026-12-21-americas-094`, rank `edges-from-articles`. It names no actor the atlas holds, no place the import could use and no umbrella the queue filed it under, and the planner connects it when it can.
+
+## Writer A, 2026-12-21: `battle-of-anguilla`, filed under `war-of-the-austrian-succession` with neither an actor nor a place
+
+Writer A filed it there because the planner's queue asked for it in item `2026-12-21-americas-163`, rank `edges-from-articles`. Its span and its subject put it inside the umbrella.
+
+## Writer B, 2026-12-21: `battle-of-bunker-hill`, filed under `american-revolutionary-war` with neither an actor nor a place
+
+Writer B filed it there because the planner's queue asked for it in item `2026-12-21-americas-091`, rank `edges-from-articles`. Its span and its subject put it inside the umbrella.
+
+## Writer B, 2026-12-21: `battle-of-the-saintes`, filed under `american-revolutionary-war` with neither an actor nor a place
+
+Writer B filed it there because the planner's queue asked for it in item `2026-12-21-americas-112`, rank `edges-from-articles`. Its span and its subject put it inside the umbrella.

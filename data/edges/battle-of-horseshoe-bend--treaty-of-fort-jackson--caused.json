@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-horseshoe-bend--treaty-of-fort-jackson--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Fort Jackson\", revision 1376798201"
+    }
+  ],
+  "from": "battle-of-horseshoe-bend",
+  "to": "treaty-of-fort-jackson",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Fort Jackson\" (revision 1376798201) says: \"The Treaty of Fort Jackson (also known as the Treaty with the Creeks, 1814) was signed on August 9, 1814 at Fort Jackson near Wetumpka, Alabama following the defeat of the Red Stick (Upper Creek) resistance by United States allied forces at the Battle of Horseshoe Bend.\" The edge reads that sentence as: Battle of Horseshoe Bend caused Treaty of Fort Jackson, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "peace-of-passau--second-margrave-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Second Margrave War\", revision 1370737137"
+    }
+  ],
+  "from": "peace-of-passau",
+  "to": "second-margrave-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Second Margrave War\" (revision 1370737137) says: \"The Peace of Passau, which provided a conclusion to the Second Schmalkaldic war in August 1553, failed to validate Albert's territorial ambitions, motivating him to continue fighting.\" The edge reads that sentence as: Peace of Passau caused Second Margrave War, and nothing more.",
+  "dispute": null
+}

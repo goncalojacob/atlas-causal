@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "wahhabi-sack-of-karbala--ottoman-wahhabi-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Expedition to Najd (1817–1818)\", revision 1380705779"
+    }
+  ],
+  "from": "wahhabi-sack-of-karbala",
+  "to": "ottoman-wahhabi-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Expedition to Najd (1817–1818)\" (revision 1380705779) says: \"They then marched to Karbala and sacked it, triggering the Ottoman–Wahhabi war.\" The edge reads that sentence as: Wahhabi sack of Karbala caused Ottoman–Wahhabi war, and nothing more.",
+  "dispute": null
+}

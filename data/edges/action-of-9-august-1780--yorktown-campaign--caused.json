@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "action-of-9-august-1780--yorktown-campaign--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Action of 9 August 1780\", revision 1374354374"
+    }
+  ],
+  "from": "action-of-9-august-1780",
+  "to": "yorktown-campaign",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Action of 9 August 1780\" (revision 1374354374) says: \"This led to the Franco-American victory in Yorktown campaign and Franco-Spanish victory in Invasion of Minorca.\" The edge reads that sentence as: Action of 9 August 1780 caused Yorktown campaign, and nothing more.",
+  "dispute": null
+}

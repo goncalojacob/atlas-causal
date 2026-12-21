@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-mangalore--third-anglo-mysore-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Nedumkotta\", revision 1376998992"
+    }
+  ],
+  "from": "treaty-of-mangalore",
+  "to": "third-anglo-mysore-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Nedumkotta\" (revision 1376998992) says: \"Mysore's actions against Travancore breached the Treaty of Mangalore, which led to further conflict with the British Empire, and the Third Anglo-Mysore War.\" The edge reads that sentence as: Treaty of Mangalore caused Third Anglo-Mysore War, and nothing more.",
+  "dispute": null
+}

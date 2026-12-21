@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "great-northern-war--age-of-liberty--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Age of Liberty\", revision 1378845373"
+    }
+  ],
+  "from": "great-northern-war",
+  "to": "age-of-liberty",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Age of Liberty\" (revision 1378845373) says: \"This shift of power from the monarch to parliament was a direct effect of the Great Northern War.\" The edge reads that sentence as: Great Northern War caused Age of Liberty, and nothing more.",
+  "dispute": null
+}

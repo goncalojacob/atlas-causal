@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-revolution--1804-haitian-massacre--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"1804 Haitian massacre\", revision 1381403436"
+    }
+  ],
+  "from": "french-revolution",
+  "to": "1804-haitian-massacre",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"1804 Haitian massacre\" (revision 1381403436) says: \"In the wake of the French Revolution, he planned to massacre all the French living in Cap-Français.\" The edge reads that sentence as: French Revolution caused 1804 Haitian massacre, and nothing more.",
+  "dispute": null
+}

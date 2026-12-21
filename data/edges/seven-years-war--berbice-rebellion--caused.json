@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "seven-years-war--berbice-rebellion--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Cassard expedition\", revision 1367902109"
+    }
+  ],
+  "from": "seven-years-war",
+  "to": "berbice-rebellion",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Cassard expedition\" (revision 1367902109) says: \"While economic activity in Berbice now increased as compared to the Van Peere years, the Society of Berbice paid smaller Dividends than similar corporations, and continued underinvestment led to supply shortages which, when exacerbated by the Seven Years' War, led to hunger among the enslaved population, a contributing factor to the 1763 Berbice slave uprising.\" The edge reads that sentence as: Seven Years' War caused Berbice Rebellion, and nothing more.",
+  "dispute": null
+}

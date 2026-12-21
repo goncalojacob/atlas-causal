@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-izmail--treaty-of-jassy--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Jassy\", revision 1359845840"
+    }
+  ],
+  "from": "siege-of-izmail",
+  "to": "treaty-of-jassy",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Jassy\" (revision 1359845840) says: \"The signing of peace was strongly influenced by the storming of the Ottoman fortress of Izmail by commander Alexander Vasilyevich Suvorov-Rymniksky.\" The edge reads that sentence as: Siege of Izmail caused Treaty of Jassy, and nothing more.",
+  "dispute": null
+}

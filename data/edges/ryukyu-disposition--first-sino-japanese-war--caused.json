@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "ryukyu-disposition--first-sino-japanese-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Ryukyu Disposition\", revision 1361516881"
+    }
+  ],
+  "from": "ryukyu-disposition",
+  "to": "first-sino-japanese-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Ryukyu Disposition\" (revision 1361516881) says: \"With the Qing government vehemently protesting the annexation, spurred on by hawks advocating armed resolution, the Ryūkyū question became an important contributing factor in the build up to the First Sino-Japanese War.\" The edge reads that sentence as: Ryukyu Disposition caused First Sino-Japanese War, and nothing more.",
+  "dispute": null
+}

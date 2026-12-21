@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "gnadenhutten-massacre--crawford-expedition--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Crawford expedition\", revision 1371180330"
+    }
+  ],
+  "from": "gnadenhutten-massacre",
+  "to": "crawford-expedition",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Crawford expedition\" (revision 1371180330) says: \"The Indigenous combatants executed many of these captives in retaliation for the Gnadenhütten massacre that occurred earlier in the year, in which about 100 peaceful Indigenous people were murdered by Pennsylvanian militiamen.\" The edge reads that sentence as: Crawford expedition was a response to Gnadenhutten massacre, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "winter-war--1940-1944-insurgency-in-chechnya--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"1940–1944 insurgency in Chechnya\", revision 1370279204"
+    }
+  ],
+  "from": "winter-war",
+  "to": "1940-1944-insurgency-in-chechnya",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"1940–1944 insurgency in Chechnya\" (revision 1370279204) says: \"In January 1940, encouraged by the Soviet failures in the Winter War against Finland, Chechen ex-communist intellectual Hasan Israilov and his brother Hussein had established a guerrilla base in the mountains of south-eastern Chechnya, where they worked to organize a unified guerrilla movement to prepare an armed insurrection against the Soviets.\" The edge reads that sentence as: Winter War caused 1940–1944 insurgency in Chechnya, and nothing more.",
+  "dispute": null
+}

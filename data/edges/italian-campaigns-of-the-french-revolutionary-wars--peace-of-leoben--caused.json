@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "italian-campaigns-of-the-french-revolutionary-wars--peace-of-leoben--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"War of the Second Coalition\", revision 1379640362"
+    }
+  ],
+  "from": "italian-campaigns-of-the-french-revolutionary-wars",
+  "to": "peace-of-leoben",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"War of the Second Coalition\" (revision 1379640362) says: \"Napoleon Bonaparte's efforts in the northern Italian campaigns of the French Revolutionary Wars pushed Austrian forces back and resulted in the negotiation of the Treaty of Leoben (18 April 1797) and the Treaty of Campo Formio (October 1797), leaving Britain to fight on alone against France, Spain and the Netherlands.\" The edge reads that sentence as: Italian campaigns of the French Revolutionary Wars caused Peace of Leoben, and nothing more.",
+  "dispute": null
+}

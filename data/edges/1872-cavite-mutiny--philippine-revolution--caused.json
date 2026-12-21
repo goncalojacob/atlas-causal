@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "1872-cavite-mutiny--philippine-revolution--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"1872 Cavite mutiny\", revision 1375754882"
+    }
+  ],
+  "from": "1872-cavite-mutiny",
+  "to": "philippine-revolution",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"1872 Cavite mutiny\" (revision 1375754882) says: \"Many scholars believed that the Cavite mutiny was the beginning of Filipino nationalism that would eventually lead to the Philippine Revolution.\" The edge reads that sentence as: 1872 Cavite mutiny caused Philippine Revolution, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-revolution-of-1848--revolutions-of-1848-in-the-austrian-empire--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Anti-Hungarian Slovak Armed Actions in 1848–1849\", revision 1382295981"
+    }
+  ],
+  "from": "french-revolution-of-1848",
+  "to": "revolutions-of-1848-in-the-austrian-empire",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Anti-Hungarian Slovak Armed Actions in 1848–1849\" (revision 1382295981) says: \"Inspired by the French Revolution of 1848, a popular uprising in Vienna ousted the reactionary government of Prince Klemens von Metternich on 13 March 1848.\" The edge reads that sentence as: French Revolution of 1848 inspired Revolutions of 1848 in the Austrian Empire, and nothing more.",
+  "dispute": null
+}

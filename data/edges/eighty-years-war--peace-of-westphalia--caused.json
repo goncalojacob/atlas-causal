@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "eighty-years-war--peace-of-westphalia--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Dutch Golden Age\", revision 1369700015"
+    }
+  ],
+  "from": "eighty-years-war",
+  "to": "peace-of-westphalia",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Dutch Golden Age\" (revision 1369700015) says: \"The Peace of Westphalia in 1648, which ended the Eighty Years' War between the Dutch Republic and Spain, and the Thirty Years' War between other European powers, brought the Dutch Republic formal recognition and independence from the Spanish crown.\" The edge reads that sentence as: Eighty Years' War caused Peace of Westphalia, and nothing more.",
+  "dispute": null
+}

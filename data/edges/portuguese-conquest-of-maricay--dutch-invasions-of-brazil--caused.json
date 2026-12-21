@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "portuguese-conquest-of-maricay--dutch-invasions-of-brazil--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Portuguese Conquest of Maricay\", revision 1370704725"
+    }
+  ],
+  "from": "portuguese-conquest-of-maricay",
+  "to": "dutch-invasions-of-brazil",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Portuguese Conquest of Maricay\" (revision 1370704725) says: \"Taking place one year before the Capture of Bahia, the battle is one of the events leading to thirty years of war between the Portuguese and Dutch in Brazil.\" The edge reads that sentence as: Portuguese Conquest of Maricay caused Dutch invasions of Brazil, and nothing more.",
+  "dispute": null
+}

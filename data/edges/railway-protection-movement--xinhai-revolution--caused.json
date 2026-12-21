@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "railway-protection-movement--xinhai-revolution--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Railway Protection Movement\", revision 1361142110"
+    }
+  ],
+  "from": "railway-protection-movement",
+  "to": "xinhai-revolution",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Railway Protection Movement\" (revision 1361142110) says: \"The movement, centered in Sichuan province, expressed mass discontent with Qing rule, galvanized anti-Qing groups and contributed to the outbreak of the 1911 Revolution.\" The edge reads that sentence as: Railway Protection Movement caused Xinhai Revolution, and nothing more.",
+  "dispute": null
+}

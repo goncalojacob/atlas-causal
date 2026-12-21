@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-tientsin--battle-of-taku-forts-1859--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Taku Forts (1858)\", revision 1370590408"
+    }
+  ],
+  "from": "treaty-of-tientsin",
+  "to": "battle-of-taku-forts-1859",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Taku Forts (1858)\" (revision 1370590408) says: \"However, the first phase of the Second Opium War would end with the Treaties of Tianjin and the forts were returned to the hands of the Qing Army, leading to the Second Battle of Taku Forts in 1859.\" The edge reads that sentence as: Treaty of Tientsin caused Battle of Taku Forts (1859), and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "american-revolution--pernambucan-revolution--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Pernambucan revolution\", revision 1382665108"
+    }
+  ],
+  "from": "american-revolution",
+  "to": "pernambucan-revolution",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Pernambucan revolution\" (revision 1382665108) says: \"The conspiracy was inspired by the French Revolution and the American Revolution.\" The edge reads that sentence as: American Revolution inspired Pernambucan revolution, and nothing more.",
+  "dispute": null
+}

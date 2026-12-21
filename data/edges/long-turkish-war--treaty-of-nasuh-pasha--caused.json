@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "long-turkish-war--treaty-of-nasuh-pasha--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Nasuh Pasha\", revision 1381667489"
+    }
+  ],
+  "from": "long-turkish-war",
+  "to": "treaty-of-nasuh-pasha",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Nasuh Pasha\" (revision 1381667489) says: \"The Ottoman Empire was engaged in a long and costly war against the Holy Roman Empire, the so called Long war (1593–1606), and there were a series of revolts in Anatolia called the Celali rebellions.\" The edge reads that sentence as: Long Turkish War caused Treaty of Nasuh Pasha, and nothing more.",
+  "dispute": null
+}

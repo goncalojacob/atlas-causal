@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-verdun-1792--september-massacres--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"War of the First Coalition\", revision 1375968107"
+    }
+  ],
+  "from": "battle-of-verdun-1792",
+  "to": "september-massacres",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"War of the First Coalition\" (revision 1375968107) says: \"The capture of Verdun (2 September 1792) triggered the September massacres in Paris.\" The edge reads that sentence as: Battle of Verdun (1792) caused September Massacres, and nothing more.",
+  "dispute": null
+}

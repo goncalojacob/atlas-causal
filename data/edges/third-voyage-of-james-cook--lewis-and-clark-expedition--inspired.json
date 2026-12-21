@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "third-voyage-of-james-cook--lewis-and-clark-expedition--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Lewis and Clark Expedition\", revision 1375186446"
+    }
+  ],
+  "from": "third-voyage-of-james-cook",
+  "to": "lewis-and-clark-expedition",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Lewis and Clark Expedition\" (revision 1375186446) says: \"Jefferson had also read Captain James Cook's A Voyage to the Pacific Ocean (London, 1784), an account of Cook's third voyage, and Le Page du Pratz's The History of Louisiana (London, 1763), all of which greatly influenced his decision to send an expedition.\" The edge reads that sentence as: Third voyage of James Cook inspired Lewis and Clark Expedition, and nothing more.",
+  "dispute": null
+}

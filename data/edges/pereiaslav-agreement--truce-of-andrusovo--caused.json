@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "pereiaslav-agreement--truce-of-andrusovo--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Pereiaslav Agreement\", revision 1379930513"
+    }
+  ],
+  "from": "pereiaslav-agreement",
+  "to": "truce-of-andrusovo",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Pereiaslav Agreement\" (revision 1379930513) says: \"The Pereyaslav treaty led to the outbreak of the Russo-Polish War (1654-1667) and in 1667 to the Truce of Andrusovo, in which eastern Ukraine was ceded by Poland to Russia (in practice it meant a limited recovery of western Ukraine by the Commonwealth).\" The edge reads that sentence as: Pereiaslav Agreement caused Truce of Andrusovo, and nothing more.",
+  "dispute": null
+}

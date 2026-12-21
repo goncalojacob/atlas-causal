@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "american-revolution--inconfidencia-mineira--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Inconfidência Mineira\", revision 1366234128"
+    }
+  ],
+  "from": "american-revolution",
+  "to": "inconfidencia-mineira",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Inconfidência Mineira\" (revision 1366234128) says: \"The Inconfidência was inspired by the ideals of the French liberal philosophers of the Age of Enlightenment and the successful American Revolution.\" The edge reads that sentence as: American Revolution inspired Inconfidência Mineira, and nothing more.",
+  "dispute": null
+}

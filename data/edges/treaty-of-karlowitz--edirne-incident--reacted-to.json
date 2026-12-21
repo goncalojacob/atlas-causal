@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-karlowitz--edirne-incident--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Edirne Incident\", revision 1369109851"
+    }
+  ],
+  "from": "treaty-of-karlowitz",
+  "to": "edirne-incident",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Edirne Incident\" (revision 1369109851) says: \"The revolt was a reaction to the consequences of the Treaty of Karlowitz and Sultan Mustafa II's absence from the capital.\" The edge reads that sentence as: Edirne Incident was a response to Treaty of Karlowitz, and nothing more.",
+  "dispute": null
+}

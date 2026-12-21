@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "swedish-war-of-liberation--dacke-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Dacke War\", revision 1381777841"
+    }
+  ],
+  "from": "swedish-war-of-liberation",
+  "to": "dacke-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Dacke War\" (revision 1381777841) says: \"Dacke and his followers were dissatisfied with the heavy tax burden, the introduction of Lutheranism, and the confiscation of Church property (the confiscation and taxes were introduced to pay for the Swedish War of Liberation that had brought Gustav Vasa to power).\" The edge reads that sentence as: Swedish War of Liberation caused Dacke War, and nothing more.",
+  "dispute": null
+}

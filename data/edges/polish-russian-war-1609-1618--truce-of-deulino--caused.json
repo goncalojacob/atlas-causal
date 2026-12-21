@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "polish-russian-war-1609-1618--truce-of-deulino--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Polish–Russian War (1609–1618)\", revision 1372018256"
+    }
+  ],
+  "from": "polish-russian-war-1609-1618",
+  "to": "truce-of-deulino",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Polish–Russian War (1609–1618)\" (revision 1372018256) says: \"With little military action between 1612 and 1617, the war finally ended in 1618 with the Truce of Deulino, which granted the Polish–Lithuanian Commonwealth certain territorial concessions but preserved Russia's independence.\" The edge reads that sentence as: Polish–Russian War (1609–1618) caused Truce of Deulino, and nothing more.",
+  "dispute": null
+}

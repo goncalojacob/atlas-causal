@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "peace-of-travendal--battle-of-narva-1700--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Constantinople (1700)\", revision 1267265162"
+    }
+  ],
+  "from": "peace-of-travendal",
+  "to": "battle-of-narva-1700",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Constantinople (1700)\" (revision 1267265162) says: \"As a consequence, the Russian attack was delayed to a point where Denmark-Norway was already defeated when Peter the Great marched his army out of Moscow, enabling Sweden to face the Russian attack on Ingria and successfully repulse it.\" The edge reads that sentence as: Peace of Travendal made Battle of Narva (1700) possible, and nothing more.",
+  "dispute": null
+}

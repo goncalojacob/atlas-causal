@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "great-chicago-fire--panic-of-1873--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Panic of 1873\", revision 1382374938"
+    }
+  ],
+  "from": "great-chicago-fire",
+  "to": "panic-of-1873",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Panic of 1873\" (revision 1382374938) says: \"American inflation, rampant speculative investments (overwhelmingly in railroads), the demonetization of silver in Germany and the United States, ripples from economic dislocation in Europe resulting from the Franco-Prussian War (1870–1871), and major property losses in the Great Chicago Fire (1871) and the Great Boston Fire (1872) all contributed to a massive strain on bank reserves, which in New York City plummeted from $50 million to $17 million between September and October 1873.\" The edge reads that sentence as: Great Chicago Fire caused Panic of 1873, and nothing more.",
+  "dispute": null
+}

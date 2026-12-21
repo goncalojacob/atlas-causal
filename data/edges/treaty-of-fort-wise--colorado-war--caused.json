@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-fort-wise--colorado-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Fort Wise\", revision 1327612082"
+    }
+  ],
+  "from": "treaty-of-fort-wise",
+  "to": "colorado-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Fort Wise\" (revision 1327612082) says: \"Different responses to the treaty became a source of conflict between whites and Indians, leading to the Colorado War of 1864, including the Sand Creek Massacre.\" The edge reads that sentence as: Treaty of Fort Wise caused Colorado War, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-1812--rush-bagot-treaty--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Rush–Bagot Treaty\", revision 1332209002"
+    }
+  ],
+  "from": "war-of-1812",
+  "to": "rush-bagot-treaty",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Rush–Bagot Treaty\" (revision 1332209002) says: \"The origins of the Rush–Bagot Treaty can be traced to diplomatic efforts following the War of 1812, as both Great Britain and the United States sought to reduce military tensions and avoid a costly arms race on the Great Lakes.\" The edge reads that sentence as: War of 1812 caused Rush–Bagot Treaty, and nothing more.",
+  "dispute": null
+}

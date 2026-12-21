@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-cepeda-1820--treaty-of-pilar--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Argentine War of Independence\", revision 1375018429"
+    }
+  ],
+  "from": "battle-of-cepeda-1820",
+  "to": "treaty-of-pilar",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Argentine War of Independence\" (revision 1375018429) says: \"The Battle of Cepeda ended in a federalist victory, which rejected the 1819 Constitution and led to the Treaty of Pilar.\" The edge reads that sentence as: Battle of Cepeda (1820) caused Treaty of Pilar, and nothing more.",
+  "dispute": null
+}

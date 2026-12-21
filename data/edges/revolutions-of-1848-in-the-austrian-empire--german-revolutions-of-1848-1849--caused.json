@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "revolutions-of-1848-in-the-austrian-empire--german-revolutions-of-1848-1849--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"German revolutions of 1848–1849\", revision 1381752888"
+    }
+  ],
+  "from": "revolutions-of-1848-in-the-austrian-empire",
+  "to": "german-revolutions-of-1848-1849",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"German revolutions of 1848–1849\" (revision 1381752888) says: \"The March Revolution in Vienna was a catalyst to revolution throughout the German states.\" The edge reads that sentence as: Revolutions of 1848 in the Austrian Empire caused German revolutions of 1848–1849, and nothing more.",
+  "dispute": null
+}

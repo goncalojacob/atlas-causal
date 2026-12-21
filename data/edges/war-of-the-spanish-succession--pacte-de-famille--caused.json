@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-the-spanish-succession--pacte-de-famille--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Pacte de Famille\", revision 1368931380"
+    }
+  ],
+  "from": "war-of-the-spanish-succession",
+  "to": "pacte-de-famille",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Pacte de Famille\" (revision 1368931380) says: \"As part of the settlement of the War of the Spanish Succession that brought the House of Bourbon of France to the throne of Spain, Spain and France made a series of agreements that did not unite the two thrones, but did lead to cooperation and military alliance on a defined basis.\" The edge reads that sentence as: War of the Spanish Succession caused Pacte de Famille, and nothing more.",
+  "dispute": null
+}

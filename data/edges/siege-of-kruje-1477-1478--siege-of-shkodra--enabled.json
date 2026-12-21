@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-kruje-1477-1478--siege-of-shkodra--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Krujë (1477–1478)\", revision 1381558849"
+    }
+  ],
+  "from": "siege-of-kruje-1477-1478",
+  "to": "siege-of-shkodra",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Krujë (1477–1478)\" (revision 1381558849) says: \"Its fall ended several decades in which the fortress had repeatedly resisted major Ottoman attacks and allowed Mehmed to concentrate his campaign on the remaining Venetian strongholds in northern Albania, particularly Shkodër.\" The edge reads that sentence as: Siege of Krujë (1477–1478) made Siege of Shkodra possible, and nothing more.",
+  "dispute": null
+}

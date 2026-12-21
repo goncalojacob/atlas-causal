@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-vienna-1725--treaty-of-hanover-1725--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Vienna (1725)\", revision 1309515424"
+    }
+  ],
+  "from": "treaty-of-vienna-1725",
+  "to": "treaty-of-hanover-1725",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Vienna (1725)\" (revision 1309515424) says: \"This Viennese alliance caused Austria to withdraw from the Quadruple Alliance, resulting in a diplomatic shift which led other great powers to coalesce into the Hanoverian Alliance months later in September.\" The edge reads that sentence as: Treaty of Vienna (1725) caused Treaty of Hanover (1725), and nothing more.",
+  "dispute": null
+}

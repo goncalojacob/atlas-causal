@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "union-of-arras--union-of-utrecht--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Union of Utrecht\", revision 1377725326"
+    }
+  ],
+  "from": "union-of-arras",
+  "to": "union-of-utrecht",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Union of Utrecht\" (revision 1377725326) says: \"The treaty was a reaction of the Protestant provinces to the 1579 Union of Arras (Dutch: Unie van Atrecht), in which two southern provinces and a city declared their support for Roman Catholic Spain.\" The edge reads that sentence as: Union of Utrecht was a response to Union of Arras, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "pacte-de-famille--seven-years-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"First Cevallos expedition\", revision 1370619263"
+    }
+  ],
+  "from": "pacte-de-famille",
+  "to": "seven-years-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"First Cevallos expedition\" (revision 1370619263) says: \"In 1762, Spain entered the Seven Years' War on the side of France as part of the Family Compact, motivated in part by diplomatic efforts on the part of the French government.\" The edge reads that sentence as: Pacte de Famille caused Seven Years' War, and nothing more.",
+  "dispute": null
+}

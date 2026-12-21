@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-cau-giay-1883--sino-french-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Cầu Giấy (1883)\", revision 1370438104"
+    }
+  ],
+  "from": "battle-of-cau-giay-1883",
+  "to": "sino-french-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Cầu Giấy (1883)\" (revision 1370438104) says: \"Liu's decision to commit the Black Flag Army against the French was to have profound consequences, setting in train a chain of events that culminated eventually in the Sino-French War (August 1884–April 1885).\" The edge reads that sentence as: Battle of Cầu Giấy (1883) caused Sino-French War, and nothing more.",
+  "dispute": null
+}

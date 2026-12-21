@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-the-fifth-coalition--1809-gottscheer-rebellion--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"War of the Fifth Coalition\", revision 1371442339"
+    }
+  ],
+  "from": "war-of-the-fifth-coalition",
+  "to": "1809-gottscheer-rebellion",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"War of the Fifth Coalition\" (revision 1371442339) says: \"The war led to the Tyrolean Rebellion, the 1809 Gottscheer rebellion and rebellions in Italy which, although suppressed, foreshadowed future nationalist and anti-French risings.\" The edge reads that sentence as: War of the Fifth Coalition caused 1809 Gottscheer rebellion, and nothing more.",
+  "dispute": null
+}

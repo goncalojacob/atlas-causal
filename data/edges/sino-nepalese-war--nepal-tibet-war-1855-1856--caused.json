@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "sino-nepalese-war--nepal-tibet-war-1855-1856--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Nepal–Tibet War (1855–1856)\", revision 1376162858"
+    }
+  ],
+  "from": "sino-nepalese-war",
+  "to": "nepal-tibet-war-1855-1856",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Nepal–Tibet War (1855–1856)\" (revision 1376162858) says: \"Since the Sino-Nepalese War of 1792, the Nepalese government had renounced all claims of influence in Tibet and maintained a policy of non-intervention in its affairs.\" The edge reads that sentence as: Sino-Nepalese War caused Nepal–Tibet War (1855–1856), and nothing more.",
+  "dispute": null
+}

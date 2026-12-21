@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "italian-campaigns-of-the-french-revolutionary-wars--war-of-the-first-coalition--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of the Nile\", revision 1372980990"
+    }
+  ],
+  "from": "italian-campaigns-of-the-french-revolutionary-wars",
+  "to": "war-of-the-first-coalition",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of the Nile\" (revision 1372980990) says: \"Napoleon Bonaparte's victories in northern Italy over the Austrian Empire helped secure victory for the French in the War of the First Coalition in 1797, and Great Britain remained the only major European power still at war with the French Republic.\" The edge reads that sentence as: Italian campaigns of the French Revolutionary Wars caused War of the First Coalition, and nothing more.",
+  "dispute": null
+}

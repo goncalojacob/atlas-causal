@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-frohnhofen--battle-of-aschaffenburg-1866--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Frohnhofen\", revision 1370110568"
+    }
+  ],
+  "from": "battle-of-frohnhofen",
+  "to": "battle-of-aschaffenburg-1866",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Frohnhofen\" (revision 1370110568) says: \"It thus secured the Spessart crossings and created favorable conditions for the Battle of Aschaffenburg around the Main crossing the next day.\" The edge reads that sentence as: Battle of Frohnhofen made Battle of Aschaffenburg (1866) possible, and nothing more.",
+  "dispute": null
+}

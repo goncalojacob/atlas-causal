@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-austerlitz--peace-of-pressburg-1805--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Wagram\", revision 1379893251"
+    }
+  ],
+  "from": "battle-of-austerlitz",
+  "to": "peace-of-pressburg-1805",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Wagram\" (revision 1379893251) says: \"Defeated at Ulm and Austerlitz in 1805 and forced to conclude the humiliating Peace of Pressburg, Austria still possessed a formidable army which, in the years following Austerlitz, had undergone major reforms.\" The edge reads that sentence as: Battle of Austerlitz caused Peace of Pressburg (1805), and nothing more.",
+  "dispute": null
+}

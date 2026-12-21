@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-slankamen--treaty-of-karlowitz--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Slankamen\", revision 1370589530"
+    }
+  ],
+  "from": "battle-of-slankamen",
+  "to": "treaty-of-karlowitz",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Slankamen\" (revision 1370589530) says: \"The Ottoman defeat, followed by the equally disastrous Battle of Zenta, eventually lead to the Treaty of Karlowitz in 1699.\" The edge reads that sentence as: Battle of Slankamen caused Treaty of Karlowitz, and nothing more.",
+  "dispute": null
+}

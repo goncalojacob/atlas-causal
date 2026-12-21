@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-diu-1538--battle-of-suakin-1541--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Suakin (1541)\", revision 1373265699"
+    }
+  ],
+  "from": "siege-of-diu-1538",
+  "to": "battle-of-suakin-1541",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Suakin (1541)\" (revision 1373265699) says: \"Two years after the Ottomans had attacked the Portuguese fortress of Diu in Gujarat, India, the Portuguese Governor of India, Dom Estevão da Gama considered the moment ripe for a retaliatory campaign against the Ottomans in the Red Sea.\" The edge reads that sentence as: Battle of Suakin (1541) was a response to Siege of Diu (1538), and nothing more.",
+  "dispute": null
+}

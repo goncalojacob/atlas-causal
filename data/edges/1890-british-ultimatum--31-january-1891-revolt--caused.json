@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "1890-british-ultimatum--31-january-1891-revolt--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"1890 British Ultimatum\", revision 1379500887"
+    }
+  ],
+  "from": "1890-british-ultimatum",
+  "to": "31-january-1891-revolt",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"1890 British Ultimatum\" (revision 1379500887) says: \"Although official relations were repaired, the 1890 ultimatum was said to be one of the main causes of the failed 31 January 1891 revolt by republicans in Porto and, eventually, the successful 5 October 1910 revolution, which ended the monarchy in Portugal 20 years later, around three years after the assassination of the Portuguese king (Carlos I of Portugal) and the crown prince on 1 February 1908.\" The edge reads that sentence as: 1890 British Ultimatum caused 31 January 1891 revolt, and nothing more.",
+  "dispute": null
+}

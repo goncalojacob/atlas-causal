@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "world-war-i--treaty-of-london--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of London (1915)\", revision 1364595903"
+    }
+  ],
+  "from": "world-war-i",
+  "to": "treaty-of-london",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of London (1915)\" (revision 1364595903) says: \"Soon after the outbreak of World War I, the Triple Entente powers – the United Kingdom, France, and Russia – sought to attract more allies to their side.\" The edge reads that sentence as: World War I caused Treaty of London (1915), and nothing more.",
+  "dispute": null
+}

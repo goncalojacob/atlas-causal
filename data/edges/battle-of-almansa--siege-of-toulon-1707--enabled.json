@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-almansa--siege-of-toulon-1707--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Toulon (1707)\", revision 1382486452"
+    }
+  ],
+  "from": "battle-of-almansa",
+  "to": "siege-of-toulon-1707",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Toulon (1707)\" (revision 1382486452) says: \"However, progress was slow, and victory at Almansa in April allowed the French to send reinforcements from Spain; by the time the Allies arrived at Toulon on 27 July, René de Froulay de Tessé had over 20,000 men based just outside.\" The edge reads that sentence as: Battle of Almansa made Siege of Toulon (1707) possible, and nothing more.",
+  "dispute": null
+}

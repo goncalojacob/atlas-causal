@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "great-siege-of-gibraltar--peace-of-paris-1783--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Great Siege of Gibraltar\", revision 1370621817"
+    }
+  ],
+  "from": "great-siege-of-gibraltar",
+  "to": "peace-of-paris-1783",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Great Siege of Gibraltar\" (revision 1370621817) says: \"It was a factor in ending the American Revolutionary War—the Peace of Paris negotiations were reliant on news from the siege, particularly at its climax.\" The edge reads that sentence as: Great Siege of Gibraltar caused Peace of Paris (1783), and nothing more.",
+  "dispute": null
+}

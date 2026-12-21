@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "dakota-war-of-1862--battle-of-whitestone-hill--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Whitestone Hill\", revision 1377293585"
+    }
+  ],
+  "from": "dakota-war-of-1862",
+  "to": "battle-of-whitestone-hill",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Whitestone Hill\" (revision 1377293585) says: \"The Battle of Whitestone Hill (known also as Whitestone Hill Massacre by the Dakota) was a battle of the Sioux Wars in 1863 in the Dakota Territory as punishment against the Sioux in the aftermath of the Dakota War of 1862.\" The edge reads that sentence as: Battle of Whitestone Hill was a response to Dakota War of 1862, and nothing more.",
+  "dispute": null
+}

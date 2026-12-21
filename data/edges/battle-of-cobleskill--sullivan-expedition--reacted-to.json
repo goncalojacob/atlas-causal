@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-cobleskill--sullivan-expedition--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Sullivan Expedition\", revision 1382597142"
+    }
+  ],
+  "from": "battle-of-cobleskill",
+  "to": "sullivan-expedition",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Sullivan Expedition\" (revision 1382597142) says: \"In response to 1778 attacks by Haudenosaunee and Loyalists on American settlements, such as on Cobleskill, German Flatts, the Wyoming Valley and Cherry Valley, as well as Haudenosaunee support of the British during the 1777 Battles of Saratoga, Sullivan's army carried out a scorched-earth campaign to put an end to Haudenosaunee attacks.\" The edge reads that sentence as: Sullivan Expedition was a response to Battle of Cobleskill, and nothing more.",
+  "dispute": null
+}

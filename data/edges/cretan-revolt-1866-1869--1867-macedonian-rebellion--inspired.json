@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "cretan-revolt-1866-1869--1867-macedonian-rebellion--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"1867 Macedonian rebellion\", revision 1370278911"
+    }
+  ],
+  "from": "cretan-revolt-1866-1869",
+  "to": "1867-macedonian-rebellion",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"1867 Macedonian rebellion\" (revision 1370278911) says: \"The 1867 Macedonian Rebellion (Greek: Μακεδονική επανάσταση του 1867) was a Greek rebellion which aimed at resisting against the arbitrariness of the local Ottoman dynasts, asserting the rights of the Macedonian Greeks in the area, as well as indirect aiding the already ongoing Cretan Revolt.\" The edge reads that sentence as: Cretan revolt (1866–1869) inspired 1867 Macedonian rebellion, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "convention-of-1800--louisiana-purchase--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Convention of 1800\", revision 1382429493"
+    }
+  ],
+  "from": "convention-of-1800",
+  "to": "louisiana-purchase",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Convention of 1800\" (revision 1382429493) says: \"More recent historians argue that by ending the dispute with France, it ultimately facilitated the Louisiana Purchase, while reaching agreement on commercial terms was essential, since the U.S. was not strong enough to enforce them on its own.\" The edge reads that sentence as: Convention of 1800 made Louisiana Purchase possible, and nothing more.",
+  "dispute": null
+}

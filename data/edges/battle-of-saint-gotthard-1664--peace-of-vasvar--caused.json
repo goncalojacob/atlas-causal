@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-saint-gotthard-1664--peace-of-vasvar--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Saint Gotthard (1664)\", revision 1374233190"
+    }
+  ],
+  "from": "battle-of-saint-gotthard-1664",
+  "to": "peace-of-vasvar",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Saint Gotthard (1664)\" (revision 1374233190) says: \"As a consequence, the Ottomans signed the Peace treaty of Vasvár a week later, on 10 August.\" The edge reads that sentence as: Battle of Saint Gotthard (1664) caused Peace of Vasvár, and nothing more.",
+  "dispute": null
+}

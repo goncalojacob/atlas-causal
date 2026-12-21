@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-rac-awice--warsaw-uprising-1794--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Racławice\", revision 1382460800"
+    }
+  ],
+  "from": "battle-of-rac-awice",
+  "to": "warsaw-uprising-1794",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Racławice\" (revision 1382460800) says: \"The victory was subsequently promoted in Poland as a major success and helped in spreading the Kościuszko Uprising to other areas of Poland and instigating the Warsaw Uprising of 1794.\" The edge reads that sentence as: Battle of Racławice caused Warsaw Uprising (1794), and nothing more.",
+  "dispute": null
+}

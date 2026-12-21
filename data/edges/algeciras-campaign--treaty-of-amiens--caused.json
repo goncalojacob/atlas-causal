@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "algeciras-campaign--treaty-of-amiens--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Algeciras campaign\", revision 1372664705"
+    }
+  ],
+  "from": "algeciras-campaign",
+  "to": "treaty-of-amiens",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Algeciras campaign\" (revision 1372664705) says: \"This weakening of the Franco-Spanish axis was a significant factor in the Treaty of Amiens in early 1802 that ended the French Revolutionary Wars.\" The edge reads that sentence as: Algeciras campaign caused Treaty of Amiens, and nothing more.",
+  "dispute": null
+}

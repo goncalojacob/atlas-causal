@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "vietnam-war--salvadoran-civil-war--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Salvadoran Civil War\", revision 1379380515"
+    }
+  ],
+  "from": "vietnam-war",
+  "to": "salvadoran-civil-war",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Salvadoran Civil War\" (revision 1379380515) says: \"These tactics were inspired and adapted from U.S. counterinsurgency strategies used during the Vietnam War.\" The edge reads that sentence as: Vietnam War inspired Salvadoran Civil War, and nothing more.",
+  "dispute": null
+}

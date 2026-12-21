@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-frenchtown--battle-of-the-thames--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Frenchtown\", revision 1380702892"
+    }
+  ],
+  "from": "battle-of-frenchtown",
+  "to": "battle-of-the-thames",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Frenchtown\" (revision 1380702892) says: \"The slogan \"Remember the Raisin!\" was used to encourage enlistment, and was adopted as a battle cry, notably at the Battle of the Thames.\" The edge reads that sentence as: Battle of Frenchtown inspired Battle of the Thames, and nothing more.",
+  "dispute": null
+}

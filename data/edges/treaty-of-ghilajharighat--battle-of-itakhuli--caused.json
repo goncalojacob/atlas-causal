@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-ghilajharighat--battle-of-itakhuli--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Ghilajharighat\", revision 1380604754"
+    }
+  ],
+  "from": "treaty-of-ghilajharighat",
+  "to": "battle-of-itakhuli",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Ghilajharighat\" (revision 1380604754) says: \"Though the signing of the treaty led to Mir Jumla and his army's retreat from the Ahom territories, the treaty terms were only partially fulfilled; the Ahoms felt humiliated by the tributary status that the treaty sought to impose on them and they followed it with wins in the Battle of Saraighat (1671) and Battle of Itakhuli (1682) that saw the Mughals interests pushed out of the Brahmaputra valley for ever.\" The edge reads that sentence as: Treaty of Ghilajharighat caused Battle of Itakhuli, and nothing more.",
+  "dispute": null
+}

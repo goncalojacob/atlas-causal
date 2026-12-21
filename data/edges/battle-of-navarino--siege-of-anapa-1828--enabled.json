@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-navarino--siege-of-anapa-1828--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Anapa (1828)\", revision 1370738824"
+    }
+  ],
+  "from": "battle-of-navarino",
+  "to": "siege-of-anapa-1828",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Anapa (1828)\" (revision 1370738824) says: \"This naval blockade was particularly effective as the Ottoman fleet had been severely weakened in the Battle of Navarino the year prior.\" The edge reads that sentence as: Battle of Navarino made Siege of Anapa (1828) possible, and nothing more.",
+  "dispute": null
+}

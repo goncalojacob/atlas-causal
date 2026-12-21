@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "unification-of-germany--barrios-war-of-reunification--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Barrios' War of Reunification\", revision 1370430429"
+    }
+  ],
+  "from": "unification-of-germany",
+  "to": "barrios-war-of-reunification",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Barrios' War of Reunification\" (revision 1370430429) says: \"Guatemalan liberal leaders were inspired by Otto von Bismarck successfully uniting the Germans under Prussia in 1870, viewing Prussia's relationship to the smaller German states as equivalent to Guatemala's relationship with the other Central American countries.\" The edge reads that sentence as: Unification of Germany inspired Barrios' War of Reunification, and nothing more.",
+  "dispute": null
+}

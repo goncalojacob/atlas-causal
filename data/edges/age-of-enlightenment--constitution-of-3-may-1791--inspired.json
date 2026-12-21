@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "age-of-enlightenment--constitution-of-3-may-1791--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Constitution of 3 May 1791\", revision 1380261707"
+    }
+  ],
+  "from": "age-of-enlightenment",
+  "to": "constitution-of-3-may-1791",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Constitution of 3 May 1791\" (revision 1380261707) says: \"The Constitution of 3 May 1791 reflected Enlightenment influences, including Rousseau's concept of the social contract and Montesquieu's advocacy of a balance of powers among three branches of government — legislative, executive, and judicial — and of a bicameral legislature.\" The edge reads that sentence as: Age of Enlightenment inspired Constitution of 3 May 1791, and nothing more.",
+  "dispute": null
+}

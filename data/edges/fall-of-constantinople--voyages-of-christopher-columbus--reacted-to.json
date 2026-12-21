@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "fall-of-constantinople--voyages-of-christopher-columbus--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Voyages of Christopher Columbus\", revision 1376021649"
+    }
+  ],
+  "from": "fall-of-constantinople",
+  "to": "voyages-of-christopher-columbus",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Voyages of Christopher Columbus\" (revision 1376021649) says: \"With the Fall of Constantinople to the Turkish Ottoman Empire in 1453, European countries sought to compete with the Silk Road dominated by the gunpowder empires through expanded use of ocean voyages to scope out and establish new trade routes.\" The edge reads that sentence as: Voyages of Christopher Columbus was a response to Fall of Constantinople, and nothing more.",
+  "dispute": null
+}

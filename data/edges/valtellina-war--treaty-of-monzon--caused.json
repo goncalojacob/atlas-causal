@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "valtellina-war--treaty-of-monzon--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Monzón\", revision 1329323346"
+    }
+  ],
+  "from": "valtellina-war",
+  "to": "treaty-of-monzon",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Monzón\" (revision 1329323346) says: \"It was signed in the aftermath of the French capture of Valtellina from Papal troops, ending the Valtellina War.\" The edge reads that sentence as: Valtellina War caused Treaty of Monzón, and nothing more.",
+  "dispute": null
+}

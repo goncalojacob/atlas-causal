@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-wi-komierz--peace-of-brzesc-kujawski--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Peace of Brześć Kujawski\", revision 1352758752"
+    }
+  ],
+  "from": "battle-of-wi-komierz",
+  "to": "peace-of-brzesc-kujawski",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Peace of Brześć Kujawski\" (revision 1352758752) says: \"The treaty was signed in the aftermath of the Livonian Order's defeat at the hands of the allied Polish-Lithuanian force in the Battle of Wiłkomierz.\" The edge reads that sentence as: Battle of Wiłkomierz caused Peace of Brześć Kujawski, and nothing more.",
+  "dispute": null
+}

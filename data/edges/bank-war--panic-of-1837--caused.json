@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "bank-war--panic-of-1837--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Bank War\", revision 1370750324"
+    }
+  ],
+  "from": "bank-war",
+  "to": "panic-of-1837",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Bank War\" (revision 1370750324) says: \"The economy did well during Jackson's time as president, but his economic policies, including his war against the Bank, are sometimes blamed for contributing to the Panic of 1837.\" The edge reads that sentence as: Bank War caused Panic of 1837, and nothing more.",
+  "dispute": null
+}

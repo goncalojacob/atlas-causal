@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-belgrade-1717--treaty-of-passarowitz--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Ottoman–Venetian War (1714–1718)\", revision 1381565988"
+    }
+  ],
+  "from": "siege-of-belgrade-1717",
+  "to": "treaty-of-passarowitz",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Ottoman–Venetian War (1714–1718)\" (revision 1381565988) says: \"With the Austrian victories at the Battle of Petrovaradin and the Siege of Belgrade, however, the Ottomans were forced to sign the Treaty of Passarowitz.\" The edge reads that sentence as: Siege of Belgrade (1717) caused Treaty of Passarowitz, and nothing more.",
+  "dispute": null
+}

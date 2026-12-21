@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "action-of-8-june-1755--seven-years-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Action of 8 June 1755\", revision 1370426780"
+    }
+  ],
+  "from": "action-of-8-june-1755",
+  "to": "seven-years-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Action of 8 June 1755\" (revision 1370426780) says: \"The battle contributed to the eventual war declarations that in 1756 formally began the Seven Years' War.\" The edge reads that sentence as: Action of 8 June 1755 caused Seven Years' War, and nothing more.",
+  "dispute": null
+}
