@@ -3485,6 +3485,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "spanish-american-wars-of-independence",
       "review": {
         "flags": [
           "imported-facts",
@@ -6807,6 +6808,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "history-of-egypt-under-the-british",
       "review": {
         "flags": [
           "imported-facts",
@@ -7877,6 +7879,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "cold-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -8027,6 +8030,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "operation-condor",
       "review": {
         "flags": [
           "imported-facts",
@@ -10360,6 +10364,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "myanmar-conflict",
       "review": {
         "flags": [
           "imported-facts",
@@ -10695,6 +10700,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "iran-internal-crisis-2025-present",
+        "middle-eastern-crisis-2023-present"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -11489,6 +11498,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "celali-rebellions",
       "review": {
         "flags": [
           "imported-facts",
@@ -13590,6 +13600,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "greek-war-of-independence",
       "review": {
         "flags": [
           "imported-facts",
@@ -14095,6 +14106,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "meiji-era",
       "review": {
         "flags": [
           "imported-facts",
@@ -14276,6 +14288,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "tanzimat",
       "review": {
         "flags": [
           "imported-facts",
@@ -14366,6 +14379,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "albanian-ottoman-wars-1432-1479",
       "review": {
         "flags": [
           "imported-facts",
@@ -15065,6 +15079,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "european-colonization-of-the-americas",
       "review": {
         "flags": [
           "imported-facts",
@@ -15645,6 +15660,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "urabi-revolt",
       "review": {
         "flags": [
           "imported-facts",
@@ -16196,6 +16212,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "portuguese-safavid-war-1621-1630",
       "review": {
         "flags": [
           "imported-facts",
@@ -16255,6 +16272,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "great-game",
       "review": {
         "flags": [
           "imported-facts",
@@ -17240,6 +17258,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "american-indian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -17299,6 +17318,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "spanish-american-wars-of-independence",
       "review": {
         "flags": [
           "imported-facts",
@@ -19136,6 +19156,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "age-of-enlightenment",
       "review": {
         "flags": [
           "imported-facts",
@@ -19792,6 +19813,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "decline-and-modernization-of-the-ottoman-empire",
       "review": {
         "flags": [
           "imported-facts",
@@ -20227,6 +20249,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "french-revolution",
       "review": {
         "flags": [
           "imported-facts",
@@ -20256,6 +20279,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "american-indian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -22835,6 +22859,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -23270,6 +23295,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "albanian-ottoman-wars-1432-1479",
       "review": {
         "flags": [
           "imported-facts",
@@ -24132,6 +24158,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "first-italo-ethiopian-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -24255,6 +24282,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "second-carnatic-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -24347,6 +24375,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "french-conquest-of-algeria",
       "review": {
         "flags": [
           "imported-facts",
@@ -24591,6 +24620,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "low-countries-theatre-of-the-war-of-the-first-coalition",
       "review": {
         "flags": [
           "imported-facts",
@@ -24685,6 +24715,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -25573,6 +25604,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -25667,6 +25699,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "war-of-the-three-henrys",
+        "anglo-spanish-war-1585-1604"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -25854,6 +25890,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sekigahara-campaign",
       "review": {
         "flags": [
           "imported-facts",
@@ -26321,6 +26358,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russo-turkish-war-1806-1812",
       "review": {
         "flags": [
           "imported-facts",
@@ -26731,6 +26769,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "argentine-war-of-independence",
+        "bolivian-war-of-independence"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -26916,6 +26958,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -26946,6 +26989,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -29335,6 +29379,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "unification-of-nepal",
       "review": {
         "flags": [
           "imported-facts",
@@ -29429,6 +29474,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "second-boer-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -31621,6 +31667,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "dano-swedish-war-1470-1471",
       "review": {
         "flags": [
           "imported-facts",
@@ -32090,6 +32137,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "bengal-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -32277,6 +32325,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ottoman-safavid-war-1578-1590",
       "review": {
         "flags": [
           "imported-facts",
@@ -33789,6 +33838,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-third-coalition",
       "review": {
         "flags": [
           "imported-facts",
@@ -34984,6 +35034,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "unification-of-italy",
       "review": {
         "flags": [
           "imported-facts",
@@ -35358,6 +35409,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "polish-ottoman-war-1620-1621",
+        "moldavian-magnate-wars"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -35514,6 +35569,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "xhosa-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -35639,6 +35695,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "italian-wars-of-1499-1504",
       "review": {
         "flags": [
           "imported-facts",
@@ -35921,6 +35978,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ottoman-persian-war-1505-1517",
       "review": {
         "flags": [
           "imported-facts",
@@ -37235,6 +37293,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "conquest-of-california",
       "review": {
         "flags": [
           "imported-facts",
@@ -38055,6 +38114,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "travancore-dutch-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -40063,6 +40123,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "campaigns-of-nader-shah",
       "review": {
         "flags": [
           "imported-facts",
@@ -41101,6 +41162,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "mamluk-portuguese-conflicts",
       "review": {
         "flags": [
           "imported-facts",
@@ -41474,6 +41536,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "summer-siege-of-osaka",
       "review": {
         "flags": [
           "imported-facts",
@@ -46181,6 +46244,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "second-french-intervention-in-mexico",
       "review": {
         "flags": [
           "imported-facts",
@@ -46274,6 +46338,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-quadruple-alliance",
       "review": {
         "flags": [
           "imported-facts",
@@ -46934,6 +46999,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -47506,6 +47572,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "tahmasp-i-s-kakhetian-and-kartlian-campaigns",
       "review": {
         "flags": [
           "imported-facts",
@@ -48557,6 +48624,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "price-s-missouri-expedition",
       "review": {
         "flags": [
           "imported-facts",
@@ -48587,6 +48655,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "jacobite-rising-of-1719",
       "review": {
         "flags": [
           "imported-facts",
@@ -48648,6 +48717,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "second-desmond-rebellion",
       "review": {
         "flags": [
           "imported-facts",
@@ -49147,6 +49217,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "french-invasion-of-russia",
       "review": {
         "flags": [
           "imported-facts",
@@ -50495,6 +50566,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-burgundian-succession",
       "review": {
         "flags": [
           "imported-facts",
@@ -51056,6 +51128,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "armenian-liberation-struggle-1722-1730",
       "review": {
         "flags": [
           "imported-facts",
@@ -52326,6 +52399,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "second-boer-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -52447,6 +52521,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "persian-uzbek-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -52729,6 +52804,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -53521,6 +53597,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-pacific",
       "review": {
         "flags": [
           "imported-facts",
@@ -53582,6 +53659,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "spanish-conquest-of-the-inca-empire",
       "review": {
         "flags": [
           "imported-facts",
@@ -56992,6 +57070,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russo-turkish-war-1768-1774",
       "review": {
         "flags": [
           "imported-facts",
@@ -57371,6 +57450,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -57626,6 +57706,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "austro-turkish-war-1788-1791",
       "review": {
         "flags": [
           "imported-facts",
@@ -57943,6 +58024,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "unification-of-nepal",
       "review": {
         "flags": [
           "imported-facts",
@@ -58543,6 +58625,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "polish-ottoman-war-1620-1621",
+        "moldavian-magnate-wars"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -58920,6 +59006,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "american-civil-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -59071,6 +59158,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "unification-of-nepal",
       "review": {
         "flags": [
           "imported-facts",
@@ -59165,6 +59253,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -59195,6 +59284,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -59225,6 +59315,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "siege-of-osaka",
       "review": {
         "flags": [
           "imported-facts",
@@ -59753,6 +59844,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -59981,6 +60073,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -60011,6 +60104,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -60338,6 +60432,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "rabih-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -60526,6 +60621,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "hundred-years-croatian-ottoman-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -60619,6 +60715,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "kalmar-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -61058,6 +61155,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -62190,6 +62288,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "gulf-coast-campaign",
       "review": {
         "flags": [
           "imported-facts",
@@ -62601,6 +62700,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russo-turkish-war-1768-1774",
       "review": {
         "flags": [
           "imported-facts",
@@ -63675,6 +63775,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "texas-revolution",
       "review": {
         "flags": [
           "imported-facts",
@@ -64495,6 +64596,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "cisplatine-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -66799,6 +66901,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "philippine-revolution",
       "review": {
         "flags": [
           "imported-facts",
@@ -68059,6 +68162,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "angolan-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -68407,6 +68511,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "unification-of-italy",
       "review": {
         "flags": [
           "imported-facts",
@@ -68651,6 +68756,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -68681,6 +68787,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-quadruple-alliance",
       "review": {
         "flags": [
           "imported-facts",
@@ -68867,6 +68974,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -68897,6 +69005,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -69343,6 +69452,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -69788,6 +69898,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ottoman-safavid-war-1578-1590",
       "review": {
         "flags": [
           "imported-facts",
@@ -70415,6 +70526,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "italian-campaign-of-1796-1797",
       "review": {
         "flags": [
           "imported-facts",
@@ -71713,6 +71825,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -72124,6 +72237,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -72217,6 +72331,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -72316,6 +72431,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "burgundian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -72975,6 +73091,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-fifth-coalition",
       "review": {
         "flags": [
           "imported-facts",
@@ -73821,6 +73938,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -74605,6 +74723,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -74667,6 +74786,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "albanian-ottoman-wars-1432-1479",
       "review": {
         "flags": [
           "imported-facts",
@@ -74697,6 +74817,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -74758,6 +74879,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -75599,6 +75721,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "lithuanian-muscovite-war-1512-1522",
       "review": {
         "flags": [
           "imported-facts",
@@ -75825,6 +75948,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -76235,6 +76359,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -76555,6 +76680,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "habsburg-ottoman-war-of-1551-1562",
       "review": {
         "flags": [
           "imported-facts",
@@ -77650,6 +77776,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "transition-from-ming-to-qing",
       "review": {
         "flags": [
           "imported-facts",
@@ -77996,6 +78123,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "austro-turkish-war-1716-1718",
       "review": {
         "flags": [
           "imported-facts",
@@ -78719,6 +78847,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "hungarian-revolution-of-1848",
       "review": {
         "flags": [
           "imported-facts",
@@ -79253,6 +79382,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "albanian-ottoman-wars-1432-1479",
       "review": {
         "flags": [
           "imported-facts",
@@ -82247,6 +82377,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "austro-polish-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -83861,6 +83992,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-austrian-succession",
       "review": {
         "flags": [
           "imported-facts",
@@ -83987,6 +84119,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "italian-wars-of-1499-1504",
       "review": {
         "flags": [
           "imported-facts",
@@ -84302,6 +84435,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "toyotomi-hideyoshi-s-2nd-korean-campaign",
       "review": {
         "flags": [
           "imported-facts",
@@ -86950,6 +87084,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "filibuster-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -87323,6 +87458,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "tirah-campaign",
       "review": {
         "flags": [
           "imported-facts",
@@ -88105,6 +88241,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "bavarian-war-1459-1463",
       "review": {
         "flags": [
           "imported-facts",
@@ -88356,6 +88493,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sekigahara-campaign",
       "review": {
         "flags": [
           "imported-facts",
@@ -88827,6 +88965,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -89327,6 +89466,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "siege-of-osaka",
       "review": {
         "flags": [
           "imported-facts",
@@ -89450,6 +89590,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -90453,6 +90594,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "american-indian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -91962,6 +92104,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-against-sigismund",
       "review": {
         "flags": [
           "imported-facts",
@@ -92725,6 +92868,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ottoman-safavid-war-1603-1612",
       "review": {
         "flags": [
           "imported-facts",
@@ -93008,6 +93152,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "muscovite-war-of-succession",
+        "russo-kazan-wars"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -94119,6 +94267,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-pacific",
       "review": {
         "flags": [
           "imported-facts",
@@ -94365,6 +94514,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russo-turkish-war-1877-1878",
       "review": {
         "flags": [
           "imported-facts",
@@ -94395,6 +94545,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -94647,6 +94798,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -94864,6 +95016,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russo-turkish-war-1787-1792",
       "review": {
         "flags": [
           "imported-facts",
@@ -94893,6 +95046,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -94923,6 +95077,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "summer-siege-of-osaka",
       "review": {
         "flags": [
           "imported-facts",
@@ -95049,6 +95204,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "third-anglo-dutch-war",
+        "franco-dutch-war"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -95712,6 +95871,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "invasion-of-quebec-1775",
       "review": {
         "flags": [
           "imported-facts",
@@ -96855,6 +97015,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "great-sioux-war-of-1876",
       "review": {
         "flags": [
           "imported-facts",
@@ -98358,6 +98519,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "patriot-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -99129,6 +99291,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "spanish-colonization-of-the-americas",
       "review": {
         "flags": [
           "imported-facts",
@@ -99283,6 +99446,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-pacific",
       "review": {
         "flags": [
           "imported-facts",
@@ -99821,6 +99985,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-third-coalition",
       "review": {
         "flags": [
           "imported-facts",
@@ -100007,6 +100172,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "rakoczi-s-war-of-independence",
       "review": {
         "flags": [
           "imported-facts",
@@ -100483,6 +100649,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "jihad-of-usman-dan-fodio",
       "review": {
         "flags": [
           "imported-facts",
@@ -101110,6 +101277,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -101203,6 +101371,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -101395,6 +101564,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -101583,6 +101753,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -101996,6 +102167,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "albanian-ottoman-wars-1432-1479",
       "review": {
         "flags": [
           "imported-facts",
@@ -102088,6 +102260,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "moldavian-ottoman-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -102778,6 +102951,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "lithuanian-muscovite-war-1500-1503",
       "review": {
         "flags": [
           "imported-facts",
@@ -103219,6 +103393,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "polish-ottoman-war-1683-1699",
       "review": {
         "flags": [
           "imported-facts",
@@ -103977,6 +104152,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "anglo-french-blockade-of-the-rio-de-la-plata",
       "review": {
         "flags": [
           "imported-facts",
@@ -104353,6 +104529,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "polish-swedish-war-1626-1629",
       "review": {
         "flags": [
           "imported-facts",
@@ -104703,6 +104880,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "waterloo-campaign",
       "review": {
         "flags": [
           "imported-facts",
@@ -105684,6 +105862,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "second-boer-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -106702,6 +106881,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ecuadorian-war-of-independence",
       "review": {
         "flags": [
           "imported-facts",
@@ -106767,6 +106947,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -107206,6 +107387,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-confederation",
       "review": {
         "flags": [
           "imported-facts",
@@ -107236,6 +107418,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "french-conquest-of-algeria",
       "review": {
         "flags": [
           "imported-facts",
@@ -108557,6 +108740,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -108976,6 +109160,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "mandingo-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -109677,6 +109862,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "chuar-rebellion",
       "review": {
         "flags": [
           "imported-facts",
@@ -111115,6 +111301,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "bakumatsu",
       "review": {
         "flags": [
           "imported-facts",
@@ -112122,6 +112309,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "decolonization-of-the-americas",
       "review": {
         "flags": [
           "imported-facts",
@@ -112156,6 +112344,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "revolutions-of-1989",
+        "yugoslav-wars"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -112532,6 +112724,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "reconstruction-era",
       "review": {
         "flags": [
           "imported-facts",
@@ -114222,6 +114415,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sinhalese-portuguese-conflicts",
       "review": {
         "flags": [
           "imported-facts",
@@ -115210,6 +115404,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "anglo-spanish-war-1585-1604",
       "review": {
         "flags": [
           "imported-facts",
@@ -115904,6 +116099,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ottoman-wahhabi-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -119136,6 +119332,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "spanish-colonization-of-the-americas",
       "review": {
         "flags": [
           "imported-facts",
@@ -119705,6 +119902,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "spanish-conquest-of-the-aztec-empire",
       "review": {
         "flags": [
           "imported-facts",
@@ -119735,6 +119933,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "french-revolutionary-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -119973,6 +120172,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russo-circassian-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -120095,6 +120295,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "great-northern-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -120182,6 +120383,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "french-conquest-of-vietnam",
       "review": {
         "flags": [
           "imported-facts",
@@ -121795,6 +121997,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russian-conquest-of-siberia",
       "review": {
         "flags": [
           "imported-facts",
@@ -124757,6 +124960,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russo-turkish-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -125235,6 +125439,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ten-years-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -125299,6 +125504,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "cold-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -125335,6 +125541,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "cold-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -125492,6 +125699,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "peruvian-war-of-independence",
       "review": {
         "flags": [
           "imported-facts",
@@ -126023,6 +126231,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "northern-war-of-1655-1660",
       "review": {
         "flags": [
           "imported-facts",
@@ -126083,6 +126292,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "napoleonic-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -126569,6 +126779,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "revolutions-during-the-1820s",
       "review": {
         "flags": [
           "imported-facts",
@@ -126808,6 +127019,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "hamidian-massacres",
       "review": {
         "flags": [
           "imported-facts",
@@ -128477,6 +128689,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "european-wars-of-religion",
       "review": {
         "flags": [
           "imported-facts",
@@ -128624,6 +128837,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ten-great-campaigns",
       "review": {
         "flags": [
           "imported-facts",
@@ -129983,6 +130197,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "wars-of-the-three-kingdoms",
       "review": {
         "flags": [
           "imported-facts",
@@ -130285,6 +130500,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "antebellum-south",
       "review": {
         "flags": [
           "imported-facts",
@@ -130472,6 +130688,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "spanish-enlightenment",
       "review": {
         "flags": [
           "imported-facts",
@@ -130662,6 +130879,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "eritrean-war-of-independence",
       "review": {
         "flags": [
           "imported-facts",
@@ -130971,6 +131189,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "second-schleswig-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -132120,6 +132339,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "french-and-indian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -132883,6 +133103,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "russo-crimean-wars",
+        "russo-turkish-wars"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -132941,6 +133165,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "aceh-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -133225,6 +133450,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "barbary-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -133632,6 +133858,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-in-the-vendee",
       "review": {
         "flags": [
           "imported-facts",
@@ -135112,6 +135339,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "carlist-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -135235,6 +135463,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "bakumatsu",
       "review": {
         "flags": [
           "imported-facts",
@@ -135270,6 +135499,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "second-sudanese-civil-war",
+        "angolan-civil-war"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -135925,6 +136158,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-in-the-vendee",
       "review": {
         "flags": [
           "imported-facts",
@@ -138086,6 +138320,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "french-and-indian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -138590,6 +138825,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-first-coalition",
       "review": {
         "flags": [
           "imported-facts",
@@ -138965,6 +139201,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "revolutions-of-1848",
       "review": {
         "flags": [
           "imported-facts",
@@ -138994,6 +139231,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "second-hundred-years-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -140456,6 +140694,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "nine-years-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -140638,6 +140877,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "texas-revolution",
       "review": {
         "flags": [
           "imported-facts",
@@ -141478,6 +141718,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "new-york-and-new-jersey-campaign",
       "review": {
         "flags": [
           "imported-facts",
@@ -142754,6 +142995,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "revolutions-of-1848",
       "review": {
         "flags": [
           "imported-facts",
@@ -143103,6 +143345,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ten-years-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -143542,6 +143785,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "napoleonic-wars",
+        "english-wars-scandinavia"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -143838,6 +144085,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "meiji-era",
       "review": {
         "flags": [
           "imported-facts",
@@ -144362,6 +144610,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "1838-mormon-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -145259,6 +145508,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -146495,6 +146745,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "anglo-powhatan-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -146524,6 +146775,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "indian-independence-movement",
       "review": {
         "flags": [
           "imported-facts",
@@ -146552,6 +146804,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "native-american-genocide-in-the-united-states",
       "review": {
         "flags": [
           "imported-facts",
@@ -146884,6 +147137,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-on-terror",
       "review": {
         "flags": [
           "imported-facts",
@@ -147768,6 +148022,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -148227,6 +148482,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-on-terror",
       "review": {
         "flags": [
           "imported-facts",
@@ -148472,6 +148728,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "war-of-the-second-coalition",
+        "french-revolutionary-wars"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -148590,6 +148850,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -148776,6 +149037,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "french-revolutionary-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -149245,6 +149507,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "stuart-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -150526,6 +150789,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "argentine-war-of-independence",
       "review": {
         "flags": [
           "imported-facts",
@@ -150612,6 +150876,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "revolutions-of-1848",
       "review": {
         "flags": [
           "imported-facts",
@@ -151266,6 +151531,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "anglo-ashanti-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -152407,6 +152673,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "reformation",
       "review": {
         "flags": [
           "imported-facts",
@@ -152845,6 +153112,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "khmelnytsky-uprising",
       "review": {
         "flags": [
           "imported-facts",
@@ -153423,6 +153691,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "cold-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -154007,6 +154276,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "transition-from-ming-to-qing",
       "review": {
         "flags": [
           "imported-facts",
@@ -154751,6 +155021,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "revolutions-during-the-1820s",
       "review": {
         "flags": [
           "imported-facts",
@@ -155975,6 +156246,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "american-indian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -158274,6 +158546,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "french-conquest-of-algeria",
       "review": {
         "flags": [
           "imported-facts",
@@ -158302,6 +158575,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "jacobite-rising-of-1689",
       "review": {
         "flags": [
           "imported-facts",
@@ -158912,6 +159186,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "argentine-war-of-independence",
       "review": {
         "flags": [
           "imported-facts",
@@ -159187,6 +159462,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "ottoman-venetian-war-1463-1479",
+        "albanian-ottoman-wars-1432-1479"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -159805,6 +160084,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "arab-israeli-conflict",
+        "war-on-terror"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -160072,6 +160355,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "bakumatsu",
       "review": {
         "flags": [
           "imported-facts",
@@ -160442,6 +160726,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ottoman-habsburg-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -161248,6 +161533,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "utah-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -161698,6 +161984,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "mughal-persian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -162648,6 +162935,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "napoleonic-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -164158,6 +164446,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "mahdist-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -164308,6 +164597,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "boston-campaign",
       "review": {
         "flags": [
           "imported-facts",
@@ -164686,6 +164976,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "livonian-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -164778,6 +165069,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "american-indian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -165363,6 +165655,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ethiopian-civil-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -165812,6 +166105,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "cold-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -166978,6 +167272,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russo-turkish-war-1768-1774",
       "review": {
         "flags": [
           "imported-facts",
@@ -167757,6 +168052,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ottoman-portuguese-confrontations",
       "review": {
         "flags": [
           "imported-facts",
@@ -167970,6 +168266,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ottoman-persian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -168147,6 +168444,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ottoman-habsburg-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -170465,6 +170763,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "syrian-peasant-revolt-1834-1835",
       "review": {
         "flags": [
           "imported-facts",
@@ -170703,6 +171002,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "american-revolutionary-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -170732,6 +171032,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "american-revolutionary-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -171928,6 +172229,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "european-wars-of-religion",
       "review": {
         "flags": [
           "imported-facts",
@@ -172430,6 +172732,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "the-ruin-ukrainian-history",
       "review": {
         "flags": [
           "imported-facts",
@@ -172460,6 +172763,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "great-turkish-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -172925,6 +173229,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "american-indian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -173087,6 +173392,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "first-sino-japanese-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -173444,6 +173750,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "portuguese-safavid-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -174157,6 +174464,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "indian-removal",
       "review": {
         "flags": [
           "imported-facts",
@@ -174624,6 +174932,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "second-english-civil-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -175370,6 +175679,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "transition-from-ming-to-qing",
       "review": {
         "flags": [
           "imported-facts",
@@ -175696,6 +176006,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "revolutions-during-the-1820s",
       "review": {
         "flags": [
           "imported-facts",
@@ -179098,6 +179409,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "baring-crisis",
       "review": {
         "flags": [
           "imported-facts",
@@ -179246,6 +179558,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "revolutions-of-1848",
       "review": {
         "flags": [
           "imported-facts",
@@ -179892,6 +180205,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "italian-war-of-1542-1546",
       "review": {
         "flags": [
           "imported-facts",
@@ -180751,6 +181065,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "napoleonic-wars",
+        "russian-conquest-of-the-caucasus"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -180781,6 +181099,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russo-persian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -181112,6 +181431,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russo-turkish-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -181741,6 +182061,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "indian-campaign-of-ahmad-shah-durrani",
       "review": {
         "flags": [
           "imported-facts",
@@ -181801,6 +182122,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "swedish-intervention-in-the-thirty-years-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -183524,6 +183846,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "great-game",
       "review": {
         "flags": [
           "imported-facts",
@@ -184561,6 +184884,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "american-civil-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -185271,6 +185595,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "filibuster-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -187473,6 +187798,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "wars-of-kappel",
+        "european-wars-of-religion"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -188405,6 +188734,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "edo-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -189293,6 +189623,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "mir-muhammad-rebellion",
       "review": {
         "flags": [
           "imported-facts",
@@ -189544,6 +189875,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -189574,6 +189906,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "second-carnatic-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -189951,6 +190284,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ottoman-persian-war-1820-1823",
       "review": {
         "flags": [
           "imported-facts",
@@ -190229,6 +190563,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-catalans",
       "review": {
         "flags": [
           "imported-facts",
@@ -190840,6 +191175,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "albanian-ottoman-wars-1432-1479",
       "review": {
         "flags": [
           "imported-facts",
@@ -191088,6 +191424,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "hundred-years-croatian-ottoman-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -191563,6 +191900,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "habsburg-ottoman-war-of-1529-1533",
       "review": {
         "flags": [
           "imported-facts",
@@ -191592,6 +191930,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "habsburg-ottoman-wars-in-hungary-1526-1568",
       "review": {
         "flags": [
           "imported-facts",
@@ -192432,6 +192771,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -192620,6 +192960,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "hundred-years-war-1415-1453",
       "review": {
         "flags": [
           "imported-facts",
@@ -193157,6 +193498,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-fourth-coalition",
       "review": {
         "flags": [
           "imported-facts",
@@ -193535,6 +193877,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "expedition-to-najd-1817-1818",
       "review": {
         "flags": [
           "imported-facts",
@@ -193941,6 +194284,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -193971,6 +194315,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "habsburg-ottoman-war-of-1551-1562",
       "review": {
         "flags": [
           "imported-facts",
@@ -194284,6 +194629,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "habsburg-ottoman-war-of-1540-1547",
       "review": {
         "flags": [
           "imported-facts",
@@ -195205,6 +195551,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -195235,6 +195582,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -195265,6 +195613,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -195325,6 +195674,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -195447,6 +195797,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "unification-of-italy",
       "review": {
         "flags": [
           "imported-facts",
@@ -196252,6 +196603,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -196313,6 +196665,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "german-campaign-of-1813",
       "review": {
         "flags": [
           "imported-facts",
@@ -196374,6 +196727,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -196618,6 +196972,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -196803,6 +197158,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -196833,6 +197189,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -196894,6 +197251,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -196925,6 +197283,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -196955,6 +197314,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -197521,6 +197881,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -197613,6 +197974,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -197704,6 +198066,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -197827,6 +198190,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -197857,6 +198221,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -197919,6 +198284,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -198013,6 +198379,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -198075,6 +198442,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -198168,6 +198536,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russo-kazan-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -198452,6 +198821,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -198512,6 +198882,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "hundred-years-croatian-ottoman-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -198541,6 +198912,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -198729,6 +199101,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -198852,6 +199225,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "albanian-ottoman-wars-1432-1479",
       "review": {
         "flags": [
           "imported-facts",
@@ -198882,6 +199256,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "ottoman-venetian-war-1463-1479",
+        "albanian-ottoman-wars-1432-1479"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -198942,6 +199320,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -198972,6 +199351,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -199103,6 +199483,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "french-conquest-of-algeria",
       "review": {
         "flags": [
           "imported-facts",
@@ -199350,6 +199731,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "european-wars-of-religion",
       "review": {
         "flags": [
           "imported-facts",
@@ -200169,6 +200551,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-fourth-coalition",
       "review": {
         "flags": [
           "imported-facts",
@@ -200294,6 +200677,11 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "acehnese-portuguese-conflicts",
+        "malay-portuguese-conflicts",
+        "ottoman-portuguese-confrontations"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -200864,6 +201252,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -201300,6 +201689,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -201362,6 +201752,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -201492,6 +201883,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -201676,6 +202068,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "huguenot-rebellions",
       "review": {
         "flags": [
           "imported-facts",
@@ -201737,6 +202130,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "huguenot-rebellions",
       "review": {
         "flags": [
           "imported-facts",
@@ -201860,6 +202254,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -202018,6 +202413,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -202048,6 +202444,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -202078,6 +202475,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -202516,6 +202914,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "italian-war-of-1542-1546",
       "review": {
         "flags": [
           "imported-facts",
@@ -202606,6 +203005,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -202699,6 +203099,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "ottoman-habsburg-wars",
+        "croatian-ottoman-wars"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -202854,6 +203258,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -202884,6 +203289,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -202914,6 +203320,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -202944,6 +203351,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -203188,6 +203596,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "edo-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -203281,6 +203690,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -203311,6 +203721,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -203435,6 +203846,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "hundred-years-war-1415-1453",
       "review": {
         "flags": [
           "imported-facts",
@@ -204765,6 +205177,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "second-french-intervention-in-mexico",
       "review": {
         "flags": [
           "imported-facts",
@@ -204795,6 +205208,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "napoleonic-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -205162,6 +205576,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -205284,6 +205699,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "cochinchina-campaign",
       "review": {
         "flags": [
           "imported-facts",
@@ -205659,6 +206075,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "russian-conquest-of-bukhara",
       "review": {
         "flags": [
           "imported-facts",
@@ -206006,6 +206423,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -206036,6 +206454,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -206066,6 +206485,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -206691,6 +207111,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "toyotomi-hideyoshi-s-2nd-korean-campaign",
       "review": {
         "flags": [
           "imported-facts",
@@ -206907,6 +207328,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -206937,6 +207359,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -206968,6 +207391,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -206998,6 +207422,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -207028,6 +207453,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -207208,6 +207634,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "habsburg-ottoman-war-of-1551-1562",
       "review": {
         "flags": [
           "imported-facts",
@@ -207269,6 +207696,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -207742,6 +208170,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -207961,6 +208390,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-polish-succession",
       "review": {
         "flags": [
           "imported-facts",
@@ -208183,6 +208613,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "time-of-troubles",
       "review": {
         "flags": [
           "imported-facts",
@@ -208308,6 +208739,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -208368,6 +208800,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -208903,6 +209336,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "habsburg-ottoman-war-of-1529-1533",
       "review": {
         "flags": [
           "imported-facts",
@@ -209278,6 +209712,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -209308,6 +209743,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -209742,6 +210178,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -209837,6 +210274,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "century-of-humiliation",
       "review": {
         "flags": [
           "imported-facts",
@@ -210149,6 +210587,10 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": [
+        "tonkin-campaign",
+        "french-conquest-of-vietnam"
+      ],
       "review": {
         "flags": [
           "imported-facts",
@@ -210593,6 +211035,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "albanian-ottoman-wars-1432-1479",
       "review": {
         "flags": [
           "imported-facts",
@@ -212025,6 +212468,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "european-colonization-of-the-americas",
       "review": {
         "flags": [
           "imported-facts",
@@ -212889,6 +213333,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "indigenous-depopulation-of-the-greater-antilles",
       "review": {
         "flags": [
           "imported-facts",
@@ -213281,6 +213726,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "american-revolutionary-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -214432,6 +214878,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "franco-dutch-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -214800,6 +215247,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -214831,6 +215279,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "century-of-humiliation",
       "review": {
         "flags": [
           "imported-facts",
@@ -215153,6 +215602,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "war-of-the-confederation",
       "review": {
         "flags": [
           "imported-facts",
@@ -215306,6 +215756,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "belgian-revolution",
       "review": {
         "flags": [
           "imported-facts",
@@ -215544,6 +215995,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -215574,6 +216026,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "sengoku-period",
       "review": {
         "flags": [
           "imported-facts",
@@ -216775,6 +217228,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "french-revolution",
       "review": {
         "flags": [
           "imported-facts",
@@ -217160,6 +217614,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "afghan-maratha-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -217930,6 +218385,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "boston-campaign",
       "review": {
         "flags": [
           "imported-facts",
@@ -223653,6 +224109,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "mexican-american-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -225526,6 +225983,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "italian-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -232175,6 +232633,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "livonian-campaign-of-stephen-bathory",
       "review": {
         "flags": [
           "imported-facts",
@@ -233425,6 +233884,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "thirty-years-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -233544,6 +234004,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "time-of-troubles",
       "review": {
         "flags": [
           "imported-facts",
@@ -233851,6 +234312,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "quasi-war",
       "review": {
         "flags": [
           "imported-facts",
@@ -233972,6 +234434,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "persian-uzbek-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -234363,6 +234826,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "fall-of-the-republic-of-venice",
       "review": {
         "flags": [
           "imported-facts",
@@ -235021,6 +235485,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "revolutions-of-1848",
       "review": {
         "flags": [
           "imported-facts",
@@ -237001,6 +237466,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "european-wars-of-religion",
       "review": {
         "flags": [
           "imported-facts",
@@ -237563,6 +238029,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "ute-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -238306,6 +238773,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "taiping-rebellion",
       "review": {
         "flags": [
           "imported-facts",
@@ -238457,6 +238925,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "transition-from-ming-to-qing",
       "review": {
         "flags": [
           "imported-facts",
@@ -238487,6 +238956,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "yaqui-wars",
       "review": {
         "flags": [
           "imported-facts",
@@ -238998,6 +239468,7 @@
       "origin": {
         "tool": "wikidata"
       },
+      "parent": "hamidian-massacres",
       "review": {
         "flags": [
           "imported-facts",
