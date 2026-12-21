@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "charter-of-1814--statuto-albertino--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Statuto Albertino\", revision 1380426374"
+    }
+  ],
+  "from": "charter-of-1814",
+  "to": "statuto-albertino",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Statuto Albertino\" (revision 1380426374) says: \"The Albertine Statute is an example of an act regulating the system of a constitutional monarchy, modeled on the French Charter of Louis XVIII from 1814 (taking into account its amendments due to the July Revolution of 1830).\" The edge reads that sentence as: Charter of 1814 inspired Statuto Albertino, and nothing more.",
+  "dispute": null
+}

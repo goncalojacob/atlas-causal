@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "rhine-crisis--luxembourg-crisis--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Rhine crisis\", revision 1366320983"
+    }
+  ],
+  "from": "rhine-crisis",
+  "to": "luxembourg-crisis",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Rhine crisis\" (revision 1366320983) says: \"The nationalist response to the Crisis also laid the ground for the sharp responses of Prussia to the Schleswig-Holstein Question and the Luxembourg Crisis and the threat that further territory would be lost from the Confederation.\" The edge reads that sentence as: Rhine crisis caused Luxembourg Crisis, and nothing more.",
+  "dispute": null
+}

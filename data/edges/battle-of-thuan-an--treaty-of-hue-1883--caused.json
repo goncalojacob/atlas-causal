@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-thuan-an--treaty-of-hue-1883--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Huế (1883)\", revision 1379536580"
+    }
+  ],
+  "from": "battle-of-thuan-an",
+  "to": "treaty-of-hue-1883",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Huế (1883)\" (revision 1379536580) says: \"Dictated to the Vietnamese by the French administrator François-Jules Harmand in the wake of the French military seizure of the Thuận An forts, the treaty is often known as the 'Harmand Treaty'.\" The edge reads that sentence as: Battle of Thuận An caused Treaty of Huế (1883), and nothing more.",
+  "dispute": null
+}

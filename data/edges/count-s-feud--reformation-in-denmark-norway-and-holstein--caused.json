@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "count-s-feud--reformation-in-denmark-norway-and-holstein--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Count's Feud\", revision 1377788290"
+    }
+  ],
+  "from": "count-s-feud",
+  "to": "reformation-in-denmark-norway-and-holstein",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Count's Feud\" (revision 1377788290) says: \"The Count's Feud (Danish: Grevens Fejde), sometimes referred to as the Count's War, was a Danish war of succession occurring from 1534 to 1536, which gave rise to the Reformation in Denmark.\" The edge reads that sentence as: Count's Feud caused Reformation in Denmark–Norway and Holstein, and nothing more.",
+  "dispute": null
+}

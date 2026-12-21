@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "peace-of-pressburg-1805--tyrolean-rebellion--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Schönbrunn\", revision 1381668492"
+    }
+  ],
+  "from": "peace-of-pressburg-1805",
+  "to": "tyrolean-rebellion",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Schönbrunn\" (revision 1381668492) says: \"During the Peninsular War and the Spanish resistance against Napoleon, Austria had tried to reverse the 1805 Peace of Pressburg by sparking national uprisings in the French-occupied territories of Central Europe (most notably the Tyrolean Rebellion against Napoleon's Bavarian allies).\" The edge reads that sentence as: Tyrolean Rebellion was a response to Peace of Pressburg (1805), and nothing more.",
+  "dispute": null
+}

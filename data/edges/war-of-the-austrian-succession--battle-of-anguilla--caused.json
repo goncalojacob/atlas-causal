@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-the-austrian-succession--battle-of-anguilla--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Anguilla\", revision 1370432072"
+    }
+  ],
+  "from": "war-of-the-austrian-succession",
+  "to": "battle-of-anguilla",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Anguilla\" (revision 1370432072) says: \"The War of the Austrian Succession had brought the fighting over to the rest of the French and British colonial territories in India and the Caribbean.\" The edge reads that sentence as: War of the Austrian Succession caused Battle of Anguilla, and nothing more.",
+  "dispute": null
+}

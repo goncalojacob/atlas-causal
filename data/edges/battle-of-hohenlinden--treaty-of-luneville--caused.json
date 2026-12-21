@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-hohenlinden--treaty-of-luneville--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"French Revolutionary Wars\", revision 1373816386"
+    }
+  ],
+  "from": "battle-of-hohenlinden",
+  "to": "treaty-of-luneville",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"French Revolutionary Wars\" (revision 1373816386) says: \"Another crushing French victory at Hohenlinden in Bavaria forced the Austrians to seek peace for a second time, leading to the Treaty of Lunéville in 1801.\" The edge reads that sentence as: Battle of Hohenlinden caused Treaty of Lunéville, and nothing more.",
+  "dispute": null
+}

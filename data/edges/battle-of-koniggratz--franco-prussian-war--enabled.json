@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-koniggratz--franco-prussian-war--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Königgrätz\", revision 1381256183"
+    }
+  ],
+  "from": "battle-of-koniggratz",
+  "to": "franco-prussian-war",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Königgrätz\" (revision 1381256183) says: \"The outcome also ensured that Prussia would have a free hand when a war with France came to pass in 1870.\" The edge reads that sentence as: Battle of Königgrätz made Franco-Prussian War possible, and nothing more.",
+  "dispute": null
+}

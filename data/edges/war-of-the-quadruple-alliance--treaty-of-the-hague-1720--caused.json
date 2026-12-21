@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-the-quadruple-alliance--treaty-of-the-hague-1720--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of The Hague (1720)\", revision 1354851022"
+    }
+  ],
+  "from": "war-of-the-quadruple-alliance",
+  "to": "treaty-of-the-hague-1720",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of The Hague (1720)\" (revision 1354851022) says: \"By signing, Spain joined the Alliance, ending the War of the Quadruple Alliance and accepting the terms of the Treaty of London.\" The edge reads that sentence as: War of the Quadruple Alliance caused Treaty of The Hague (1720), and nothing more.",
+  "dispute": null
+}

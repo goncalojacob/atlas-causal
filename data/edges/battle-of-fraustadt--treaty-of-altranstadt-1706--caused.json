@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-fraustadt--treaty-of-altranstadt-1706--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Lesnaya\", revision 1374674376"
+    }
+  ],
+  "from": "battle-of-fraustadt",
+  "to": "treaty-of-altranstadt-1706",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Lesnaya\" (revision 1374674376) says: \"Following the battles of Gemauerthof, Warsaw, Grodno and Fraustadt, the Swedes were able to clear most of Poland from enemies and invade Saxony, forcing Augustus into an unfavourable peace in 1706.\" The edge reads that sentence as: Battle of Fraustadt caused Treaty of Altranstädt (1706), and nothing more.",
+  "dispute": null
+}

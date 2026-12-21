@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "world-war-i--treaty-of-trianon--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"First Vienna Award\", revision 1373350087"
+    }
+  ],
+  "from": "world-war-i",
+  "to": "treaty-of-trianon",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"First Vienna Award\" (revision 1373350087) says: \"Germany and Italy had supported the territorial claims of  Hungary, and revision of the 1920 Treaty of Trianon, imposed on Hungary in the aftermath of World War I. Nazi Germany had already violated the Versailles Treaty via the remilitarisation of the Rhineland (7 March 1936) and the Anschluss of Austria (12 March 1938).\" The edge reads that sentence as: World War I caused Treaty of Trianon, and nothing more.",
+  "dispute": null
+}

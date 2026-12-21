@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-wuchale--first-italo-ethiopian-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"First Italo-Ethiopian War\", revision 1370619360"
+    }
+  ],
+  "from": "treaty-of-wuchale",
+  "to": "first-italo-ethiopian-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"First Italo-Ethiopian War\" (revision 1370619360) says: \"It originated from the disputed Treaty of Wuchale, which the Italians claimed turned Ethiopia into an Italian protectorate, while the Ethiopians claimed that the treaty simply ensured peace between the two powers.\" The edge reads that sentence as: Treaty of Wuchale caused First Italo-Ethiopian War, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "honno-ji-incident--siege-of-takamatsu--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Takamatsu\", revision 1375533833"
+    }
+  ],
+  "from": "honno-ji-incident",
+  "to": "siege-of-takamatsu",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Takamatsu\" (revision 1375533833) says: \"Hideyoshi soon learned of the Incident at Honnōji and the death of Nobunaga, which encouraged him to end the siege.\" The edge reads that sentence as: Honnō-ji Incident caused Siege of Takamatsu, and nothing more.",
+  "dispute": null
+}

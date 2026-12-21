@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "anglo-persian-war--indian-rebellion-of-1857--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Anglo-Persian War\", revision 1376918836"
+    }
+  ],
+  "from": "anglo-persian-war",
+  "to": "indian-rebellion-of-1857",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Anglo-Persian War\" (revision 1376918836) says: \"The Iranians faithfully withdrew from Herat, which allowed the British to return their troops to India, where they were soon needed for combat in the Indian Rebellion of 1857.\" The edge reads that sentence as: Anglo-Persian War made Indian Rebellion of 1857 possible, and nothing more.",
+  "dispute": null
+}

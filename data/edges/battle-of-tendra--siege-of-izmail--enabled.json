@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-tendra--siege-of-izmail--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Russo-Turkish War (1787–1792)\", revision 1382278205"
+    }
+  ],
+  "from": "battle-of-tendra",
+  "to": "siege-of-izmail",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Russo-Turkish War (1787–1792)\" (revision 1382278205) says: \"Meanwhile, the Russians continued their advance when Suvorov captured the reportedly \"impenetrable\" Ottoman fortress of Izmail at the entrance of the Danube, in December 1790; this became possible also due to Fyodor Ushakov's victory at Tendra.\" The edge reads that sentence as: Battle of Tendra made Siege of Izmail possible, and nothing more.",
+  "dispute": null
+}

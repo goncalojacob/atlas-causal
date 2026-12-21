@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "civil-constitution-of-the-clergy--chouannerie--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Chouannerie\", revision 1381014600"
+    }
+  ],
+  "from": "civil-constitution-of-the-clergy",
+  "to": "chouannerie",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Chouannerie\" (revision 1381014600) says: \"The uprising was provoked principally by the Civil Constitution of the Clergy (1790), which attempted to impose Caesaropapism upon the Catholic Church in France, and the mass conscription, or levée en masse (1793), which was decided by the National Convention.\" The edge reads that sentence as: Civil Constitution of the Clergy caused Chouannerie, and nothing more.",
+  "dispute": null
+}

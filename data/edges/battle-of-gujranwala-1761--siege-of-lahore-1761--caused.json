@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-gujranwala-1761--siege-of-lahore-1761--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Indian campaign of Ahmad Shah Durrani\", revision 1377371027"
+    }
+  ],
+  "from": "battle-of-gujranwala-1761",
+  "to": "siege-of-lahore-1761",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Indian campaign of Ahmad Shah Durrani\" (revision 1377371027) says: \"As Ahmad Shah retired to Afghanistan from his fifth invasion of India, the Sikhs defeated numerous of his governors, including a decisive battle at Gujranwala that resulted in the fall of Lahore in November 1761.\" The edge reads that sentence as: Battle of Gujranwala (1761) caused Siege of Lahore (1761), and nothing more.",
+  "dispute": null
+}

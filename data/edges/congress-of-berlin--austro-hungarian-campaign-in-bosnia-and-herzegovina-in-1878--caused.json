@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "congress-of-berlin--austro-hungarian-campaign-in-bosnia-and-herzegovina-in-1878--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Herzegovina uprising (1875–1877)\", revision 1378368924"
+    }
+  ],
+  "from": "congress-of-berlin",
+  "to": "austro-hungarian-campaign-in-bosnia-and-herzegovina-in-1878",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Herzegovina uprising (1875–1877)\" (revision 1378368924) says: \"The crisis ended in 1878 with the Congress of Berlin, which granted Montenegro and Serbia independence and placed Bosnia and Herzegovina under Austro-Hungarian occupation for 30 years, although it remained de jure Ottoman territory.\" The edge reads that sentence as: Congress of Berlin caused Austro-Hungarian campaign in Bosnia and Herzegovina in 1878, and nothing more.",
+  "dispute": null
+}

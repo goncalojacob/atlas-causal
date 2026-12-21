@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-fort-wayne--battle-of-the-mississinewa--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of the Mississinewa\", revision 1378873754"
+    }
+  ],
+  "from": "siege-of-fort-wayne",
+  "to": "battle-of-the-mississinewa",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of the Mississinewa\" (revision 1378873754) says: \"The Battle of the Mississinewa, also known as Mississineway, was an expedition ordered by William Henry Harrison against Miami Indian villages in response to the attacks on Fort Wayne and Fort Harrison in the Indiana Territory.\" The edge reads that sentence as: Battle of the Mississinewa was a response to Siege of Fort Wayne, and nothing more.",
+  "dispute": null
+}

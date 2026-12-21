@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "seven-years-war--american-revolution--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"French and Indian Wars\", revision 1363863338"
+    }
+  ],
+  "from": "seven-years-war",
+  "to": "american-revolution",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"French and Indian Wars\" (revision 1363863338) says: \"The title French and Indian War in the singular is used in the United States specifically for the warfare of 1754–1763, which composed the North American theatre of the Seven Years' War and the aftermath of which led to the American Revolution.\" The edge reads that sentence as: Seven Years' War caused American Revolution, and nothing more.",
+  "dispute": null
+}

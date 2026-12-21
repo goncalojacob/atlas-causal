@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-the-mantuan-succession--1629-1631-italian-plague--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"1629–1631 Italian plague\", revision 1377519308"
+    }
+  ],
+  "from": "war-of-the-mantuan-succession",
+  "to": "1629-1631-italian-plague",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"1629–1631 Italian plague\" (revision 1377519308) says: \"Thought to have originated in Northern France in 1623, the plague was carried throughout Europe as a result of troop movements associated with the Thirty Years' War and was allegedly brought to Lombardy in 1629 by soldiers involved in the War of the Mantuan Succession.\" The edge reads that sentence as: War of the Mantuan Succession caused 1629–1631 Italian plague, and nothing more.",
+  "dispute": null
+}

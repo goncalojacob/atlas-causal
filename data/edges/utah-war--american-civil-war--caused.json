@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "utah-war--american-civil-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Utah War\", revision 1381402099"
+    }
+  ],
+  "from": "utah-war",
+  "to": "american-civil-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Utah War\" (revision 1381402099) says: \"Many believe the war along with Buchanan's failings contributed to the rising tensions that would lead to the Civil War in 1861.\" The edge reads that sentence as: Utah War caused American Civil War, and nothing more.",
+  "dispute": null
+}

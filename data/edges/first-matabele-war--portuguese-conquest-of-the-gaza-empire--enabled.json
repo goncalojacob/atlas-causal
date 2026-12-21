@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "first-matabele-war--portuguese-conquest-of-the-gaza-empire--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Portuguese conquest of the Gaza Empire\", revision 1381764157"
+    }
+  ],
+  "from": "first-matabele-war",
+  "to": "portuguese-conquest-of-the-gaza-empire",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Portuguese conquest of the Gaza Empire\" (revision 1381764157) says: \"Vatua power was weakened, however, by epidemics, famine, emigration and revolts by subjugated peoples, while the First Matabele War demonstrated that a rapid military conquest of the Gaza Empire would be possible.\" The edge reads that sentence as: First Matabele War made Portuguese conquest of the Gaza Empire possible, and nothing more.",
+  "dispute": null
+}

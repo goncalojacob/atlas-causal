@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "de-la-gardie-campaign--ingrian-war--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Ingrian War\", revision 1370623653"
+    }
+  ],
+  "from": "de-la-gardie-campaign",
+  "to": "ingrian-war",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Ingrian War\" (revision 1370623653) says: \"While Swedish statesmen envisioned the creation of a Trans-Baltic dominion extending northward to Arkhangelsk and eastward to Vologda, De la Gardie and other Swedish soldiers, still holding Novgorod and Ingria, viewed the war as a response to their forces not receiving payment for their support during the De la Gardie Campaign.\" The edge reads that sentence as: Ingrian War was a response to De la Gardie campaign, and nothing more.",
+  "dispute": null
+}

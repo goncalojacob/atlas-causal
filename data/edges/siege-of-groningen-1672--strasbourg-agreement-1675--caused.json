@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-groningen-1672--strasbourg-agreement-1675--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Strasbourg Agreement (1675)\", revision 1333817121"
+    }
+  ],
+  "from": "siege-of-groningen-1672",
+  "to": "strasbourg-agreement-1675",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Strasbourg Agreement (1675)\" (revision 1333817121) says: \"These weapons had been used by Christoph Bernhard von Galen, Bishop of Munster, in the Siege of Groningen (1672) – thus provoking the Strasbourg Agreement between the belligerents of the Franco-Dutch War.\" The edge reads that sentence as: Siege of Groningen (1672) caused Strasbourg Agreement (1675), and nothing more.",
+  "dispute": null
+}

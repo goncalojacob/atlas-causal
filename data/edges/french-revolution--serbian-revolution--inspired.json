@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-revolution--serbian-revolution--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Decline and modernization of the Ottoman Empire\", revision 1381801692"
+    }
+  ],
+  "from": "french-revolution",
+  "to": "serbian-revolution",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Decline and modernization of the Ottoman Empire\" (revision 1381801692) says: \"The rise of nationalism, inspired in part by the French Revolution and the spread of romantic and liberal ideas across Europe, swept through many countries during the 19th century, and it affected territories within the Ottoman Empire, contributing to movements such as the Greek War of Independence and the Serbian Revolution.\" The edge reads that sentence as: French Revolution inspired Serbian Revolution, and nothing more.",
+  "dispute": null
+}

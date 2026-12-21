@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-revolution--fedon-s-rebellion--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Fédon's rebellion\", revision 1381005159"
+    }
+  ],
+  "from": "french-revolution",
+  "to": "fedon-s-rebellion",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Fédon's rebellion\" (revision 1381005159) says: \"There were some external influences: the biggest was the French Revolution and its ideology, Tom Paine's Rights of Man, the revolt in Haiti and the general discontent that pervaded the Caribbean during the period.\" The edge reads that sentence as: French Revolution inspired Fédon's rebellion, and nothing more.",
+  "dispute": null
+}

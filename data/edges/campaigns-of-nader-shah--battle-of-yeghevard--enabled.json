@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "campaigns-of-nader-shah--battle-of-yeghevard--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Campaigns of Nader Shah\", revision 1381286306"
+    }
+  ],
+  "from": "campaigns-of-nader-shah",
+  "to": "battle-of-yeghevard",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Campaigns of Nader Shah\" (revision 1381286306) says: \"The campaign itself did not decide the fate of the war but it did set the stage for Nader's Caucasus campaign in 1735 where Istanbul, through a shattering defeat of the Ottoman forces at Baghavard, was brought to its knees.\" The edge reads that sentence as: Campaigns of Nader Shah made Battle of Yeghevārd possible, and nothing more.",
+  "dispute": null
+}

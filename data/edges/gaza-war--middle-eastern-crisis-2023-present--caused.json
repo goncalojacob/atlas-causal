@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "gaza-war--middle-eastern-crisis-2023-present--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Middle Eastern crisis (2023–present)\", revision 1377899228"
+    }
+  ],
+  "from": "gaza-war",
+  "to": "middle-eastern-crisis-2023-present",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Middle Eastern crisis (2023–present)\" (revision 1377899228) says: \"The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the ongoing Gaza war and the genocide in Gaza.\" The edge reads that sentence as: Gaza War caused Middle Eastern crisis (2023–present), and nothing more.",
+  "dispute": null
+}

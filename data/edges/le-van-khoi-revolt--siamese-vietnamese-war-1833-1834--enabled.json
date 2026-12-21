@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "le-van-khoi-revolt--siamese-vietnamese-war-1833-1834--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siamese–Vietnamese War (1833–1834)\", revision 1370738371"
+    }
+  ],
+  "from": "le-van-khoi-revolt",
+  "to": "siamese-vietnamese-war-1833-1834",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siamese–Vietnamese War (1833–1834)\" (revision 1370738371) says: \"Instability in Southern Vietnam, namely the Lê Văn Khôi Rebellion at Saigon in 1833, allowed Siam to reassert its power over Cambodia.\" The edge reads that sentence as: Lê Văn Khôi revolt made Siamese–Vietnamese War (1833–1834) possible, and nothing more.",
+  "dispute": null
+}

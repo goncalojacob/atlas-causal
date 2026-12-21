@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "jacobite-rising-of-1745--siege-of-brussels--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Brussels\", revision 1370739816"
+    }
+  ],
+  "from": "jacobite-rising-of-1745",
+  "to": "siege-of-brussels",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Brussels\" (revision 1370739816) says: \"The French were boosted by the fact that a large part of the Allied army was forced to return to Britain where a Jacobite Rising of 1745 had broken out and Bonnie Prince Charlie had won a stunning victory at the Battle of Prestonpans.\" The edge reads that sentence as: Jacobite rising of 1745 made Siege of Brussels possible, and nothing more.",
+  "dispute": null
+}

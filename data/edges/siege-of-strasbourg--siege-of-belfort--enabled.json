@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-strasbourg--siege-of-belfort--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Belfort\", revision 1370739387"
+    }
+  ],
+  "from": "siege-of-strasbourg",
+  "to": "siege-of-belfort",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Belfort\" (revision 1370739387) says: \"The fall of Strasbourg on 28 September 1870 allowed the German army under August von Werder to move south against Belfort.\" The edge reads that sentence as: Siege of Strasbourg made Siege of Belfort possible, and nothing more.",
+  "dispute": null
+}

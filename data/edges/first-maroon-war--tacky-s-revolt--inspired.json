@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "first-maroon-war--tacky-s-revolt--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Tacky's Revolt\", revision 1371437297"
+    }
+  ],
+  "from": "first-maroon-war",
+  "to": "tacky-s-revolt",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Tacky's Revolt\" (revision 1371437297) says: \"The uprising was inspired by the successful resistance of Free black people in Jamaica, such as the Queen Nanny during the First Maroon War of the 1730s.\" The edge reads that sentence as: First Maroon War inspired Tacky's Revolt, and nothing more.",
+  "dispute": null
+}

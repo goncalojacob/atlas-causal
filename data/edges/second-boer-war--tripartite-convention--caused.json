@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "second-boer-war--tripartite-convention--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Tripartite Convention\", revision 1382192817"
+    }
+  ],
+  "from": "second-boer-war",
+  "to": "tripartite-convention",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Tripartite Convention\" (revision 1382192817) says: \"The United Kingdom was by then embroiled in the Second Boer War and therefore viewed as in a weakened bargaining position; however, the German desire to rapidly conclude negotiations and bring the western Samoan islands into their colonial empire had a balancing effect that was clearly evidenced in the agreement as signed.\" The edge reads that sentence as: Second Boer War caused Tripartite Convention, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "capture-of-fort-ticonderoga--fortification-of-dorchester-heights--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"American Revolution\", revision 1378206757"
+    }
+  ],
+  "from": "capture-of-fort-ticonderoga",
+  "to": "fortification-of-dorchester-heights",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"American Revolution\" (revision 1378206757) says: \"In March 1776, aided by the fortification of Dorchester Heights with cannons recently captured at Fort Ticonderoga, the Continental Army led by George Washington forced the British to evacuate Boston.\" The edge reads that sentence as: Capture of Fort Ticonderoga made Fortification of Dorchester Heights possible, and nothing more.",
+  "dispute": null
+}

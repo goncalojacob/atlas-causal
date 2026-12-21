@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "raid-on-the-medway--treaty-of-breda-1667--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Triple Alliance (1668)\", revision 1351418440"
+    }
+  ],
+  "from": "raid-on-the-medway",
+  "to": "treaty-of-breda-1667",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Triple Alliance (1668)\" (revision 1351418440) says: \"The Dutch raid on the Medway in June forced England to agree to the Treaty of Breda on 31 July, and negotiations then began between the two countries for a common front against France.\" The edge reads that sentence as: Raid on the Medway caused Treaty of Breda (1667), and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "merindol-massacre--french-wars-of-religion--precondition-of",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Mérindol massacre\", revision 1379305225"
+    }
+  ],
+  "from": "merindol-massacre",
+  "to": "french-wars-of-religion",
+  "type": "precondition-of",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Mérindol massacre\" (revision 1379305225) says: \"The massacres probably influenced the Waldensians to become more attached to the Calvinist churches and set the scene for the violent French Wars of Religion (1562 to 1598).\" The edge reads that sentence as: Mérindol massacre was a precondition of French Wars of Religion, and nothing more.",
+  "dispute": null
+}

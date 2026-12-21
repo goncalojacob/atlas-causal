@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-port-royal-1710--peace-of-utrecht--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Port Royal (1710)\", revision 1379977684"
+    }
+  ],
+  "from": "siege-of-port-royal-1710",
+  "to": "peace-of-utrecht",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Port Royal (1710)\" (revision 1379977684) says: \"The status of Acadia was one of the more contentious issues in the negotiations leading to the 1713 Treaty of Utrecht, and very nearly led to renewed war.\" The edge reads that sentence as: Siege of Port Royal (1710) caused Peace of Utrecht, and nothing more.",
+  "dispute": null
+}

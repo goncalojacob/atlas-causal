@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "american-revolutionary-war--second-anglo-mysore-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Second Anglo-Mysore War\", revision 1370787410"
+    }
+  ],
+  "from": "american-revolutionary-war",
+  "to": "second-anglo-mysore-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Second Anglo-Mysore War\" (revision 1370787410) says: \"At the time, Mysore was a key French ally in India, and the conflict between Britain against the French and Dutch in the American Revolutionary War influenced Anglo-Mysorean hostilities in India.\" The edge reads that sentence as: American Revolutionary War caused Second Anglo-Mysore War, and nothing more.",
+  "dispute": null
+}

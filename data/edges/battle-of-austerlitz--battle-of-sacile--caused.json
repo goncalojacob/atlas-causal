@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-austerlitz--battle-of-sacile--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Sacile\", revision 1370587923"
+    }
+  ],
+  "from": "battle-of-austerlitz",
+  "to": "battle-of-sacile",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Sacile\" (revision 1370587923) says: \"Unfortunately for Austria, Napoleon's crushing victory at the Battle of Austerlitz ended the war before Charles and John could intervene in the Danube valley.\" The edge reads that sentence as: Battle of Austerlitz caused Battle of Sacile, and nothing more.",
+  "dispute": null
+}

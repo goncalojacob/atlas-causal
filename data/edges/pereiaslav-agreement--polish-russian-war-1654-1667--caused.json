@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "pereiaslav-agreement--polish-russian-war-1654-1667--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Pereiaslav Agreement\", revision 1379930513"
+    }
+  ],
+  "from": "pereiaslav-agreement",
+  "to": "polish-russian-war-1654-1667",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Pereiaslav Agreement\" (revision 1379930513) says: \"The agreement precipitated the Russo-Polish War of 1654–1667.\" The edge reads that sentence as: Pereiaslav Agreement caused Polish–Russian War (1654–1667), and nothing more.",
+  "dispute": null
+}

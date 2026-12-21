@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "american-revolution--decembrist-revolt--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Decembrist revolt\", revision 1375154813"
+    }
+  ],
+  "from": "american-revolution",
+  "to": "decembrist-revolt",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Decembrist revolt\" (revision 1375154813) says: \"Historians have noted that the United States Declaration of Independence and the American Revolution may also have influenced Decembrists, as they did other nations.\" The edge reads that sentence as: American Revolution inspired Decembrist revolt, and nothing more.",
+  "dispute": null
+}

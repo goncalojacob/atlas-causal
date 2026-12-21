@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "spanish-revolution-of-1854--bienio-progresista--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Spanish Revolution of 1854\", revision 1319537934"
+    }
+  ],
+  "from": "spanish-revolution-of-1854",
+  "to": "bienio-progresista",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Spanish Revolution of 1854\" (revision 1319537934) says: \"The Spanish Revolution ended the moderate decade (década moderada) (1844-1854) and started the progressive biennium (bienio progresista) (1854-1856).\" The edge reads that sentence as: Spanish Revolution of 1854 caused Bienio progresista, and nothing more.",
+  "dispute": null
+}

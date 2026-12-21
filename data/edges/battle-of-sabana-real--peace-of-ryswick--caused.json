@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-sabana-real--peace-of-ryswick--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Sabana Real\", revision 1370587892"
+    }
+  ],
+  "from": "battle-of-sabana-real",
+  "to": "peace-of-ryswick",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Sabana Real\" (revision 1370587892) says: \"This incident, among others, led Spain to formally recognize French control of some Caribbean territory in the Treaty of Ryswick in order to avoid further conflicts again in the future: Tortuga Island and the western third of the adjacent island of Hispaniola, where the French colony of Saint-Domingue was later established.\" The edge reads that sentence as: Battle of Sabana Real caused Peace of Ryswick, and nothing more.",
+  "dispute": null
+}

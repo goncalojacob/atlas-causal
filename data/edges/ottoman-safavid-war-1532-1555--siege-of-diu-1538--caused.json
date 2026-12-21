@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "ottoman-safavid-war-1532-1555--siege-of-diu-1538--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Diu (1538)\", revision 1374556346"
+    }
+  ],
+  "from": "ottoman-safavid-war-1532-1555",
+  "to": "siege-of-diu-1538",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Diu (1538)\" (revision 1374556346) says: \"There were delays however due to the siege of Coron in the Mediterranean, and the Ottoman–Safavid war of 1533–1535.\" The edge reads that sentence as: Ottoman–Safavid War (1532–1555) caused Siege of Diu (1538), and nothing more.",
+  "dispute": null
+}

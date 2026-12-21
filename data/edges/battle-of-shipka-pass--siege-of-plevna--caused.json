@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-shipka-pass--siege-of-plevna--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Shipka Pass\", revision 1370274234"
+    }
+  ],
+  "from": "battle-of-shipka-pass",
+  "to": "siege-of-plevna",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Shipka Pass\" (revision 1370274234) says: \"The victory at Shipka Pass ensured the fall of the Pleven fortress on December 10, 1877, and set the stage for the invasion of Thrace.\" The edge reads that sentence as: Battle of Shipka Pass caused Siege of Plevna, and nothing more.",
+  "dispute": null
+}

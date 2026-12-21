@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-friedland--treaties-of-tilsit--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Russification of Finland\", revision 1347444831"
+    }
+  ],
+  "from": "battle-of-friedland",
+  "to": "treaties-of-tilsit",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Russification of Finland\" (revision 1347444831) says: \"After Napoleon's victory over the Russian Empire in the June 1807 Battle of Friedland, tsar Alexander I was forced to sue for peace with the First French Empire in the Treaties of Tilsit (7 July 1807).\" The edge reads that sentence as: Battle of Friedland caused Treaties of Tilsit, and nothing more.",
+  "dispute": null
+}

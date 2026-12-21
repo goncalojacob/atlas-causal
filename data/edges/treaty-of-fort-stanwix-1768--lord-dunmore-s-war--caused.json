@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-fort-stanwix-1768--lord-dunmore-s-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Fort Stanwix (1768)\", revision 1381333515"
+    }
+  ],
+  "from": "treaty-of-fort-stanwix-1768",
+  "to": "lord-dunmore-s-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Fort Stanwix (1768)\" (revision 1381333515) says: \"Rather than secure peace, the Fort Stanwix treaty helped set the stage for the next round of hostilities between Native Americans and American colonists along the Ohio River, which would culminate in Dunmore's War.\" The edge reads that sentence as: Treaty of Fort Stanwix (1768) caused Lord Dunmore's War, and nothing more.",
+  "dispute": null
+}

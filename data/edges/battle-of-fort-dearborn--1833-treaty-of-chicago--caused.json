@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-fort-dearborn--1833-treaty-of-chicago--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Fort Dearborn\", revision 1376222713"
+    }
+  ],
+  "from": "battle-of-fort-dearborn",
+  "to": "1833-treaty-of-chicago",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Fort Dearborn\" (revision 1376222713) says: \"Arguably, for the Native Americans, it was an example of \"winning the battle but losing the war\" since the US later pursued a policy of removing the tribes from the region, resulting in the 1833 Treaty of Chicago, which was marked at its culmination in 1835 by the last great Native American war dance in the nascent city.\" The edge reads that sentence as: Battle of Fort Dearborn caused 1833 Treaty of Chicago, and nothing more.",
+  "dispute": null
+}

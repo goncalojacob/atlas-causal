@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-quiberon-bay--battle-of-sainte-foy--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Sainte-Foy\", revision 1370588064"
+    }
+  ],
+  "from": "battle-of-quiberon-bay",
+  "to": "battle-of-sainte-foy",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Sainte-Foy\" (revision 1370588064) says: \"The French fleet never arrived, because France's naval hopes were smashed at Quiberon Bay the previous fall and the few supply ships sent from France were lost in the Bay of Chaleur in the Battle of Restigouche.\" The edge reads that sentence as: Battle of Quiberon Bay caused Battle of Sainte-Foy, and nothing more.",
+  "dispute": null
+}

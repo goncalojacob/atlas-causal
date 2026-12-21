@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "spanish-enlightenment--spanish-american-wars-of-independence--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Spanish Enlightenment\", revision 1382036319"
+    }
+  ],
+  "from": "spanish-enlightenment",
+  "to": "spanish-american-wars-of-independence",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Spanish Enlightenment\" (revision 1382036319) says: \"The ideas of the Hispanic Enlightenment have been seen as a major contributor to the Spanish American wars of independence, although the situation is more complex.\" The edge reads that sentence as: Spanish Enlightenment caused Spanish American wars of independence, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-takatenjin-1581--battle-of-tenmokuzan--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Takatenjin (1581)\", revision 1380189243"
+    }
+  ],
+  "from": "siege-of-takatenjin-1581",
+  "to": "battle-of-tenmokuzan",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Takatenjin (1581)\" (revision 1380189243) says: \"The siege was quite advantageous for Oda Nobunaga, as it significantly weakened his enemy, the Takeda clan; the Battle of Tenmokuzan the following year would come to be known as Takeda Katsuyori's last stand and the fall of the distinguished Takeda of Kai.\" The edge reads that sentence as: Siege of Takatenjin (1581) caused Battle of Tenmokuzan, and nothing more.",
+  "dispute": null
+}

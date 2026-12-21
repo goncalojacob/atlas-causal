@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "1890-british-ultimatum--anglo-portuguese-treaty-of-1891--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Windsor (1899)\", revision 1370935059"
+    }
+  ],
+  "from": "1890-british-ultimatum",
+  "to": "anglo-portuguese-treaty-of-1891",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Windsor (1899)\" (revision 1370935059) says: \"Anglo-Portuguese relations in Africa had been strained by the 1890 British Ultimatum which had blocked Portugal from joining its colonies in Angola and Mozambique across what later became Malawi, Zambia and Zimbabwe leading to the Anglo-Portuguese Treaty of 1891, and by an Anglo-German understanding in 1898 that, if Portugal relinquished its African colonies, Germany could expand German South West Africa northwards and German East Africa southwards while Great Britain could expand its South African territory eastwards and control Portugal's Atlantic islands.\" The edge reads that sentence as: 1890 British Ultimatum caused Anglo-Portuguese Treaty of 1891, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "execution-of-charles-i-of-england--anglo-scottish-war-1650-1652--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Second English Civil War\", revision 1381563477"
+    }
+  ],
+  "from": "execution-of-charles-i-of-england",
+  "to": "anglo-scottish-war-1650-1652",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Second English Civil War\" (revision 1381563477) says: \"This led to the execution of Charles I in January 1649 and establishment of the Commonwealth of England, after which the Covenanters crowned his son Charles II King of Scotland, leading to the 1650 to 1652 Anglo-Scottish War.\" The edge reads that sentence as: Execution of Charles I of England caused Anglo-Scottish war (1650–1652), and nothing more.",
+  "dispute": null
+}

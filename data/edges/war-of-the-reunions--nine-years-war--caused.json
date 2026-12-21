@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-the-reunions--nine-years-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"War of the Reunions\", revision 1370750154"
+    }
+  ],
+  "from": "war-of-the-reunions",
+  "to": "nine-years-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"War of the Reunions\" (revision 1370750154) says: \"The brief but brutal conflict was one of the precursors to the lengthier Nine Years' War.\" The edge reads that sentence as: War of the Reunions caused Nine Years' War, and nothing more.",
+  "dispute": null
+}

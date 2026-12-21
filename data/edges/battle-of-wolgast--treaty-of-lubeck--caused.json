@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-wolgast--treaty-of-lubeck--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Wolgast\", revision 1370276997"
+    }
+  ],
+  "from": "battle-of-wolgast",
+  "to": "treaty-of-lubeck",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Wolgast\" (revision 1370276997) says: \"The defeat at Wolgast, ending the most ambitious operation of the Danish 1628 amphibious assault series, was the decisive factor that led Christian IV to negotiate the Peace of Lübeck with Ferdinand II, Holy Roman Emperor.\" The edge reads that sentence as: Battle of Wolgast caused Treaty of Lübeck, and nothing more.",
+  "dispute": null
+}

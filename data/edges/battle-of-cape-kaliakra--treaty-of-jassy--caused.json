@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-cape-kaliakra--treaty-of-jassy--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Andros (1790)\", revision 1370432030"
+    }
+  ],
+  "from": "battle-of-cape-kaliakra",
+  "to": "treaty-of-jassy",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Andros (1790)\" (revision 1370432030) says: \"In the meantime, however, the Russian victories at Măcin and Kaliakra led to the war's end with the conclusion of an armistice on 11 August 1791, followed by the Treaty of Jassy.\" The edge reads that sentence as: Battle of Cape Kaliakra caused Treaty of Jassy, and nothing more.",
+  "dispute": null
+}

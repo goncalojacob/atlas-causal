@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "kazakh-dzungar-wars--dzungar-qing-wars--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Kazakh–Dzungar Wars\", revision 1380421468"
+    }
+  ],
+  "from": "kazakh-dzungar-wars",
+  "to": "dzungar-qing-wars",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Kazakh–Dzungar Wars\" (revision 1380421468) says: \"This contributed to the First Dzungar–Qing War.\" The edge reads that sentence as: Kazakh–Dzungar Wars caused Dzungar–Qing Wars, and nothing more.",
+  "dispute": null
+}

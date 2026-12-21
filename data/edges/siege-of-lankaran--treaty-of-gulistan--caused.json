@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-lankaran--treaty-of-gulistan--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Gulistan\", revision 1335310056"
+    }
+  ],
+  "from": "siege-of-lankaran",
+  "to": "treaty-of-gulistan",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Gulistan\" (revision 1335310056) says: \"The peace negotiations were precipitated by the successful storming of Lankaran by General Pyotr Kotlyarevsky on 1 January 1813.\" The edge reads that sentence as: Siege of Lankaran caused Treaty of Gulistan, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-hunkar-iskelesi--london-straits-convention--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"London Straits Convention\", revision 1259813820"
+    }
+  ],
+  "from": "treaty-of-hunkar-iskelesi",
+  "to": "london-straits-convention",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"London Straits Convention\" (revision 1259813820) says: \"It evolved as a reaction to the secret article in the Treaty of Hünkâr İskelesi (Unkiar Skelessi), created in 1833, in which the Ottoman Empire guaranteed exclusive use of the straits to Ottoman and Imperial Russian warships in the case of a general war, allowing no \"foreign vessels of war to enter therein under any pretext whatsoever\".\" The edge reads that sentence as: London Straits Convention was a response to Treaty of Hünkâr İskelesi, and nothing more.",
+  "dispute": null
+}

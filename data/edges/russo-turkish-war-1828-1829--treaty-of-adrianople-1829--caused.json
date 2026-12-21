@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "russo-turkish-war-1828-1829--treaty-of-adrianople-1829--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"London Protocol (1830)\", revision 1350853684"
+    }
+  ],
+  "from": "russo-turkish-war-1828-1829",
+  "to": "treaty-of-adrianople-1829",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"London Protocol (1830)\" (revision 1350853684) says: \"The Ninth Russo-Turkish War ended with the defeat of Turkey in 1829, Russia forced Turkey to sign the Treaty of Adrianople (14 September 1829).\" The edge reads that sentence as: Russo-Turkish War (1828–1829) caused Treaty of Adrianople (1829), and nothing more.",
+  "dispute": null
+}

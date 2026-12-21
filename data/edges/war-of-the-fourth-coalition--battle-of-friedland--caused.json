@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-the-fourth-coalition--battle-of-friedland--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Heilsberg\", revision 1380189313"
+    }
+  ],
+  "from": "war-of-the-fourth-coalition",
+  "to": "battle-of-friedland",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Heilsberg\" (revision 1380189313) says: \"Four days later, the decisive Battle of Friedland occurred, ending the War of the Fourth Coalition with the passing of the Treaty of Tilsit.\" The edge reads that sentence as: War of the Fourth Coalition caused Battle of Friedland, and nothing more.",
+  "dispute": null
+}

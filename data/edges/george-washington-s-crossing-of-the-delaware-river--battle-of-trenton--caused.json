@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "george-washington-s-crossing-of-the-delaware-river--battle-of-trenton--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"United States Declaration of Independence\", revision 1375522610"
+    }
+  ],
+  "from": "george-washington-s-crossing-of-the-delaware-river",
+  "to": "battle-of-trenton",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"United States Declaration of Independence\" (revision 1375522610) says: \"A week later, Washington led the crossing of the Delaware in one of the Revolutionary War's most complex and daring military campaigns, resulting in a much-needed military victory in the Battle of Trenton against a Hessian military garrison at Trenton.\" The edge reads that sentence as: George Washington's crossing of the Delaware River caused Battle of Trenton, and nothing more.",
+  "dispute": null
+}

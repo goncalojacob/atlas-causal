@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "first-sino-japanese-war--treaty-of-shimonoseki--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Sino-Japanese Friendship and Trade Treaty\", revision 1317774507"
+    }
+  ],
+  "from": "first-sino-japanese-war",
+  "to": "treaty-of-shimonoseki",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Sino-Japanese Friendship and Trade Treaty\" (revision 1317774507) says: \"The treaty was ratified in the spring of 1873 and was applied until the First Sino-Japanese War, which led to a renegotiation with the Treaty of Shimonoseki.\" The edge reads that sentence as: First Sino-Japanese War caused Treaty of Shimonoseki, and nothing more.",
+  "dispute": null
+}

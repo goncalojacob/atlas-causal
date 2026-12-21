@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-blue-licks--logan-s-raid--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Logan's raid\", revision 1383084194"
+    }
+  ],
+  "from": "battle-of-blue-licks",
+  "to": "logan-s-raid",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Logan's raid\" (revision 1383084194) says: \"Logan seized and burned thirteen villages (full of mostly women and children), destroying the food supplies and killing or capturing many, including the aged Chief Moluntha who was soon murdered by one of Logan's men, reportedly in retaliation for the Battle of Blue Licks in the American Revolutionary War.\" The edge reads that sentence as: Logan's raid was a response to Battle of Blue Licks, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "siege-of-vienna-1529--second-turkish-siege-of-vienna--caused",
+  "kind": "edge",
+  "status": "retracted",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": "2026-12-21",
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Vienna\", revision 1382603505"
+    }
+  ],
+  "from": "siege-of-vienna-1529",
+  "to": "second-turkish-siege-of-vienna",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Vienna\" (revision 1382603505) says: \"It represented the culmination of 150 years of intense military tension following the failed 1529 siege of Vienna.\" The edge reads that sentence as: Siege of Vienna (1529) caused Second Turkish Siege of Vienna, and nothing more.",
+  "dispute": null,
+  "retraction": {
+    "on": "2026-12-21",
+    "reason": "M108: the quote is from \"Battle of Vienna\", the article of another record (battle-of-vienna), because the English title of second-turkish-siege-of-vienna redirects there. The quote was read at a later revision than that record cites, and the cache can hold only one. The first sentence also only reports a proposal (\"Some have proposed\"). The quote stays in this record; what is withdrawn is the claim that the article made the link."
+  }
+}

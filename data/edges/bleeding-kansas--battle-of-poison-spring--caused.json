@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "bleeding-kansas--battle-of-poison-spring--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Poison Spring\", revision 1372307521"
+    }
+  ],
+  "from": "bleeding-kansas",
+  "to": "battle-of-poison-spring",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Poison Spring\" (revision 1372307521) says: \"The historian Anne J. Bailey notes that some of the Texans may also have been motivated by revenge for being badly defeated by the 1st Kansas Colored in the Battle of Honey Springs and that the Missouri Confederates may have been motivated by a history of hatred between Missourians and Kansans that dated back a decade to a time known as Bleeding Kansas.\" The edge reads that sentence as: Bleeding Kansas caused Battle of Poison Spring, and nothing more.",
+  "dispute": null
+}

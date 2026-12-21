@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-kliszow--treaty-of-altranstadt-1706--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Peace of Travendal\", revision 1377850504"
+    }
+  ],
+  "from": "battle-of-kliszow",
+  "to": "treaty-of-altranstadt-1706",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Peace of Travendal\" (revision 1377850504) says: \"On 30 November, Charles XII's army relieved Narva before turning south sweeping August the Strong's forces out of Livonia, pursuing and decisively defeating them at Kliszow and Fraustadt during the following years, forcing August to drop out of the war in the Treaty of Altranstädt in 1706.\" The edge reads that sentence as: Battle of Kliszów caused Treaty of Altranstädt (1706), and nothing more.",
+  "dispute": null
+}

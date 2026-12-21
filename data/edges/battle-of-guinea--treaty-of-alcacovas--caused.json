@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-guinea--treaty-of-alcacovas--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Guinea\", revision 1370442279"
+    }
+  ],
+  "from": "battle-of-guinea",
+  "to": "treaty-of-alcacovas",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Guinea\" (revision 1370442279) says: \"The outcome of the battle of Guinea was decisive for Portugal, continuing its dominance of the Atlantic Ocean, and reaching a very favourable sharing of the Atlantic and territories disputed with Castile in the Peace of Alcáçovas (1479).\" The edge reads that sentence as: Battle of Guinea caused Treaty of Alcáçovas, and nothing more.",
+  "dispute": null
+}

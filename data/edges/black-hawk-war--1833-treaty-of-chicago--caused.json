@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "black-hawk-war--1833-treaty-of-chicago--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"1833 Treaty of Chicago\", revision 1380835132"
+    }
+  ],
+  "from": "black-hawk-war",
+  "to": "1833-treaty-of-chicago",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"1833 Treaty of Chicago\" (revision 1380835132) says: \"One of the impetuses for the treaty were rumors that had arisen in the aftermath of the 1832 Black Hawk War that Native Americans were coming into conflict with the settlers arriving in Illinois.\" The edge reads that sentence as: Black Hawk War caused 1833 Treaty of Chicago, and nothing more.",
+  "dispute": null
+}

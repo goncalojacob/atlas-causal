@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "capture-of-brielle--siege-of-mons-1572--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Mons (1572)\", revision 1370743604"
+    }
+  ],
+  "from": "capture-of-brielle",
+  "to": "siege-of-mons-1572",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Mons (1572)\" (revision 1370743604) says: \"In early May 1572 Louis of Nassau, one of the major commanders of the Dutch rebel forces, encouraged by the victory at Brielle by the Sea Beggars (1 April), and supported by the Huguenot leader Gaspard II de Coligny, invaded the Spanish Netherlands with an army composed by German, English, Scottish, and French soldiers, and took Valenciennes on 21 May.\" The edge reads that sentence as: Capture of Brielle inspired Siege of Mons (1572), and nothing more.",
+  "dispute": null
+}

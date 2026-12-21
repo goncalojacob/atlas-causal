@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-black-jack--american-civil-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Black Jack\", revision 1376039752"
+    }
+  ],
+  "from": "battle-of-black-jack",
+  "to": "american-civil-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Black Jack\" (revision 1376039752) says: \"The battle is cited as one incident of \"Bleeding Kansas\" and a contributing factor leading up to the American Civil War of 1861 to 1865.\" The edge reads that sentence as: Battle of Black Jack caused American Civil War, and nothing more.",
+  "dispute": null
+}

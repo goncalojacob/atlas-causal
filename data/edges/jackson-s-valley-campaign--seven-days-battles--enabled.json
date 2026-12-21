@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "jackson-s-valley-campaign--seven-days-battles--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Port Republic\", revision 1373343016"
+    }
+  ],
+  "from": "jackson-s-valley-campaign",
+  "to": "seven-days-battles",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Port Republic\" (revision 1373343016) says: \"Together, the battles of Cross Keys (fought the previous day) and Port Republic were the decisive victories in Jackson's Valley Campaign, forcing the Union armies to retreat and leaving Jackson free to reinforce Gen. Robert E. Lee for the Seven Days Battles outside Richmond, Virginia.\" The edge reads that sentence as: Jackson's Valley campaign made Seven Days Battles possible, and nothing more.",
+  "dispute": null
+}

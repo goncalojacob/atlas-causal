@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-san-jacinto--treaties-of-velasco--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaties of Velasco\", revision 1375315262"
+    }
+  ],
+  "from": "battle-of-san-jacinto",
+  "to": "treaties-of-velasco",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaties of Velasco\" (revision 1375315262) says: \"The Treaties of Velasco (Spanish: Tratados de Velasco) were two documents, one private and the other public, signed in Fort Velasco on May 14, 1836 between General Antonio López de Santa Anna and the Republic of Texas in the aftermath of the Battle of San Jacinto on April 21, 1836.\" The edge reads that sentence as: Battle of San Jacinto caused Treaties of Velasco, and nothing more.",
+  "dispute": null
+}

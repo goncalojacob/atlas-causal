@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "khmelnytsky-uprising--deluge-history--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Khmelnytsky Uprising\", revision 1379808140"
+    }
+  ],
+  "from": "khmelnytsky-uprising",
+  "to": "deluge-history",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Khmelnytsky Uprising\" (revision 1379808140) says: \"It began a period in Polish history known as the Deluge (which included the Swedish invasion of the Commonwealth during the Second Northern War of 1655–1660), that contributed to freeing the Ruthenians (Ukrainians) from Polish domination but in a short time subjected them to Russian domination.\" The edge reads that sentence as: Khmelnytsky Uprising caused Deluge (history), and nothing more.",
+  "dispute": null
+}

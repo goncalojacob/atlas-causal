@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-wyoming--sullivan-expedition--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Sullivan Expedition\", revision 1382597142"
+    }
+  ],
+  "from": "battle-of-wyoming",
+  "to": "sullivan-expedition",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Sullivan Expedition\" (revision 1382597142) says: \"The campaign was ordered by George Washington in response to the Haudenosaunee and Loyalist destruction of American settlements in the Wyoming Valley, and Cherry Valley.\" The edge reads that sentence as: Sullivan Expedition was a response to Battle of Wyoming, and nothing more.",
+  "dispute": null
+}

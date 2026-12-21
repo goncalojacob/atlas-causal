@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "noble-train-of-artillery--fortification-of-dorchester-heights--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Boston\", revision 1377282932"
+    }
+  ],
+  "from": "noble-train-of-artillery",
+  "to": "fortification-of-dorchester-heights",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Boston\" (revision 1377282932) says: \"In a technically complex and demanding operation, Knox brought the cannons to Boston in January 1776, and this artillery fortified Dorchester Heights, which overlooked Boston harbor.\" The edge reads that sentence as: Noble train of artillery made Fortification of Dorchester Heights possible, and nothing more.",
+  "dispute": null
+}

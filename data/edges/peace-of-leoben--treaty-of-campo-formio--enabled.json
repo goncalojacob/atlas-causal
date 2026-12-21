@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "peace-of-leoben--treaty-of-campo-formio--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Valvasone\", revision 1382090583"
+    }
+  ],
+  "from": "peace-of-leoben",
+  "to": "treaty-of-campo-formio",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Valvasone\" (revision 1382090583) says: \"The French advance culminated in the signing of the Preliminaries of Leoben on 18 April 1797, which suspended hostilities and laid the groundwork for the Treaty of Campo Formio, effectively ending the War of the First Coalition.\" The edge reads that sentence as: Peace of Leoben made Treaty of Campo Formio possible, and nothing more.",
+  "dispute": null
+}

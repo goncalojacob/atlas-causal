@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "great-game--world-war-i--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Congress of Berlin\", revision 1374102617"
+    }
+  ],
+  "from": "great-game",
+  "to": "world-war-i",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Congress of Berlin\" (revision 1374102617) says: \"While the settlement averted war, it exacerbated nationalist grievances in the Balkans and deepened the rivalry between Britain and Russia (The Great Game), contributing to long-term regional instability that foreshadowed the Balkan Wars and World War I.\" The edge reads that sentence as: Great Game caused World War I, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "italian-campaign-of-1796-1797--fall-of-the-republic-of-venice--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Nicopolis (1798)\", revision 1375845616"
+    }
+  ],
+  "from": "italian-campaign-of-1796-1797",
+  "to": "fall-of-the-republic-of-venice",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Nicopolis (1798)\" (revision 1375845616) says: \"In 1797, a French campaign led by Napoleon resulted in the fall of the Republic of Venice.\" The edge reads that sentence as: Italian campaign of 1796–1797 caused Fall of the Republic of Venice, and nothing more.",
+  "dispute": null
+}

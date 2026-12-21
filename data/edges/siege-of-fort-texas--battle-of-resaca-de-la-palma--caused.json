@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-fort-texas--battle-of-resaca-de-la-palma--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Fort Texas\", revision 1370741253"
+    }
+  ],
+  "from": "siege-of-fort-texas",
+  "to": "battle-of-resaca-de-la-palma",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Fort Texas\" (revision 1370741253) says: \"As soon as it became clear Taylor was leaving Fort Polk, Arista moved his army from his camp at Tanques del Ramiereno to block Taylor's path leading to the battles of Palo Alto and Resaca de la Palma.\" The edge reads that sentence as: Siege of Fort Texas caused Battle of Resaca de la Palma, and nothing more.",
+  "dispute": null
+}

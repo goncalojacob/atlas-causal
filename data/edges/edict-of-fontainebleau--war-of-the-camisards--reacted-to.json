@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "edict-of-fontainebleau--war-of-the-camisards--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"War of the Camisards\", revision 1370749976"
+    }
+  ],
+  "from": "edict-of-fontainebleau",
+  "to": "war-of-the-camisards",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"War of the Camisards\" (revision 1370749976) says: \"The uprising was a response to the Edict of Fontainebleau in 1685.\" The edge reads that sentence as: War of the Camisards was a response to Edict of Fontainebleau, and nothing more.",
+  "dispute": null
+}

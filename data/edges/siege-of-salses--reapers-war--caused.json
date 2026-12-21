@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-salses--reapers-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Salses\", revision 1370744942"
+    }
+  ],
+  "from": "siege-of-salses",
+  "to": "reapers-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Salses\" (revision 1370744942) says: \"The presence of a large number of troops in Catalonia contributed to the outbreak of the Catalan Revolt a few months later and the murder of Dalmau de Queralt, Count of Santa Coloma, second in command at the siege of Salses.\" The edge reads that sentence as: Siege of Salses caused Reapers' War, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-jankau--peace-of-westphalia--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Jankau\", revision 1370444085"
+    }
+  ],
+  "from": "battle-of-jankau",
+  "to": "peace-of-westphalia",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Jankau\" (revision 1370444085) says: \"Although fighting continued as participants tried to improve their positions, it increased the urgency of negotiations which culminated in the 1648 Peace of Westphalia.\" The edge reads that sentence as: Battle of Jankau caused Peace of Westphalia, and nothing more.",
+  "dispute": null
+}

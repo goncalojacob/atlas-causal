@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "english-wars-scandinavia--surrender-of-tranquebar-1808--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Surrender of Tranquebar (1808)\", revision 1370749063"
+    }
+  ],
+  "from": "english-wars-scandinavia",
+  "to": "surrender-of-tranquebar-1808",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Surrender of Tranquebar (1808)\" (revision 1370749063) says: \"The Surrender of Tranquebar (Danish: Overgivelsen af Trankebar) or the Capture of Tranquebar (Danish: Overtagelsen af Trankebar) was a surrender of the capital of Danish India, Tranquebar, in 1808 to the British East India Company as a result of the English Wars.\" The edge reads that sentence as: English Wars (Scandinavia) caused Surrender of Tranquebar (1808), and nothing more.",
+  "dispute": null
+}

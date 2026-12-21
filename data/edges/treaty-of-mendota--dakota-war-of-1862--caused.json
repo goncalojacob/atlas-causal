@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-mendota--dakota-war-of-1862--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Mendota\", revision 1376053250"
+    }
+  ],
+  "from": "treaty-of-mendota",
+  "to": "dakota-war-of-1862",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Mendota\" (revision 1376053250) says: \"The widespread sense that the Dakota has been cheated fueled anger and discontent and eventually helped trigger the Dakota War of 1862.\" The edge reads that sentence as: Treaty of Mendota caused Dakota War of 1862, and nothing more.",
+  "dispute": null
+}

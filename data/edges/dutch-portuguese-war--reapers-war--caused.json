@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "dutch-portuguese-war--reapers-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Thirty Years' War\", revision 1376022805"
+    }
+  ],
+  "from": "dutch-portuguese-war",
+  "to": "reapers-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Thirty Years' War\" (revision 1376022805) says: \"The French occupied Spanish-controlled Artois in 1640, while Dutch attacks on Portuguese colonies, combined with opposition to taxes, led to revolts in both Portugal and Catalonia.\" The edge reads that sentence as: Dutch–Portuguese War caused Reapers' War, and nothing more.",
+  "dispute": null
+}

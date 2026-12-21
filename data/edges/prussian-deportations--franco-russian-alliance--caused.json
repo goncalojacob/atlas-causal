@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "prussian-deportations--franco-russian-alliance--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Prussian deportations\", revision 1378644473"
+    }
+  ],
+  "from": "prussian-deportations",
+  "to": "franco-russian-alliance",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Prussian deportations\" (revision 1378644473) says: \"Contrary to Bismarck's original intentions, the expulsion contributed to the worsening of Russo-German relations and the erosion of their long term cooperation – resulting in a shift in Russia's external policy which finally led to the creation of the Franco-Russian Alliance soon transformed into Triple Entente, which fought the German Empire during World War I in 1914–1918.\" The edge reads that sentence as: Prussian deportations caused Franco-Russian Alliance, and nothing more.",
+  "dispute": null
+}

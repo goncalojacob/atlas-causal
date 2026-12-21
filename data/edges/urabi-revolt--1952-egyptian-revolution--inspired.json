@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "urabi-revolt--1952-egyptian-revolution--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Urabi revolt\", revision 1373818817"
+    }
+  ],
+  "from": "urabi-revolt",
+  "to": "1952-egyptian-revolution",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Urabi revolt\" (revision 1373818817) says: \"The ʻUrabi Revolution was seen by the Free Officers movement as a precursor to the 1952 revolution, and both Nasser and Muhammad Neguib were likened to ʻUrabi.\" The edge reads that sentence as: Urabi revolt inspired 1952 Egyptian revolution, and nothing more.",
+  "dispute": null
+}

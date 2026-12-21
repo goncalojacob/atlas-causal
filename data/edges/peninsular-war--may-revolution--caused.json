@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "peninsular-war--may-revolution--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"May Revolution\", revision 1379920070"
+    }
+  ],
+  "from": "peninsular-war",
+  "to": "may-revolution",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"May Revolution\" (revision 1379920070) says: \"The May Revolution was a direct reaction to Napoleon's invasion of Spain.\" The edge reads that sentence as: Peninsular War caused May Revolution, and nothing more.",
+  "dispute": null
+}

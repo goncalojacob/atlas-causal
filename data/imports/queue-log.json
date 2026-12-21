@@ -108014,6 +108014,5380 @@
         "place": null
       },
       "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-177",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "world-war-i",
+        "edges": [
+          "world-war-i--russian-civil-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-179",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "age-of-enlightenment",
+        "edges": [
+          "age-of-enlightenment--american-revolution--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-027",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "arab-spring",
+        "edges": [
+          "arab-spring--2011-military-intervention-in-libya--caused",
+          "arab-spring--killing-of-muammar-gaddafi--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-182",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "seven-years-war",
+        "edges": [
+          "seven-years-war--american-revolution--caused",
+          "french-and-indian-war--seven-years-war--caused",
+          "seven-years-war--fantastic-war--caused",
+          "pacte-de-famille--seven-years-war--caused",
+          "seven-years-war--berbice-rebellion--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-086",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "war-of-1812",
+        "edges": [
+          "war-of-1812--second-barbary-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-197",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "first-sino-japanese-war",
+        "edges": [
+          "first-sino-japanese-war--treaty-of-shimonoseki--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-087",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "boston-tea-party",
+        "edges": [
+          "boston-tea-party--american-revolutionary-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-187",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-trianon",
+        "edges": [
+          "world-war-i--treaty-of-trianon--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-188",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "hundred-days",
+        "edges": [
+          "hundred-days--battle-of-rocheserviere--caused",
+          "hundred-days--battle-of-waterloo--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-190",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-poltava",
+        "edges": [
+          "battle-of-poltava--surrender-at-perevolochna--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-192",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "french-revolutionary-wars",
+        "edges": [
+          "french-revolutionary-wars--insurrection-of-10-august-1792--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-088",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "french-and-indian-war",
+        "edges": [
+          "french-and-indian-war--american-revolution--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-195",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "november-uprising",
+        "edges": [
+          "revolutions-of-1830--november-uprising--caused",
+          "belgian-revolution--november-uprising--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-200",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-sekigahara",
+        "edges": [
+          "imjin-war--battle-of-sekigahara--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-197",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "german-revolutions-of-1848-1849",
+        "edges": [
+          "revolutions-of-1848-in-the-austrian-empire--german-revolutions-of-1848-1849--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-198",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaties-of-tilsit",
+        "edges": [
+          "treaties-of-tilsit--anglo-russian-war-1807-1812--caused",
+          "treaties-of-tilsit--finnish-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-199",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "decembrist-revolt",
+        "edges": [
+          "american-revolution--decembrist-revolt--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-030",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "french-invasion-of-egypt-and-syria",
+        "edges": [
+          "battle-of-cape-st-vincent-1797--french-invasion-of-egypt-and-syria--caused",
+          "battle-of-camperdown--french-invasion-of-egypt-and-syria--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-201",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "january-uprising",
+        "edges": [
+          "second-italian-war-of-independence--january-uprising--inspired",
+          "crimean-war--january-uprising--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-203",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "war-of-the-fifth-coalition",
+        "edges": [
+          "war-of-the-fifth-coalition--1809-gottscheer-rebellion--caused",
+          "war-of-the-fifth-coalition--walcheren-campaign--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-205",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "russo-turkish-war-1828-1829",
+        "edges": [
+          "greek-war-of-independence--russo-turkish-war-1828-1829--caused",
+          "russo-turkish-war-1828-1829--treaty-of-adrianople-1829--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-206",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "union-of-utrecht",
+        "edges": [
+          "union-of-arras--union-of-utrecht--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-208",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-london",
+        "edges": [
+          "world-war-i--treaty-of-london--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-209",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "peace-of-riga",
+        "edges": [
+          "peace-of-riga--massacres-of-poles-in-volhynia-and-eastern-galicia--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-211",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-friedland",
+        "edges": [
+          "battle-of-friedland--treaties-of-tilsit--caused",
+          "war-of-the-fourth-coalition--battle-of-friedland--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-213",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "pereiaslav-agreement",
+        "edges": [
+          "pereiaslav-agreement--polish-russian-war-1654-1667--caused",
+          "pereiaslav-agreement--truce-of-andrusovo--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-215",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "khmelnytsky-uprising",
+        "edges": [
+          "khmelnytsky-uprising--deluge-history--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-217",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-koniggratz",
+        "edges": [
+          "battle-of-koniggratz--franco-prussian-war--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-219",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "polish-russian-war-1609-1618",
+        "edges": [
+          "polish-russian-war-1609-1618--truce-of-deulino--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-220",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "constitution-of-3-may-1791",
+        "edges": [
+          "age-of-enlightenment--constitution-of-3-may-1791--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-202",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "japanese-invasion-of-manchuria",
+        "edges": [
+          "great-depression--japanese-invasion-of-manchuria--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-223",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-zenta",
+        "edges": [
+          "battle-of-zenta--treaty-of-karlowitz--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-224",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-jassy",
+        "edges": [
+          "siege-of-izmail--treaty-of-jassy--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-226",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-rastatt",
+        "edges": [
+          "war-of-the-spanish-succession--treaty-of-rastatt--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-228",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-saint-gotthard-1664",
+        "edges": [
+          "battle-of-saint-gotthard-1664--peace-of-vasvar--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-092",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "salvadoran-civil-war",
+        "edges": [
+          "vietnam-war--salvadoran-civil-war--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-231",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-fredrikshamn",
+        "edges": [
+          "treaty-of-fredrikshamn--treaty-of-paris-1810--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-233",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-lodi",
+        "edges": [
+          "battle-of-lodi--treaty-of-paris-1796--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-235",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "franco-spanish-war-1635-1659",
+        "edges": [
+          "franco-spanish-war-1635-1659--portuguese-restoration-war--caused",
+          "franco-spanish-war-1635-1659--reapers-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-204",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "anglo-persian-war",
+        "edges": [
+          "anglo-persian-war--indian-rebellion-of-1857--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-238",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "constitution-of-belgium",
+        "edges": [
+          "french-constitution-of-1791--constitution-of-belgium--inspired",
+          "charter-of-1814--constitution-of-belgium--inspired",
+          "charter-of-1830--constitution-of-belgium--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-240",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "ottoman-venetian-war-1714-1718",
+        "edges": [
+          "treaty-of-adrianople-1713--ottoman-venetian-war-1714-1718--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-031",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "2010-2012-algerian-protests",
+        "edges": [
+          "arab-spring--2010-2012-algerian-protests--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-243",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-hohenlinden",
+        "edges": [
+          "battle-of-hohenlinden--treaty-of-luneville--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-245",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "herzegovina-uprising-1875-1877",
+        "edges": [
+          "herzegovina-uprising-1875-1877--april-uprising-of-1876--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-094",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "dutch-portuguese-war",
+        "edges": [
+          "dutch-portuguese-war--reapers-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-247",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-copenhagen-1807",
+        "edges": [
+          "battle-of-copenhagen-1807--gunboat-war--caused",
+          "battle-of-copenhagen-1807--anglo-russian-war-1807-1812--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-095",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "burning-of-washington",
+        "edges": [
+          "battle-of-york--burning-of-washington--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-205",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-port-arthur",
+        "edges": [
+          "siege-of-port-arthur--treaty-of-portsmouth--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-206",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "1740-batavia-massacre",
+        "edges": [
+          "1740-batavia-massacre--java-war-1741-1743--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-250",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-slankamen",
+        "edges": [
+          "battle-of-slankamen--treaty-of-karlowitz--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-098",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "ragamuffin-war",
+        "edges": [
+          "ragamuffin-war--sabinada--inspired",
+          "ragamuffin-war--liberal-rebellions-of-1842--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-252",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "thermidorian-reaction",
+        "edges": [
+          "thermidorian-reaction--constitution-of-the-year-iii--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-032",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "anglo-egyptian-war",
+        "edges": [
+          "anglo-egyptian-war--history-of-egypt-under-the-british--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-254",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "krakow-uprising",
+        "edges": [
+          "french-revolution--krakow-uprising--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-255",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "peace-of-travendal",
+        "edges": [
+          "peace-of-travendal--battle-of-narva-1700--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-209",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-tientsin",
+        "edges": [
+          "treaty-of-tientsin--battle-of-taku-forts-1859--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-100",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "vicksburg-campaign",
+        "edges": [
+          "vicksburg-campaign--siege-of-vicksburg--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-033",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "history-of-egypt-under-the-british",
+        "edges": [
+          "history-of-egypt-under-the-british--fashoda-incident--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-101",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "1804-haitian-massacre",
+        "edges": [
+          "french-revolution--1804-haitian-massacre--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-260",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-cape-passaro",
+        "edges": [
+          "battle-of-cape-passaro--battle-of-francavilla--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-102",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "chilean-war-of-independence",
+        "edges": [
+          "may-revolution--chilean-war-of-independence--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-103",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "venezuelan-war-of-independence",
+        "edges": [
+          "age-of-enlightenment--venezuelan-war-of-independence--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-034",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-blood-river",
+        "edges": [
+          "weenen-massacre--battle-of-blood-river--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-265",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "chouannerie",
+        "edges": [
+          "civil-constitution-of-the-clergy--chouannerie--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-266",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "count-s-feud",
+        "edges": [
+          "count-s-feud--reformation-in-denmark-norway-and-holstein--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-268",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "london-straits-convention",
+        "edges": [
+          "treaty-of-hunkar-iskelesi--london-straits-convention--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-213",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "ottoman-safavid-war-1578-1590",
+        "edges": [
+          "ottoman-safavid-war-1578-1590--treaty-of-constantinople-1590--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-270",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "spanish-enlightenment",
+        "edges": [
+          "spanish-enlightenment--spanish-american-wars-of-independence--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-105",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "webster-ashburton-treaty",
+        "edges": [
+          "treaty-of-paris-1783--webster-ashburton-treaty--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-272",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "age-of-liberty",
+        "edges": [
+          "great-northern-war--age-of-liberty--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-273",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-rac-awice",
+        "edges": [
+          "battle-of-rac-awice--warsaw-uprising-1794--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-106",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-wilson-s-creek",
+        "edges": [
+          "battle-of-wilson-s-creek--first-battle-of-lexington--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-276",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "brabant-revolution",
+        "edges": [
+          "american-revolution--brabant-revolution--inspired",
+          "united-states-declaration-of-independence--brabant-revolution--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-108",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "decolonization-of-the-americas",
+        "edges": [
+          "american-revolution--decolonization-of-the-americas--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-109",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "jackson-s-valley-campaign",
+        "edges": [
+          "jackson-s-valley-campaign--seven-days-battles--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-279",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-toulon-1707",
+        "edges": [
+          "battle-of-almansa--siege-of-toulon-1707--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-281",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "batavian-revolution",
+        "edges": [
+          "age-of-enlightenment--batavian-revolution--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-110",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-lake-erie",
+        "edges": [
+          "battle-of-lake-erie--battle-of-the-thames--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-282",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "raid-on-the-medway",
+        "edges": [
+          "raid-on-the-medway--treaty-of-breda-1667--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-284",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "secret-treaty-of-dover",
+        "edges": [
+          "secret-treaty-of-dover--third-anglo-dutch-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-286",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "statuto-albertino",
+        "edges": [
+          "charter-of-1814--statuto-albertino--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-111",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-jumonville-glen",
+        "edges": [
+          "battle-of-jumonville-glen--seven-years-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-288",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "irish-confederate-wars",
+        "edges": [
+          "irish-confederate-wars--english-civil-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-290",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "russo-swedish-war-1656-1658",
+        "edges": [
+          "treaty-of-stolbovo--russo-swedish-war-1656-1658--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-292",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-izmail",
+        "edges": [
+          "battle-of-tendra--siege-of-izmail--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-293",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "war-of-the-reunions",
+        "edges": [
+          "great-turkish-war--war-of-the-reunions--enabled",
+          "war-of-the-reunions--truce-of-ratisbon--caused",
+          "war-of-the-reunions--nine-years-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-294",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-kliszow",
+        "edges": [
+          "battle-of-kliszow--treaty-of-altranstadt-1706--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-296",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-praga",
+        "edges": [
+          "warsaw-uprising-1794--battle-of-praga--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-298",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "italian-campaign-of-1796-1797",
+        "edges": [
+          "italian-campaign-of-1796-1797--peace-of-leoben--caused",
+          "italian-campaign-of-1796-1797--fall-of-the-republic-of-venice--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-217",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "kinmon-incident",
+        "edges": [
+          "kinmon-incident--first-choshu-expedition--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-114",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "primera-junta",
+        "edges": [
+          "age-of-enlightenment--primera-junta--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-301",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-dennewitz",
+        "edges": [
+          "battle-of-dennewitz--battle-of-leipzig--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-303",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "first-serbian-ottoman-war",
+        "edges": [
+          "first-serbian-ottoman-war--constantinople-conference--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-305",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-limerick",
+        "edges": [
+          "treaty-of-limerick--penal-laws-ireland--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-306",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-the-hague-1720",
+        "edges": [
+          "war-of-the-quadruple-alliance--treaty-of-the-hague-1720--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-220",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "batak-massacre",
+        "edges": [
+          "batak-massacre--constantinople-conference--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-308",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-fraustadt",
+        "edges": [
+          "battle-of-fraustadt--treaty-of-altranstadt-1706--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-309",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-helsingborg",
+        "edges": [
+          "peace-of-travendal--battle-of-helsingborg--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-117",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-sainte-foy",
+        "edges": [
+          "battle-of-quiberon-bay--battle-of-sainte-foy--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-118",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "george-washington-s-crossing-of-the-delaware-river",
+        "edges": [
+          "george-washington-s-crossing-of-the-delaware-river--battle-of-trenton--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-312",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "invasion-of-portugal-1807",
+        "edges": [
+          "invasion-of-portugal-1807--peninsular-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-314",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "mediterranean-campaign-of-1798",
+        "edges": [
+          "mediterranean-campaign-of-1798--war-of-the-second-coalition--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-315",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "revolt-of-horea-closca-and-crisan",
+        "edges": [
+          "revolt-of-horea-closca-and-crisan--french-revolution--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-316",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-stuhmsdorf",
+        "edges": [
+          "thirty-years-war--treaty-of-stuhmsdorf--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-317",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-pirot",
+        "edges": [
+          "battle-of-pirot--treaty-of-bucharest-1886--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-222",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "constantinople-massacre-of-1821",
+        "edges": [
+          "greek-war-of-independence--constantinople-massacre-of-1821--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-036",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "egyptian-ethiopian-war",
+        "edges": [
+          "egyptian-ethiopian-war--urabi-revolt--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-122",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "grattan-massacre",
+        "edges": [
+          "grattan-massacre--sioux-wars--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-322",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "revolution-of-1772",
+        "edges": [
+          "age-of-enlightenment--revolution-of-1772--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-123",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "yamasee-war",
+        "edges": [
+          "tuscarora-war--yamasee-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-037",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-guinea",
+        "edges": [
+          "battle-of-guinea--treaty-of-alcacovas--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-223",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "campaigns-of-nader-shah",
+        "edges": [
+          "campaigns-of-nader-shah--battle-of-yeghevard--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-327",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "desmond-rebellions",
+        "edges": [
+          "counter-reformation--desmond-rebellions--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-329",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "execution-of-charles-i-of-england",
+        "edges": [
+          "execution-of-charles-i-of-england--anglo-scottish-war-1650-1652--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-330",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "jacobite-rising-of-1689",
+        "edges": [
+          "wars-of-the-three-kingdoms--jacobite-rising-of-1689--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-225",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "khanasor-expedition",
+        "edges": [
+          "defense-of-van-1896--khanasor-expedition--caused",
+          "hamidian-massacres--khanasor-expedition--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-331",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "plombieres-agreement",
+        "edges": [
+          "plombieres-agreement--second-italian-war-of-independence--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-333",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "spanish-revolution-of-1854",
+        "edges": [
+          "spanish-revolution-of-1854--bienio-progresista--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-334",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-cape-kaliakra",
+        "edges": [
+          "battle-of-cape-kaliakra--treaty-of-jassy--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-335",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-entzheim",
+        "edges": [
+          "battle-of-entzheim--battle-of-turckheim--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-227",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "edirne-incident",
+        "edges": [
+          "treaty-of-karlowitz--edirne-incident--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-337",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "peace-of-brzesc-kujawski",
+        "edges": [
+          "battle-of-wi-komierz--peace-of-brzesc-kujawski--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-229",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "siamese-vietnamese-war-1833-1834",
+        "edges": [
+          "le-van-khoi-revolt--siamese-vietnamese-war-1833-1834--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-230",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-takamatsu",
+        "edges": [
+          "honno-ji-incident--siege-of-takamatsu--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-128",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "spanish-portuguese-war-1776-1777",
+        "edges": [
+          "spanish-portuguese-war-1776-1777--first-treaty-of-san-ildefonso--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-130",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-fort-jackson",
+        "edges": [
+          "battle-of-horseshoe-bend--treaty-of-fort-jackson--caused",
+          "treaty-of-fort-jackson--indian-removal--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-231",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "wahhabi-sack-of-karbala",
+        "edges": [
+          "wahhabi-sack-of-karbala--ottoman-wahhabi-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-132",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "1798-revolt-of-the-alfaiates",
+        "edges": [
+          "french-revolution--1798-revolt-of-the-alfaiates--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-133",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-forts-jackson-and-st-philip",
+        "edges": [
+          "battle-of-forts-jackson-and-st-philip--capture-of-new-orleans--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-135",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-hubbardton",
+        "edges": [
+          "battle-of-hubbardton--battle-of-bennington--caused",
+          "battle-of-hubbardton--battles-of-saratoga--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-136",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "crawford-expedition",
+        "edges": [
+          "gnadenhutten-massacre--crawford-expedition--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-343",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "loaisa-expedition",
+        "edges": [
+          "loaisa-expedition--treaty-of-zaragoza--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-344",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "partition-sejm",
+        "edges": [
+          "russo-turkish-war-1768-1774--partition-sejm--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-345",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "prussian-deportations",
+        "edges": [
+          "prussian-deportations--franco-russian-alliance--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-346",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "serb-uprising-of-1596-1597",
+        "edges": [
+          "uprising-in-banat--serb-uprising-of-1596-1597--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-234",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-diu-1538",
+        "edges": [
+          "siege-of-coron-1533-1534--siege-of-diu-1538--caused",
+          "ottoman-safavid-war-1532-1555--siege-of-diu-1538--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-140",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "tacky-s-revolt",
+        "edges": [
+          "first-maroon-war--tacky-s-revolt--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-349",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-thorn-1709",
+        "edges": [
+          "battle-of-poltava--treaty-of-thorn-1709--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-351",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "appin-murder",
+        "edges": [
+          "jacobite-rising-of-1745--appin-murder--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-352",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-dervenakia",
+        "edges": [
+          "chios-massacre--battle-of-dervenakia--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-353",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-truillas",
+        "edges": [
+          "battle-of-peyrestortes--battle-of-truillas--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-355",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-zboriv-1649",
+        "edges": [
+          "battle-of-zboriv-1649--treaty-of-zboriv--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-357",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "first-russian-circumnavigation",
+        "edges": [
+          "russo-turkish-war-1787-1792--first-russian-circumnavigation--caused",
+          "russo-swedish-war-1788-1790--first-russian-circumnavigation--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-358",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "mo-uhar-indin",
+        "edges": [
+          "mo-uhar-indin--french-revolution--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-360",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "rhine-crisis",
+        "edges": [
+          "rhine-crisis--luxembourg-crisis--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-362",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "second-turkish-siege-of-vienna",
+        "edges": [
+          "siege-of-vienna-1529--second-turkish-siege-of-vienna--caused",
+          "second-turkish-siege-of-vienna--september-11-attacks--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-363",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-kruje-1477-1478",
+        "edges": [
+          "siege-of-kruje-1477-1478--siege-of-shkodra--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-364",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "strasbourg-agreement-1675",
+        "edges": [
+          "siege-of-groningen-1672--strasbourg-agreement-1675--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-237",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "1872-cavite-mutiny",
+        "edges": [
+          "1872-cavite-mutiny--philippine-revolution--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-238",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "akizuki-rebellion",
+        "edges": [
+          "meiji-restoration--akizuki-rebellion--caused",
+          "shinpuren-rebellion--akizuki-rebellion--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-144",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "alien-tort-statute",
+        "edges": [
+          "treaty-of-paris-1783--alien-tort-statute--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-368",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-gibraltar-1621",
+        "edges": [
+          "eighty-years-war--battle-of-gibraltar-1621--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-240",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-tukaroi",
+        "edges": [
+          "battle-of-tukaroi--battle-of-rajmahal--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-147",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-york",
+        "edges": [
+          "battle-of-york--battle-of-lake-erie--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-369",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "second-battle-of-algeciras",
+        "edges": [
+          "second-battle-of-algeciras--treaty-of-amiens--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-242",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-ganja-1804",
+        "edges": [
+          "siege-of-ganja-1804--russo-persian-war-1804-1813--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-372",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-vienna-1485",
+        "edges": [
+          "battle-of-leitzersdorf--siege-of-vienna-1485--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-243",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-condore",
+        "edges": [
+          "battle-of-condore--siege-of-masulipatam--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-373",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-dungan-s-hill",
+        "edges": [
+          "battle-of-dungan-s-hill--cromwellian-conquest-of-ireland--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-150",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-iron-works-hill",
+        "edges": [
+          "battle-of-iron-works-hill--battle-of-trenton--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-151",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-lookout-mountain",
+        "edges": [
+          "battle-of-lookout-mountain--battle-of-missionary-ridge--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-245",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "burmese-siamese-war-1775-1776",
+        "edges": [
+          "sino-burmese-war--burmese-siamese-war-1775-1776--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-246",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "first-herat-war",
+        "edges": [
+          "first-herat-war--first-anglo-afghan-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-153",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "hudson-bay-expedition",
+        "edges": [
+          "battle-of-the-saintes--hudson-bay-expedition--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-247",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-takatenjin-1581",
+        "edges": [
+          "siege-of-takatenjin-1581--battle-of-tenmokuzan--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-156",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-mendota",
+        "edges": [
+          "treaty-of-mendota--dakota-war-of-1862--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-158",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-burnt-corn",
+        "edges": [
+          "battle-of-burnt-corn--treaty-of-fort-jackson--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-248",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "burmese-invasions-of-assam",
+        "edges": [
+          "burmese-invasions-of-assam--first-anglo-burmese-war--caused",
+          "burmese-invasions-of-assam--treaty-of-yandabo--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-039",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "operation-savannah-angola",
+        "edges": [
+          "operation-savannah-angola--angolan-civil-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-249",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "second-herat-war",
+        "edges": [
+          "second-herat-war--anglo-persian-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-250",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-mangalore",
+        "edges": [
+          "treaty-of-mangalore--third-anglo-mysore-war--caused",
+          "second-anglo-mysore-war--treaty-of-mangalore--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-161",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-washington-1900",
+        "edges": [
+          "treaty-of-paris-1898--treaty-of-washington-1900--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-163",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-anguilla",
+        "edges": [
+          "war-of-the-austrian-succession--battle-of-anguilla--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-165",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-lake-borgne",
+        "edges": [
+          "battle-of-lake-borgne--battle-of-new-orleans--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-167",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "occupation-of-lima",
+        "edges": [
+          "battle-of-miraflores--occupation-of-lima--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-379",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-smolensk-1632-1633",
+        "edges": [
+          "truce-of-deulino--siege-of-smolensk-1632-1633--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-169",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "barrios-war-of-reunification",
+        "edges": [
+          "unification-of-germany--barrios-war-of-reunification--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-380",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-itea",
+        "edges": [
+          "battle-of-itea--battle-of-navarino--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-171",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "logan-s-raid",
+        "edges": [
+          "battle-of-blue-licks--logan-s-raid--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-253",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "sunda-strait-campaign-of-january-1794",
+        "edges": [
+          "french-revolutionary-wars--sunda-strait-campaign-of-january-1794--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-173",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-doak-s-stand",
+        "edges": [
+          "treaty-of-doak-s-stand--treaty-of-dancing-rabbit-creek--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-254",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "1867-macedonian-rebellion",
+        "edges": [
+          "cretan-revolt-1866-1869--1867-macedonian-rebellion--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-176",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-sabana-real",
+        "edges": [
+          "battle-of-sabana-real--peace-of-ryswick--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-177",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-the-mississinewa",
+        "edges": [
+          "siege-of-fort-wayne--battle-of-the-mississinewa--reacted-to",
+          "fort-harrison-indiana--battle-of-the-mississinewa--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-382",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-anapa-1828",
+        "edges": [
+          "battle-of-navarino--siege-of-anapa-1828--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-178",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "1833-treaty-of-chicago",
+        "edges": [
+          "black-hawk-war--1833-treaty-of-chicago--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-179",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "choctaw-civil-war",
+        "edges": [
+          "king-george-s-war--choctaw-civil-war--caused",
+          "choctaw-civil-war--seven-years-war--caused",
+          "choctaw-civil-war--american-revolutionary-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-180",
+      "writer": "A",
+      "fired": "2026-12-21T19:22Z",
+      "status": "written",
+      "written": {
+        "event": "portuguese-conquest-of-maricay",
+        "edges": [
+          "portuguese-conquest-of-maricay--dutch-invasions-of-brazil--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-178",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "french-revolution",
+        "edges": [
+          "french-revolution--irish-rebellion-of-1798--inspired",
+          "french-revolution--greek-war-of-independence--inspired",
+          "french-revolution--serbian-revolution--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-180",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "thirty-years-war",
+        "edges": [
+          "thirty-years-war--truce-of-altmark--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-181",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "napoleonic-wars",
+        "edges": [
+          "napoleonic-wars--battle-of-blaauwberg--caused",
+          "napoleonic-wars--java-campaign-of-1806-1807--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-183",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-waterloo",
+        "edges": [
+          "battle-of-waterloo--treaty-of-paris-1815--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-184",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "peace-of-westphalia",
+        "edges": [
+          "eighty-years-war--peace-of-westphalia--caused",
+          "thirty-years-war--peace-of-westphalia--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-185",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-austerlitz",
+        "edges": [
+          "battle-of-austerlitz--peace-of-pressburg-1805--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-186",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "euromaidan",
+        "edges": [
+          "revolution-of-dignity--euromaidan--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-198",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "great-game",
+        "edges": [
+          "great-game--world-war-i--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-189",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "peace-of-utrecht",
+        "edges": [
+          "war-of-the-spanish-succession--peace-of-utrecht--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-191",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "congress-of-berlin",
+        "edges": [
+          "congress-of-berlin--austro-hungarian-campaign-in-bosnia-and-herzegovina-in-1878--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-193",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "hungarian-revolution-of-1848",
+        "edges": [
+          "hungarian-revolution-of-1848--vienna-uprising--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-194",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "french-revolution-of-1848",
+        "edges": [
+          "french-revolution-of-1848--revolutions-of-1848-in-the-austrian-empire--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-199",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "2003-invasion-of-iraq",
+        "edges": [
+          "2003-invasion-of-iraq--iraq-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-196",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "german-peasants-war",
+        "edges": [
+          "reformation--german-peasants-war--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-089",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "lewis-and-clark-expedition",
+        "edges": [
+          "third-voyage-of-james-cook--lewis-and-clark-expedition--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-028",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "congo-crisis",
+        "edges": [
+          "congo-crisis--portuguese-colonial-war-1961-1974--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-029",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "first-italo-ethiopian-war",
+        "edges": [
+          "treaty-of-wuchale--first-italo-ethiopian-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-200",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "genocide-convention",
+        "edges": [
+          "world-war-ii--genocide-convention--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-202",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "the-fronde",
+        "edges": [
+          "thirty-years-war--the-fronde--caused",
+          "the-fronde--siege-of-barcelona-1651--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-204",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "peace-of-pressburg-1805",
+        "edges": [
+          "peace-of-pressburg-1805--tyrolean-rebellion--reacted-to",
+          "peace-of-pressburg-1805--war-of-the-fourth-coalition--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-201",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-gulistan",
+        "edges": [
+          "siege-of-lankaran--treaty-of-gulistan--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-207",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-aix-la-chapelle-1748",
+        "edges": [
+          "first-silesian-war--treaty-of-aix-la-chapelle-1748--caused",
+          "second-silesian-war--treaty-of-aix-la-chapelle-1748--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-090",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "may-revolution",
+        "edges": [
+          "peninsular-war--may-revolution--caused",
+          "may-revolution--argentine-declaration-of-independence--precondition-of"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-210",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "time-of-troubles",
+        "edges": [
+          "time-of-troubles--treaty-of-stolbovo--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-212",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-wagram",
+        "edges": [
+          "battle-of-bailen--battle-of-wagram--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-214",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-solferino",
+        "edges": [
+          "battle-of-solferino--armistice-of-villafranca--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-216",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-london-1839",
+        "edges": [
+          "treaty-of-london-1839--world-war-i--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-218",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "first-italian-war-of-independence",
+        "edges": [
+          "five-days-of-milan--first-italian-war-of-independence--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-091",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-bunker-hill",
+        "edges": [
+          "battles-of-lexington-and-concord--battle-of-bunker-hill--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-221",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-aigun",
+        "edges": [
+          "second-opium-war--treaty-of-aigun--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-222",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "long-turkish-war",
+        "edges": [
+          "siege-of-bihac-1592--long-turkish-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-203",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "2011-bahraini-uprising",
+        "edges": [
+          "arab-spring--2011-bahraini-uprising--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-225",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-kosovo-1448",
+        "edges": [
+          "battle-of-varna--battle-of-kosovo-1448--reacted-to",
+          "battle-of-kosovo-1448--fall-of-constantinople--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-227",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "wars-of-the-three-kingdoms",
+        "edges": [
+          "wars-of-the-three-kingdoms--execution-of-charles-i-of-england--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-229",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "peace-of-basel",
+        "edges": [
+          "peace-of-basel--era-de-francia--caused",
+          "french-revolutionary-wars--peace-of-basel--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-230",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "swabian-war",
+        "edges": [
+          "italian-wars--swabian-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-232",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "april-uprising-of-1876",
+        "edges": [
+          "april-uprising-of-1876--russo-turkish-war-1877-1878--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-234",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "dos-de-mayo-uprising",
+        "edges": [
+          "dos-de-mayo-uprising--battle-of-cabezon--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-236",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-ghent",
+        "edges": [
+          "war-of-1812--treaty-of-ghent--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-237",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-lesnaya",
+        "edges": [
+          "battle-of-lesnaya--treaty-of-thorn-1709--caused",
+          "battle-of-lesnaya--treaty-of-copenhagen-1709--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-239",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "ingrian-war",
+        "edges": [
+          "de-la-gardie-campaign--ingrian-war--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-241",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-cateau-cambresis",
+        "edges": [
+          "battle-of-st-quentin--treaty-of-cateau-cambresis--enabled",
+          "battle-of-gravelines-1558--treaty-of-cateau-cambresis--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-242",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-fleurus-1794",
+        "edges": [
+          "battle-of-fleurus-1794--thermidorian-reaction--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-244",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "french-renaissance",
+        "edges": [
+          "italian-wars--french-renaissance--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-093",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "bleeding-kansas",
+        "edges": [
+          "bleeding-kansas--american-civil-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-246",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "williamite-war-in-ireland",
+        "edges": [
+          "glorious-revolution--williamite-war-in-ireland--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-248",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-nordlingen-1634",
+        "edges": [
+          "battle-of-nordlingen-1634--peace-of-prague-1635--caused",
+          "battle-of-nordlingen-1634--franco-spanish-war-1635-1659--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-096",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "panic-of-1873",
+        "edges": [
+          "franco-prussian-war--panic-of-1873--caused",
+          "great-chicago-fire--panic-of-1873--caused",
+          "great-boston-fire-of-1872--panic-of-1873--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-249",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-petrovaradin",
+        "edges": [
+          "battle-of-petrovaradin--treaty-of-passarowitz--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-097",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-boyaca",
+        "edges": [
+          "battle-of-boyaca--battle-of-carabobo--enabled",
+          "battle-of-boyaca--battle-of-pichincha--enabled",
+          "battle-of-boyaca--battle-of-junin--enabled",
+          "battle-of-boyaca--battle-of-ayacucho--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-251",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "smolensk-war",
+        "edges": [
+          "truce-of-deulino--smolensk-war--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-207",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "second-anglo-mysore-war",
+        "edges": [
+          "american-revolutionary-war--second-anglo-mysore-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-099",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "utah-war",
+        "edges": [
+          "utah-war--mountain-meadows-massacre--caused",
+          "utah-war--american-civil-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-253",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "french-constitution-of-1793",
+        "edges": [
+          "french-constitution-of-1793--french-revolution-of-1848--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-208",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "middle-eastern-crisis-2023-present",
+        "edges": [
+          "gaza-war--middle-eastern-crisis-2023-present--caused",
+          "gaza-genocide--middle-eastern-crisis-2023-present--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-256",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-buda-1686",
+        "edges": [
+          "battle-of-vienna--siege-of-buda-1686--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-210",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "triple-intervention",
+        "edges": [
+          "triple-intervention--russo-japanese-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-257",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-sisak",
+        "edges": [
+          "battle-of-sisak--long-turkish-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-258",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-plevna",
+        "edges": [
+          "siege-of-plevna--congress-of-berlin--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-259",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "act-of-abjuration",
+        "edges": [
+          "act-of-abjuration--united-states-declaration-of-independence--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-261",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-shipka-pass",
+        "edges": [
+          "battle-of-shipka-pass--siege-of-plevna--caused",
+          "battle-of-shipka-pass--battle-of-plovdiv-1878--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-262",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-breslau",
+        "edges": [
+          "treaty-of-breslau--siege-of-prague-1742--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-263",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "1629-1631-italian-plague",
+        "edges": [
+          "war-of-the-mantuan-succession--1629-1631-italian-plague--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-264",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-kesselsdorf",
+        "edges": [
+          "battle-of-kesselsdorf--treaty-of-dresden--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-211",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "constitution-of-the-ottoman-empire",
+        "edges": [
+          "constitution-of-belgium--constitution-of-the-ottoman-empire--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-267",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "knights-war",
+        "edges": [
+          "knights-war--german-peasants-war--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-212",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "nian-rebellion",
+        "edges": [
+          "white-lotus-rebellion--nian-rebellion--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-269",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "pacte-de-famille",
+        "edges": [
+          "war-of-the-spanish-succession--pacte-de-famille--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-104",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "voyages-of-christopher-columbus",
+        "edges": [
+          "fall-of-constantinople--voyages-of-christopher-columbus--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-271",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "1890-british-ultimatum",
+        "edges": [
+          "1890-british-ultimatum--31-january-1891-revolt--caused",
+          "1890-british-ultimatum--anglo-portuguese-treaty-of-1891--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-214",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-canton-1857",
+        "edges": [
+          "battle-of-canton-1857--treaty-of-tientsin--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-274",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-the-dunes-1658",
+        "edges": [
+          "battle-of-the-dunes-1658--treaty-of-the-pyrenees--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-275",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-wissembourg-1870",
+        "edges": [
+          "battle-of-wissembourg-1870--battle-of-worth--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-107",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "british-invasions-of-the-river-plate",
+        "edges": [
+          "battle-of-trafalgar--british-invasions-of-the-river-plate--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-277",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "great-siege-of-gibraltar",
+        "edges": [
+          "great-siege-of-gibraltar--peace-of-paris-1783--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-278",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "peace-of-leoben",
+        "edges": [
+          "peace-of-leoben--treaty-of-campo-formio--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-280",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "1940-1944-insurgency-in-chechnya",
+        "edges": [
+          "winter-war--1940-1944-insurgency-in-chechnya--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-215",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-krtsanisi",
+        "edges": [
+          "battle-of-krtsanisi--russo-persian-war-1804-1813--caused",
+          "battle-of-krtsanisi--russo-persian-war-1826-1828--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-216",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "koprulu-era",
+        "edges": [
+          "cretan-war-1645-1669--koprulu-era--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-283",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "revolutions-of-1830",
+        "edges": [
+          "brabant-revolution--revolutions-of-1830--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-285",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-belgrade-1717",
+        "edges": [
+          "siege-of-belgrade-1717--treaty-of-passarowitz--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-287",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "triple-alliance-1668",
+        "edges": [
+          "triple-alliance-1668--secret-treaty-of-dover--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-112",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-the-saintes",
+        "edges": [
+          "battle-of-the-saintes--peace-of-paris-1783--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-289",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "quadruple-alliance-1815",
+        "edges": [
+          "battle-of-waterloo--quadruple-alliance-1815--caused",
+          "treaty-of-paris-1815--quadruple-alliance-1815--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-291",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-buda-1541",
+        "edges": [
+          "siege-of-buda-1541--battle-of-algiers-1541--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-035",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "urabi-revolt",
+        "edges": [
+          "urabi-revolt--1952-egyptian-revolution--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-113",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "aroostook-war",
+        "edges": [
+          "treaty-of-paris-1783--aroostook-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-295",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-lens",
+        "edges": [
+          "battle-of-lens--peace-of-westphalia--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-297",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-verdun-1792",
+        "edges": [
+          "battle-of-verdun-1792--september-massacres--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-299",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "italian-campaigns-of-the-french-revolutionary-wars",
+        "edges": [
+          "italian-campaigns-of-the-french-revolutionary-wars--war-of-the-first-coalition--caused",
+          "italian-campaigns-of-the-french-revolutionary-wars--peace-of-leoben--caused",
+          "italian-campaigns-of-the-french-revolutionary-wars--treaty-of-campo-formio--caused",
+          "italian-campaigns-of-the-french-revolutionary-wars--second-treaty-of-san-ildefonso--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-300",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "li-lobanov-treaty",
+        "edges": [
+          "li-lobanov-treaty--boxer-rebellion--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-218",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "white-lotus-rebellion",
+        "edges": [
+          "white-lotus-rebellion--eight-trigrams-uprising-of-1813--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-302",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-jankau",
+        "edges": [
+          "battle-of-jankau--peace-of-westphalia--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-304",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "invasion-of-gozo-1551",
+        "edges": [
+          "capture-of-mahdia-1550--invasion-of-gozo-1551--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-219",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-nasuh-pasha",
+        "edges": [
+          "long-turkish-war--treaty-of-nasuh-pasha--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-307",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "anglo-french-war-1778-1783",
+        "edges": [
+          "anglo-french-war-1778-1783--gordon-riots--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-115",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-angamos",
+        "edges": [
+          "battle-of-angamos--tarapaca-campaign--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-116",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-guilford-court-house",
+        "edges": [
+          "battle-of-guilford-court-house--yorktown-campaign--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-310",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-sacile",
+        "edges": [
+          "battle-of-austerlitz--battle-of-sacile--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-311",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "dacke-war",
+        "edges": [
+          "swedish-war-of-liberation--dacke-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-119",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "inconfidencia-mineira",
+        "edges": [
+          "age-of-enlightenment--inconfidencia-mineira--inspired",
+          "american-revolution--inconfidencia-mineira--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-313",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "lisbon-regicide",
+        "edges": [
+          "lisbon-regicide--first-portuguese-republic-1910-1926--caused",
+          "lisbon-regicide--sidonio-pais-assassinated-1918--caused",
+          "lisbon-regicide--noite-sangrenta-1921--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-120",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "pernambucan-revolution",
+        "edges": [
+          "french-revolution--pernambucan-revolution--inspired",
+          "american-revolution--pernambucan-revolution--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-221",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-hue-1883",
+        "edges": [
+          "battle-of-thuan-an--treaty-of-hue-1883--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-121",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "tripartite-convention",
+        "edges": [
+          "second-boer-war--tripartite-convention--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-318",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "concordat-of-bologna",
+        "edges": [
+          "battle-of-marignano--concordat-of-bologna--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-319",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "convention-of-1800",
+        "edges": [
+          "convention-of-1800--louisiana-purchase--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-320",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "french-expedition-to-ireland-1796",
+        "edges": [
+          "french-expedition-to-ireland-1796--battle-of-fishguard--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-321",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "grodno-sejm",
+        "edges": [
+          "polish-russian-war-of-1792--grodno-sejm--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-323",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-vienna-1725",
+        "edges": [
+          "treaty-of-vienna-1725--treaty-of-hanover-1725--caused",
+          "treaty-of-the-hague-1720--treaty-of-vienna-1725--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-324",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "anglo-swedish-war-of-1810-1812",
+        "edges": [
+          "finnish-war--anglo-swedish-war-of-1810-1812--caused",
+          "treaty-of-fredrikshamn--anglo-swedish-war-of-1810-1812--caused",
+          "treaty-of-paris-1810--anglo-swedish-war-of-1810-1812--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-325",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-svensksund",
+        "edges": [
+          "battle-of-svensksund--treaty-of-varala--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-326",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "congress-of-paris-1856",
+        "edges": [
+          "congress-of-paris-1856--treaty-of-paris-1856--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-328",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "eden-agreement",
+        "edges": [
+          "eden-agreement--war-in-the-vendee--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-124",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "fortification-of-dorchester-heights",
+        "edges": [
+          "capture-of-fort-ticonderoga--fortification-of-dorchester-heights--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-224",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "kazakh-dzungar-wars",
+        "edges": [
+          "kazakh-dzungar-wars--dzungar-qing-wars--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-226",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "nepal-tibet-war-1855-1856",
+        "edges": [
+          "sino-nepalese-war--nepal-tibet-war-1855-1856--caused",
+          "taiping-rebellion--nepal-tibet-war-1855-1856--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-332",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "polish-swedish-war-1617-1618",
+        "edges": [
+          "polish-russian-war-1609-1618--polish-swedish-war-1617-1618--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-125",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "sullivan-expedition",
+        "edges": [
+          "battle-of-wyoming--sullivan-expedition--reacted-to",
+          "cherry-valley-massacre--sullivan-expedition--reacted-to",
+          "battle-of-cobleskill--sullivan-expedition--reacted-to",
+          "battles-of-saratoga--sullivan-expedition--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-126",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-concepcion",
+        "edges": [
+          "battle-of-concepcion--battle-of-coleto--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-127",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-machias",
+        "edges": [
+          "thompson-s-war--battle-of-machias--inspired",
+          "battle-of-machias--burning-of-falmouth--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-336",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "merindol-massacre",
+        "edges": [
+          "merindol-massacre--french-wars-of-religion--precondition-of"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-228",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "railway-protection-movement",
+        "edges": [
+          "railway-protection-movement--xinhai-revolution--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-338",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-brussels",
+        "edges": [
+          "jacobite-rising-of-1745--siege-of-brussels--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-339",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "spain-and-the-american-revolutionary-war",
+        "edges": [
+          "spanish-portuguese-war-1776-1777--spain-and-the-american-revolutionary-war--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-129",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaties-of-velasco",
+        "edges": [
+          "battle-of-san-jacinto--treaties-of-velasco--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-131",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-fort-stanwix-1768",
+        "edges": [
+          "treaty-of-fort-stanwix-1768--lord-dunmore-s-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-340",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "war-of-the-camisards",
+        "edges": [
+          "edict-of-fontainebleau--war-of-the-camisards--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-232",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-chillianwala",
+        "edges": [
+          "battle-of-chillianwala--indian-rebellion-of-1857--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-134",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-frenchtown",
+        "edges": [
+          "battle-of-frenchtown--battle-of-the-thames--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-341",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-landriano",
+        "edges": [
+          "battle-of-landriano--treaty-of-cambrai--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-342",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "habsburg-ottoman-war-of-1540-1547",
+        "edges": [
+          "ottoman-safavid-war-1532-1555--habsburg-ottoman-war-of-1540-1547--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-137",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "noble-train-of-artillery",
+        "edges": [
+          "noble-train-of-artillery--fortification-of-dorchester-heights--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-138",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "praieira-revolt",
+        "edges": [
+          "revolutions-of-1848--praieira-revolt--reacted-to",
+          "ragamuffin-war--praieira-revolt--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-233",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "ryukyu-disposition",
+        "edges": [
+          "ryukyu-disposition--first-sino-japanese-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-347",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-belfort",
+        "edges": [
+          "siege-of-strasbourg--siege-of-belfort--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-139",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-port-royal-1710",
+        "edges": [
+          "siege-of-port-royal-1710--peace-of-utrecht--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-348",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-compiegne-1624",
+        "edges": [
+          "treaty-of-compiegne-1624--siege-of-la-rochelle--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-350",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "1770-1772-russian-plague",
+        "edges": [
+          "russo-turkish-war-1768-1774--1770-1772-russian-plague--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-141",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-cepeda-1820",
+        "edges": [
+          "battle-of-cepeda-1820--treaty-of-pilar--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-235",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-garisi",
+        "edges": [
+          "peace-of-amasya--battle-of-garisi--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-354",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-wolgast",
+        "edges": [
+          "battle-of-wolgast--treaty-of-lubeck--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-356",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "constitution-of-the-german-confederation",
+        "edges": [
+          "treaty-of-paris-1814--constitution-of-the-german-confederation--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-236",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "hagi-rebellion",
+        "edges": [
+          "shinpuren-rebellion--hagi-rebellion--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-359",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "revolution-of-maria-da-fonte",
+        "edges": [
+          "liberal-wars--revolution-of-maria-da-fonte--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-361",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "second-margrave-war",
+        "edges": [
+          "peace-of-passau--second-margrave-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-142",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-fort-texas",
+        "edges": [
+          "siege-of-fort-texas--battle-of-palo-alto--caused",
+          "siege-of-fort-texas--battle-of-resaca-de-la-palma--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-143",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "spanish-annexation-of-the-dominican-republic",
+        "edges": [
+          "spanish-annexation-of-the-dominican-republic--glorious-revolution-spain--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-365",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-tsarskoye-selo",
+        "edges": [
+          "treaty-of-tsarskoye-selo--theatre-war--caused",
+          "treaty-of-tsarskoye-selo--dano-swedish-war-1808-1809--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-366",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "action-of-9-august-1780",
+        "edges": [
+          "action-of-9-august-1780--yorktown-campaign--caused",
+          "action-of-9-august-1780--invasion-of-minorca-1781--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-367",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "algeciras-campaign",
+        "edges": [
+          "algeciras-campaign--treaty-of-amiens--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-239",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-cau-giay-1883",
+        "edges": [
+          "battle-of-cau-giay-1883--sino-french-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-145",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-hanover-court-house",
+        "edges": [
+          "battle-of-hanover-court-house--battle-of-seven-pines--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-146",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-whitestone-hill",
+        "edges": [
+          "dakota-war-of-1862--battle-of-whitestone-hill--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-241",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "java-campaign-of-1806-1807",
+        "edges": [
+          "java-campaign-of-1806-1807--mauritius-campaign-of-1809-1811--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-370",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-gaeta-1860-1861",
+        "edges": [
+          "battle-of-the-volturno--siege-of-gaeta-1860-1861--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-371",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-mons-1572",
+        "edges": [
+          "capture-of-brielle--siege-of-mons-1572--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-148",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "bank-war",
+        "edges": [
+          "bank-war--panic-of-1837--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-149",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-cross-keys",
+        "edges": [
+          "battle-of-cross-keys--seven-days-battles--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-374",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-frohnhofen",
+        "edges": [
+          "battle-of-frohnhofen--battle-of-aschaffenburg-1866--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-244",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-ky-hoa",
+        "edges": [
+          "second-opium-war--battle-of-ky-hoa--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-152",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-poison-spring",
+        "edges": [
+          "bleeding-kansas--battle-of-poison-spring--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-375",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "combat-of-the-coa",
+        "edges": [
+          "combat-of-the-coa--battle-of-bussaco--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-376",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "franco-savoyard-war-1600-1601",
+        "edges": [
+          "french-wars-of-religion--franco-savoyard-war-1600-1601--enabled",
+          "franco-savoyard-war-1600-1601--treaty-of-lyon-1601--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-154",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "rush-bagot-treaty",
+        "edges": [
+          "war-of-1812--rush-bagot-treaty--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-155",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-fort-wise",
+        "edges": [
+          "treaty-of-fort-wise--colorado-war--caused",
+          "treaty-of-fort-wise--sand-creek-massacre--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-157",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-black-jack",
+        "edges": [
+          "battle-of-black-jack--american-civil-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-159",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-rio-de-janeiro-1710",
+        "edges": [
+          "battle-of-rio-de-janeiro-1710--battle-of-rio-de-janeiro--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-038",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "menelik-ii-s-conquests",
+        "edges": [
+          "menelik-ii-s-conquests--first-italo-ethiopian-war--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-160",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "peruvian-bolivian-war-of-1828",
+        "edges": [
+          "peruvian-bolivian-war-of-1828--gran-colombia-peru-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-377",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-montpellier",
+        "edges": [
+          "siege-of-montpellier--treaty-of-montpellier--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-378",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-monzon",
+        "edges": [
+          "valtellina-war--treaty-of-monzon--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-162",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "action-of-8-june-1755",
+        "edges": [
+          "action-of-8-june-1755--seven-years-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-164",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-fort-dearborn",
+        "edges": [
+          "battle-of-fort-dearborn--1833-treaty-of-chicago--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-166",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "black-hills-expedition",
+        "edges": [
+          "black-hills-expedition--battle-of-the-little-bighorn--caused",
+          "black-hills-expedition--great-sioux-war-of-1876--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-168",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "puget-sound-war",
+        "edges": [
+          "treaty-of-medicine-creek--puget-sound-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-251",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "war-of-the-league-of-the-indies",
+        "edges": [
+          "ottoman-venetian-war-1570-1573--war-of-the-league-of-the-indies--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-252",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-gujranwala-1761",
+        "edges": [
+          "battle-of-gujranwala-1761--siege-of-lahore-1761--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-170",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "fedon-s-rebellion",
+        "edges": [
+          "french-revolution--fedon-s-rebellion--inspired"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-381",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "siege-of-salses",
+        "edges": [
+          "siege-of-salses--reapers-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-172",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "thompson-s-war",
+        "edges": [
+          "thompson-s-war--burning-of-falmouth--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-174",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-st-louis-1804",
+        "edges": [
+          "treaty-of-st-louis-1804--war-of-1812--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-americas-175",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-crooked-river",
+        "edges": [
+          "battle-of-crooked-river--1838-mormon-war--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-040",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-suakin-1541",
+        "edges": [
+          "siege-of-diu-1538--battle-of-suakin-1541--reacted-to"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-041",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "portuguese-conquest-of-the-gaza-empire",
+        "edges": [
+          "first-matabele-war--portuguese-conquest-of-the-gaza-empire--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-255",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "treaty-of-ghilajharighat",
+        "edges": [
+          "treaty-of-ghilajharighat--battle-of-saraighat--caused",
+          "treaty-of-ghilajharighat--battle-of-itakhuli--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-europe-383",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "battle-of-tarbes",
+        "edges": [
+          "battle-of-tarbes--battle-of-toulouse-1814--enabled"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-africa-042",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "french-blockade-of-algiers",
+        "edges": [
+          "french-blockade-of-algiers--invasion-of-algiers-1830--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
+    },
+    {
+      "id": "2026-12-21-asia-256",
+      "writer": "B",
+      "fired": "2026-12-21T19:33Z",
+      "status": "written",
+      "written": {
+        "event": "surrender-of-tranquebar-1808",
+        "edges": [
+          "english-wars-scandinavia--surrender-of-tranquebar-1808--caused"
+        ],
+        "place": null
+      },
+      "refusals": []
     }
   ]
 }

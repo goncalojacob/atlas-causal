@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "russo-turkish-war-1768-1774--partition-sejm--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Partition Sejm\", revision 1328227178"
+    }
+  ],
+  "from": "russo-turkish-war-1768-1774",
+  "to": "partition-sejm",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Partition Sejm\" (revision 1328227178) says: \"The Partition Sejm and the First Partition occurred after the balance of power in Europe shifted, with Russian victories against the Ottomans in the Russo-Turkish War (1768–1774) strengthening Russia and endangering Habsburg interests in that region (particularly in Moldavia and Wallachia).\" The edge reads that sentence as: Russo-Turkish War (1768–1774) caused Partition Sejm, and nothing more.",
+  "dispute": null
+}

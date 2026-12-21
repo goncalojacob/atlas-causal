@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-wars-of-religion--franco-savoyard-war-1600-1601--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Franco-Savoyard War (1600–1601)\", revision 1370620141"
+    }
+  ],
+  "from": "french-wars-of-religion",
+  "to": "franco-savoyard-war-1600-1601",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Franco-Savoyard War (1600–1601)\" (revision 1370620141) says: \"Taking advantage of the civil war weakening France during the reign of his cousin Henry III, Charles Emmanuel occupied Saluzzo in the autumn of 1588, on the pretext of wanting to prevent its occupation at the hands of the Protestant Huguenots of Dauphiné, and continued to hold it for the following twelve years.\" The edge reads that sentence as: French Wars of Religion made Franco-Savoyard War (1600–1601) possible, and nothing more.",
+  "dispute": null
+}

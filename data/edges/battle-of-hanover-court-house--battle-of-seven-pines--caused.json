@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-hanover-court-house--battle-of-seven-pines--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Hanover Court House\", revision 1370442581"
+    }
+  ],
+  "from": "battle-of-hanover-court-house",
+  "to": "battle-of-seven-pines",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Hanover Court House\" (revision 1370442581) says: \"A more significant impact than the actual casualties, according to historian Stephen W. Sears, was the effect on McClellan's preparedness for the next major battle, at Seven Pines and Fair Oaks four days later.\" The edge reads that sentence as: Battle of Hanover Court House caused Battle of Seven Pines, and nothing more.",
+  "dispute": null
+}

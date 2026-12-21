@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "peace-of-travendal--battle-of-helsingborg--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Helsingborg\", revision 1377861651"
+    }
+  ],
+  "from": "peace-of-travendal",
+  "to": "battle-of-helsingborg",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Helsingborg\" (revision 1377861651) says: \"Denmark–Norway had been forced out of the Great Northern War by the Treaty of Traventhal in 1700, but had long planned on reopening hostilities with the goal of reconquering the lost provinces of Scania, Halland and Blekinge.\" The edge reads that sentence as: Peace of Travendal caused Battle of Helsingborg, and nothing more.",
+  "dispute": null
+}

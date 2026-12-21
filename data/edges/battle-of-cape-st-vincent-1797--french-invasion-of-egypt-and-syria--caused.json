@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-cape-st-vincent-1797--french-invasion-of-egypt-and-syria--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"French invasion of Egypt and Syria\", revision 1371824920"
+    }
+  ],
+  "from": "battle-of-cape-st-vincent-1797",
+  "to": "french-invasion-of-egypt-and-syria",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"French invasion of Egypt and Syria\" (revision 1371824920) says: \"Following naval defeats at Cape St Vincent and Camperdown, a direct invasion of Britain became impossible, prompting the French government to explore alternative strategies to weaken British influence.\" The edge reads that sentence as: Battle of Cape St. Vincent (1797) caused French invasion of Egypt and Syria, and nothing more.",
+  "dispute": null
+}

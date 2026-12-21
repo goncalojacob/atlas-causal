@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-bailen--battle-of-wagram--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Wagram\", revision 1379893251"
+    }
+  ],
+  "from": "battle-of-bailen",
+  "to": "battle-of-wagram",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Wagram\" (revision 1379893251) says: \"The French position in the peninsula was rendered untenable after the Battle of Bailen, a rare and resounding defeat for the French forces and an event that greatly encouraged the Austrian war party.\" The edge reads that sentence as: Battle of Bailén caused Battle of Wagram, and nothing more.",
+  "dispute": null
+}

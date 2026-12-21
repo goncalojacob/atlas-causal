@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaties-of-tilsit--anglo-russian-war-1807-1812--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Napoleonic Wars\", revision 1375690911"
+    }
+  ],
+  "from": "treaties-of-tilsit",
+  "to": "anglo-russian-war-1807-1812",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Napoleonic Wars\" (revision 1375690911) says: \"The Treaty of Tilsit in 1807 resulted in the Anglo–Russian War (1807–1812).\" The edge reads that sentence as: Treaties of Tilsit caused Anglo-Russian War (1807–1812), and nothing more.",
+  "dispute": null
+}

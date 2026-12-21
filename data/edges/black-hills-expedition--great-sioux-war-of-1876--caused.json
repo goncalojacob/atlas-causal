@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "black-hills-expedition--great-sioux-war-of-1876--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Black Hills Expedition\", revision 1381718878"
+    }
+  ],
+  "from": "black-hills-expedition",
+  "to": "great-sioux-war-of-1876",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Black Hills Expedition\" (revision 1381718878) says: \"Nonetheless, this prompted a mass gold rush which in turn antagonised the Sioux Indians who had been promised protection of their sacred land through Treaties made by the US government, and who were later to kill Custer at the Battle of the Little Big Horn in the Great Sioux War of 1876–1877 between themselves and the United States.\" The edge reads that sentence as: Black Hills Expedition caused Great Sioux War of 1876, and nothing more.",
+  "dispute": null
+}
