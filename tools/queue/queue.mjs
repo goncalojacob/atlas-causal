@@ -201,6 +201,14 @@ export function verdictForEdge(edge, {
   // used, so the two questions are asked of one sentence. It keeps the case,
   // which `namesHeldEvents` reads (deviation 1464).
   const said = verdictFor(normaliseQuote(edge.quote), { from: edge.from, to: edge.to, candidates });
+  // M108 (the owner, 21 December 2026): a sentence that names a third held
+  // event may still state this edge, where two readers saw that event and
+  // said so. The item lists every such event in `thirdEvents`; a third event
+  // the writer finds that is not on the list is still refused.
+  const listed = new Set(Array.isArray(edge.thirdEvents) ? edge.thirdEvents : []);
+  if (!said.write && said.reattribute.length && said.reattribute.every((r) => listed.has(r.id))) {
+    return { ok: true, reason: null, detail: null };
+  }
   if (!said.write) {
     const named = said.reattribute.map((r) => r.id).join(', ');
     return refuse('chronology', named ? `${said.why}: ${named}` : `${said.why} (A15(5))`);

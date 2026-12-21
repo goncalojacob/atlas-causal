@@ -2,7 +2,7 @@
 // Causal links between events the atlas holds. Part 2 of the links plan, M105.
 //
 //   node tools/links/edges.mjs candidates --out <file> [--limit 50] [--data data]
-//        [--cache /tmp/oc-m105-cache] [--budget 3000] [--wikidata-articles 25] [--json]
+//        [--cache /tmp/oc-m105-cache] [--budget 3000] [--wikidata-articles 25] [--third] [--json]
 //   node tools/links/edges.mjs queue --candidates <file> --judgments <file> --out <queue.json>
 //        [--date YYYY-MM-DD] [--data data] [--used <queue-or-log.json>]...
 //
@@ -429,7 +429,7 @@ const bump = (counts, key, n = 1) => { counts[key] = (counts[key] ?? 0) + n; };
 // article it is and `only` (optional) is a set of record ids: the sentence
 // must be about one of those. `qidOfTitle` maps a linked title to a Wikidata
 // id. `wikidataTags` maps an unordered pair to `[{ property, from, to }]`.
-export function buildCandidates({ articles, qidOfTitle, atlas, wikidataTags = new Map() }) {
+export function buildCandidates({ articles, qidOfTitle, atlas, wikidataTags = new Map(), third = false }) {
   const { events, byId } = atlas;
   const heldByQid = new Map(events.filter((r) => qidOf(r)).map((r) => [qidOf(r), r]));
   const index = nameIndex(events);
@@ -466,12 +466,31 @@ export function buildCandidates({ articles, qidOfTitle, atlas, wikidataTags = ne
   }
   const funnel = { linkingHeld: counts.linkingHeld, quoteFound: usable.length };
 
-  // Step 2: the third-event rule, and exactly one other event linked.
-  const afterThird = usable.filter((row) => {
-    if (row.others.length !== 1) return false;
-    return thirdEvents(row.s.sentence, index, [row.article.owner, row.others[0]]).length === 0;
-  });
-  counts.thirdEvent = usable.length - afterThird.length;
+  // Step 2: the third-event rule, and exactly one other event linked. With
+  // `third` (M108) a sentence that names more held events is kept once for
+  // each event it links, and the others it names go with it as `thirds`, for
+  // the readers to see and the writer to check against.
+  let afterThird;
+  if (third) {
+    afterThird = [];
+    for (const row of usable) {
+      for (const other of row.others) {
+        const ends = [row.article.owner, other];
+        const thirds = [...new Set([
+          ...row.others.filter((id) => id !== other),
+          ...thirdEvents(row.s.sentence, index, ends).map((r) => r.id),
+        ])].filter((id) => !ends.includes(id)).sort();
+        afterThird.push({ ...row, others: [other], thirds });
+      }
+    }
+    counts.thirdEvent = afterThird.filter((row) => row.thirds.length).length;
+  } else {
+    afterThird = usable.filter((row) => {
+      if (row.others.length !== 1) return false;
+      return thirdEvents(row.s.sentence, index, [row.article.owner, row.others[0]]).length === 0;
+    });
+    counts.thirdEvent = usable.length - afterThird.length;
+  }
   funnel.afterThirdEvent = afterThird.length;
 
   // Step 3: the sentence states a cause or does not open on the order of events.
@@ -522,6 +541,7 @@ export function buildCandidates({ articles, qidOfTitle, atlas, wikidataTags = ne
       marker,
       namesSubject: mentions(quote, byId.get(subject)?.title ?? ''),
       wikidata: tags.map((t) => t.property),
+      thirds: row.thirds ?? [],
     });
   }
   funnel.afterCycle = candidates.length;
@@ -555,7 +575,7 @@ export async function run({
   dataDir = path.join(ROOT, 'data'), cacheDir = DEFAULT_CACHE, limit = DEFAULT_LIMIT, budget = DEFAULT_BUDGET,
   wikidataArticles = DEFAULT_WIKIDATA_ARTICLES, maxlag = MAXLAG,
   wikipedia = createWikipediaFetcher({ budget }), wikidata = createWikidataFetcher({ budget: 200 }),
-  log = () => {},
+  log = () => {}, third = false,
 } = {}) {
   const atlas = await loadAtlas(dataDir);
   const subjects = chooseSubjects(atlas.events, limit);
@@ -578,7 +598,7 @@ export async function run({
     return resolveTitles(titles, { fetcher: wikipedia, cacheDir });
   };
   let qidOfTitle = await collect(articles);
-  let built = buildCandidates({ articles, qidOfTitle, atlas, wikidataTags: tags });
+  let built = buildCandidates({ articles, qidOfTitle, atlas, wikidataTags: tags, third });
 
   const subjectIds = new Set(subjects.map((r) => r.id));
   const covered = new Set(built.candidates.map((c) => unordered(c.subject, c.other)));
@@ -600,7 +620,7 @@ export async function run({
   if (extra.length) {
     const more = await collect(extra);
     qidOfTitle = new Map([...qidOfTitle, ...more]);
-    built = buildCandidates({ articles: [...articles, ...extra], qidOfTitle, atlas, wikidataTags: tags });
+    built = buildCandidates({ articles: [...articles, ...extra], qidOfTitle, atlas, wikidataTags: tags, third });
   }
   const bySubject = new Map(subjects.map((r, i) => [r.id, i]));
   built.candidates.sort((a, b) => (bySubject.get(a.subject) ?? 1e9) - (bySubject.get(b.subject) ?? 1e9));
@@ -681,6 +701,7 @@ export function buildQueue({ candidates, judgments, atlas, date, planned, used =
     accepted.set(c.subject, [...(accepted.get(c.subject) ?? []), {
       from, to, type: j.type, confidence: 'probable', article: c.article, revision: c.revision, quote: c.quote,
       explanation: explanationFor(c, { from: byId.get(from).title, to: byId.get(to).title, type: j.type }),
+      ...(c.thirds?.length ? { thirdEvents: c.thirds } : {}),
     }]);
   }
 
@@ -711,7 +732,7 @@ export function buildQueue({ candidates, judgments, atlas, date, planned, used =
 // --- the command line -------------------------------------------------------
 
 export const USAGE = 'usage: node tools/links/edges.mjs candidates --out <file> [--limit 50] [--data <dir>] [--cache <dir>]'
-  + ' [--budget 3000] [--wikidata-articles 25] [--maxlag 5] [--json]\n'
+  + ' [--budget 3000] [--wikidata-articles 25] [--maxlag 5] [--third] [--json]\n'
   + '       node tools/links/edges.mjs queue --candidates <file> --judgments <file> --out <queue.json>'
   + ' [--date YYYY-MM-DD] [--data <dir>] [--used <queue-or-log.json>]...';
 
@@ -741,6 +762,7 @@ export async function main(argv) {
     else if (arg === '--date') date = rest[++i];
     else if (arg === '--used') used.push(path.resolve(rest[++i]));
     else if (arg === '--json') asJson = true;
+    else if (arg === '--third') opts.third = true;
     else { console.error(`unknown argument ${arg}\n${USAGE}`); return 2; }
   }
   if (command === 'candidates') {

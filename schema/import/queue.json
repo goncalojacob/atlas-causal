@@ -121,6 +121,11 @@
                   "minLength": 40,
                   "maxLength": 2000
                 },
+                "thirdEvents": {
+                  "description": "Other events this atlas holds that the quote names besides the two ends (M108). Two readers saw them and judged that the sentence still states this edge. The writer accepts a quote that names a third event only when every one it finds is listed here.",
+                  "type": "array",
+                  "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 120 }
+                },
                 "explanation": {
                   "description": "The argument the edge is, in the planner's own words, with the quote in it. It is what the card shows and what a reviewer reads.",
                   "type": "string",
