@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "second-turkish-siege-of-vienna--september-11-attacks--inspired",
   "kind": "edge",
-  "status": "active",
+  "status": "retracted",
   "supersededBy": null,
   "aliases": [],
   "authors": [
@@ -13,7 +13,7 @@
   ],
   "license": "CC-BY-SA-4.0",
   "created": "2026-12-21",
-  "revised": null,
+  "revised": "2026-12-21",
   "review": {
     "status": "draft",
     "flags": [
@@ -36,5 +36,9 @@
   "type": "inspired",
   "confidence": "probable",
   "explanation": "The English Wikipedia article \"Battle of Vienna\" (revision 1382603505) says: \"Some have proposed that Al-Qaeda chose September 11, 2001 as the date to carry out terrorist attacks throughout the United States due to the day's perceived significance as the turning point in the Battle of Vienna.\" The edge reads that sentence as: Second Turkish Siege of Vienna inspired September 11 attacks, and nothing more.",
-  "dispute": null
+  "dispute": null,
+  "retraction": {
+    "on": "2026-12-21",
+    "reason": "M108: the quote is from \"Battle of Vienna\", the article of another record (battle-of-vienna), because the English title of second-turkish-siege-of-vienna redirects there. The quote was read at a later revision than that record cites, and the cache can hold only one. The first sentence also only reports a proposal (\"Some have proposed\"). The quote stays in this record; what is withdrawn is the claim that the article made the link."
+  }
 }

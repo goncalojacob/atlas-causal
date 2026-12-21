@@ -1096,12 +1096,12 @@
       "to": 1499
     },
     {
-      "file": "index/explanations-1500-1599-c5ff9dafad95.json",
+      "file": "index/explanations-1500-1599-973318d3ac3a.json",
       "from": 1500,
       "to": 1599
     },
     {
-      "file": "index/explanations-1600-1699-0b5a46fc194b.json",
+      "file": "index/explanations-1600-1699-c3b3a12e2c82.json",
       "from": 1600,
       "to": 1699
     },
@@ -1127,13 +1127,13 @@
     }
   ],
   "files": {
-    "citers": "index/citers-5d5edef97b0b",
-    "core": "index/core-5eee6e273e29.json",
+    "citers": "index/citers-581e651fef15",
+    "core": "index/core-848ecfb37e23.json",
     "grounds": "index/grounds-2f59ca9d4d5c.json",
     "presences": "index/presences-8ed0e0b86ad1.json",
-    "review": "index/review-9dfa5513b21b.json",
-    "search": "index/search-a5e6bc10ce8b.json",
-    "sources": "index/sources-b5e4396342e0.json",
+    "review": "index/review-7896cb0ae7e2.json",
+    "search": "index/search-aaeb909325da.json",
+    "sources": "index/sources-b36a35592097.json",
     "territories": "index/territories-826f06a57284.json"
   },
   "historyShards": [
@@ -1194,14 +1194,14 @@
       "to": 1499
     },
     {
-      "file": "index/history-edge-1500-1599-e17a87ab690a.json",
+      "file": "index/history-edge-1500-1599-d5f6fb9cbb9e.json",
       "from": 1500,
       "key": "1500-1599",
       "kind": "edge",
       "to": 1599
     },
     {
-      "file": "index/history-edge-1600-1699-9502a4ad9f6d.json",
+      "file": "index/history-edge-1600-1699-0ebfe4fa3d7e.json",
       "from": 1600,
       "key": "1600-1699",
       "kind": "edge",
@@ -1571,8 +1571,8 @@
     }
   },
   "links": {
-    "active": 1950,
-    "explained": 1950
+    "active": 1948,
+    "explained": 1948
   },
   "officesByEvent": {
     "1908-portuguese-legislative-election": [
