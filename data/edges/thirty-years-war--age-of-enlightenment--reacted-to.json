@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "thirty-years-war--age-of-enlightenment--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Age of Enlightenment\", revision 1379866058"
+    }
+  ],
+  "from": "thirty-years-war",
+  "to": "age-of-enlightenment",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Age of Enlightenment\" (revision 1379866058) says: \"Enlightenment era religious commentary was a response to the preceding century of religious conflict in Europe, especially the Thirty Years' War.\" The edge reads that sentence as: Age of Enlightenment was a response to Thirty Years' War, and nothing more.",
+  "dispute": null
+}

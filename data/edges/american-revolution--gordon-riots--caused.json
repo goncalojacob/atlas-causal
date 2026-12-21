@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "american-revolution--gordon-riots--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"American Revolution\", revision 1378206757"
+    }
+  ],
+  "from": "american-revolution",
+  "to": "gordon-riots",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"American Revolution\" (revision 1378206757) says: \"Opposition to the costly war was increasing, and in June 1780 contributed to disturbances in London known as the Gordon riots.\" The edge reads that sentence as: American Revolution caused Gordon Riots, and nothing more.",
+  "dispute": null
+}

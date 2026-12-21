@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "nine-years-war--war-of-the-spanish-succession--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Nine Years' War\", revision 1378306590"
+    }
+  ],
+  "from": "nine-years-war",
+  "to": "war-of-the-spanish-succession",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Nine Years' War\" (revision 1378306590) says: \"This would lead to the War of the Spanish Succession in 1701.\" The edge reads that sentence as: Nine Years' War caused War of the Spanish Succession, and nothing more.",
+  "dispute": null
+}

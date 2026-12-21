@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "lebanese-civil-war--iranian-revolution--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Lebanese Civil War\", revision 1370626682"
+    }
+  ],
+  "from": "lebanese-civil-war",
+  "to": "iranian-revolution",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Lebanese Civil War\" (revision 1370626682) says: \"The group found inspiration for its revolutionary Islamism in the Iranian Revolution of 1979.\" The edge reads that sentence as: Lebanese Civil War inspired Iranian Revolution, and nothing more.",
+  "dispute": null
+}

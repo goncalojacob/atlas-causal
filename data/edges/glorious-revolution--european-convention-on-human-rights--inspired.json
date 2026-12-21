@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "glorious-revolution--european-convention-on-human-rights--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Glorious Revolution\", revision 1377775481"
+    }
+  ],
+  "from": "glorious-revolution",
+  "to": "european-convention-on-human-rights",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Glorious Revolution\" (revision 1377775481) says: \"Notably, the Glorious Revolution's principles influenced later human rights frameworks, including the United Nations Universal Declaration of Human Rights and the European Convention on Human Rights.\" The edge reads that sentence as: Glorious Revolution inspired European Convention on Human Rights, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "united-states-declaration-of-independence--decembrist-revolt--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"United States Declaration of Independence\", revision 1375522610"
+    }
+  ],
+  "from": "united-states-declaration-of-independence",
+  "to": "decembrist-revolt",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"United States Declaration of Independence\" (revision 1375522610) says: \"The declaration also influenced the Russian Empire, and it had a particular impact on the Decembrist revolt and other Russian thinkers.\" The edge reads that sentence as: United States Declaration of Independence inspired Decembrist revolt, and nothing more.",
+  "dispute": null
+}

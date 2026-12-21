@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "reformation--european-wars-of-religion--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Reformation\", revision 1379628507"
+    }
+  ],
+  "from": "reformation",
+  "to": "european-wars-of-religion",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Reformation\" (revision 1379628507) says: \"The consequent European wars of religion saw the deaths of between seven and seventeen million people.\" The edge reads that sentence as: Reformation caused European wars of religion, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "crimean-war--russo-turkish-war-1877-1878--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Russo-Turkish War (1877–1878)\", revision 1380113821"
+    }
+  ],
+  "from": "crimean-war",
+  "to": "russo-turkish-war-1877-1878",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Russo-Turkish War (1877–1878)\" (revision 1380113821) says: \"Precipitating factors included the Russian goals of recovering territorial losses endured during the Crimean War of 1853–1856, re-establishing itself in the Black Sea and supporting the political movement attempting to free Balkan nations from the Ottoman Empire.\" The edge reads that sentence as: Crimean War caused Russo-Turkish War (1877–1878), and nothing more.",
+  "dispute": null
+}

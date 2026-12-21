@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "american-civil-war--second-french-intervention-in-mexico--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"American Civil War\", revision 1379354095"
+    }
+  ],
+  "from": "american-civil-war",
+  "to": "second-french-intervention-in-mexico",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"American Civil War\" (revision 1379354095) says: \"Realizing that Washington could not intervene in Mexico as long as the Confederacy controlled Texas, France invaded Mexico in 1861 and installed the Habsburg Austrian archduke Maximilian I as emperor.\" The edge reads that sentence as: American Civil War made Second French intervention in Mexico possible, and nothing more.",
+  "dispute": null
+}

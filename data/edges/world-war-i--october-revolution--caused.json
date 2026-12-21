@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "world-war-i--october-revolution--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"October Revolution\", revision 1370630358"
+    }
+  ],
+  "from": "world-war-i",
+  "to": "october-revolution",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"October Revolution\" (revision 1370630358) says: \"The provisional government remained unpopular, especially because it was continuing to fight in World War I, and had ruled with an iron fist throughout mid-1917 (including killing hundreds of protesters in the July Days).\" The edge reads that sentence as: World War I caused October Revolution, and nothing more.",
+  "dispute": null
+}

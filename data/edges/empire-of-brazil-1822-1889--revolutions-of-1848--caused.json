@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "empire-of-brazil-1822-1889--revolutions-of-1848--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Revolutions of 1848\", revision 1379173550"
+    }
+  ],
+  "from": "empire-of-brazil-1822-1889",
+  "to": "revolutions-of-1848",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Revolutions of 1848\" (revision 1379173550) says: \"Unresolved conflicts from the period of the regency and local resistance to the consolidation of the Empire of Brazil that had been proclaimed in 1822 helped to plant the seeds of the revolution.\" The edge reads that sentence as: The Empire of Brazil caused Revolutions of 1848, and nothing more.",
+  "dispute": null
+}

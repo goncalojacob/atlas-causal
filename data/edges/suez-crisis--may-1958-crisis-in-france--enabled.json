@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "suez-crisis--may-1958-crisis-in-france--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Suez Crisis\", revision 1374851403"
+    }
+  ],
+  "from": "suez-crisis",
+  "to": "may-1958-crisis-in-france",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Suez Crisis\" (revision 1374851403) says: \"The Suez crisis thus helped to set the stage for the military disillusionment with the Fourth Republic, which was to lead to the collapse of the republic in 1958.\" The edge reads that sentence as: Suez Crisis made May 1958 crisis in France possible, and nothing more.",
+  "dispute": null
+}

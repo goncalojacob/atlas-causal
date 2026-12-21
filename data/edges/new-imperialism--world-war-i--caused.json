@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "new-imperialism--world-war-i--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"World War I\", revision 1372979664"
+    }
+  ],
+  "from": "new-imperialism",
+  "to": "world-war-i",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"World War I\" (revision 1372979664) says: \"The causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe, and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers.\" The edge reads that sentence as: New Imperialism caused World War I, and nothing more.",
+  "dispute": null
+}

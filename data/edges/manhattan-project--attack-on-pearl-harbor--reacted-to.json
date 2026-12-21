@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "manhattan-project--attack-on-pearl-harbor--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Manhattan Project\", revision 1376923826"
+    }
+  ],
+  "from": "manhattan-project",
+  "to": "attack-on-pearl-harbor",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Manhattan Project\" (revision 1376923826) says: \"The S-1 Committee meeting on 18 December 1941 was \"pervaded by an atmosphere of enthusiasm and urgency\" in the wake of the attack on Pearl Harbor and the United States declaration of war on Japan and on Germany.\" The edge reads that sentence as: Attack on Pearl Harbor was a response to Manhattan Project, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "seven-years-war--battle-of-plassey--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Plassey\", revision 1370586228"
+    }
+  ],
+  "from": "seven-years-war",
+  "to": "battle-of-plassey",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Plassey\" (revision 1370586228) says: \"Concerned by the approach of de Bussy to Bengal and the Seven Years' War in Europe, the Company turned its attention to the French threat in Bengal.\" The edge reads that sentence as: Seven Years' War caused Battle of Plassey, and nothing more.",
+  "dispute": null
+}

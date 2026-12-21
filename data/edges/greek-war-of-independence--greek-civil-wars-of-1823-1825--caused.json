@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "greek-war-of-independence--greek-civil-wars-of-1823-1825--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Greek War of Independence\", revision 1379883159"
+    }
+  ],
+  "from": "greek-war-of-independence",
+  "to": "greek-civil-wars-of-1823-1825",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Greek War of Independence\" (revision 1379883159) says: \"Tensions developed among Greek factions, leading to two consecutive civil wars.\" The edge reads that sentence as: Greek War of Independence caused Greek civil wars of 1823–1825, and nothing more.",
+  "dispute": null
+}

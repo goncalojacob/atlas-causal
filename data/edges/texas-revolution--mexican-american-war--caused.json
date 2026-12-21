@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "texas-revolution--mexican-american-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Texas Revolution\", revision 1381450517"
+    }
+  ],
+  "from": "texas-revolution",
+  "to": "mexican-american-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Texas Revolution\" (revision 1381450517) says: \"This prompted the Mexican–American War, in which Mexico lost almost 55 percent of its territory to the United States and formally relinquished its claim on Texas.\" The edge reads that sentence as: Texas Revolution caused Mexican–American War, and nothing more.",
+  "dispute": null
+}

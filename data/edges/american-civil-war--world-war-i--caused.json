@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "american-civil-war--world-war-i--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"American Civil War\", revision 1379354095"
+    }
+  ],
+  "from": "american-civil-war",
+  "to": "world-war-i",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"American Civil War\" (revision 1379354095) says: \"This led to the adoption of trench warfare, a style of fighting that defined much of World War I.\" The edge reads that sentence as: American Civil War caused World War I, and nothing more.",
+  "dispute": null
+}

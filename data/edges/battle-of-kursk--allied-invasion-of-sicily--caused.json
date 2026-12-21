@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-kursk--allied-invasion-of-sicily--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Kursk\", revision 1373344662"
+    }
+  ],
+  "from": "battle-of-kursk",
+  "to": "allied-invasion-of-sicily",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Kursk\" (revision 1373344662) says: \"Because the Allied invasion of Sicily began during the battle, Adolf Hitler was forced to divert troops training in France to meet the Allied threat in the Mediterranean, rather than using them as a strategic reserve for the Eastern Front.\" The edge reads that sentence as: Battle of Kursk caused Allied invasion of Sicily, and nothing more.",
+  "dispute": null
+}

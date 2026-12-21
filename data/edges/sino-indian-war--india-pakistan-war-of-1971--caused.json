@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "sino-indian-war--india-pakistan-war-of-1971--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Sino-Indian War\", revision 1374100162"
+    }
+  ],
+  "from": "sino-indian-war",
+  "to": "india-pakistan-war-of-1971",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Sino-Indian War\" (revision 1374100162) says: \"Sensing a weakened army, Pakistan, a close ally of China, began a policy of provocation against India by infiltrating Jammu and Kashmir and ultimately triggering the Second Kashmir War with India in 1965 and Indo-Pakistani war of 1971.\" The edge reads that sentence as: Sino-Indian War caused India–Pakistan war of 1971, and nothing more.",
+  "dispute": null
+}

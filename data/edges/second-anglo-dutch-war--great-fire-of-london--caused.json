@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "second-anglo-dutch-war--great-fire-of-london--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Great Fire of London\", revision 1376270657"
+    }
+  ],
+  "from": "second-anglo-dutch-war",
+  "to": "great-fire-of-london",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Great Fire of London\" (revision 1376270657) says: \"Foreigners were immediately suspected because of the ongoing Second Anglo-Dutch War.\" The edge reads that sentence as: Second Anglo-Dutch War caused Great Fire of London, and nothing more.",
+  "dispute": null
+}

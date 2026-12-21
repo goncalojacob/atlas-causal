@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battles-of-lexington-and-concord--american-revolution--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"American Revolution\", revision 1378206757"
+    }
+  ],
+  "from": "battles-of-lexington-and-concord",
+  "to": "american-revolution",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"American Revolution\" (revision 1378206757) says: \"The British attempted to disarm the colonists, resulting in the Battles of Lexington and Concord, starting the Revolutionary War.\" The edge reads that sentence as: Battles of Lexington and Concord caused American Revolution, and nothing more.",
+  "dispute": null
+}

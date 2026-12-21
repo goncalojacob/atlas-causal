@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-the-austrian-succession--treaty-of-aix-la-chapelle-1748--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"War of the Austrian Succession\", revision 1375907167"
+    }
+  ],
+  "from": "war-of-the-austrian-succession",
+  "to": "treaty-of-aix-la-chapelle-1748",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"War of the Austrian Succession\" (revision 1375907167) says: \"This led to the Treaty of Aix-la-Chapelle in October which confirmed Maria Theresa in her titles, but many signatories were unhappy with the terms.\" The edge reads that sentence as: War of the Austrian Succession caused Treaty of Aix-la-Chapelle (1748), and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-copenhagen-1801--treaty-of-amiens--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Amiens\", revision 1369821972"
+    }
+  ],
+  "from": "battle-of-copenhagen-1801",
+  "to": "treaty-of-amiens",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Amiens\" (revision 1369821972) says: \"Horatio Nelson's victory at the Battle of Copenhagen on 2 April 1801 halted the creation of the League of Armed Neutrality and led to a negotiated ceasefire.\" The edge reads that sentence as: Battle of Copenhagen (1801) caused Treaty of Amiens, and nothing more.",
+  "dispute": null
+}

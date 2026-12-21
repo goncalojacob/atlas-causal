@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "seven-years-war--french-revolutionary-wars--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"French Revolutionary Wars\", revision 1373816386"
+    }
+  ],
+  "from": "seven-years-war",
+  "to": "french-revolutionary-wars",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"French Revolutionary Wars\" (revision 1373816386) says: \"In 1791 the Legislative Assembly passed the \"Drill-Book\" legislation, implementing a series of infantry doctrines created by French theorists because of their defeat by the Prussians in the Seven Years' War.\" The edge reads that sentence as: Seven Years' War caused French Revolutionary Wars, and nothing more.",
+  "dispute": null
+}

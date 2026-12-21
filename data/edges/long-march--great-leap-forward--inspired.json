@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "long-march--great-leap-forward--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Great Leap Forward\", revision 1379962036"
+    }
+  ],
+  "from": "long-march",
+  "to": "great-leap-forward",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Great Leap Forward\" (revision 1379962036) says: \"Distrusting technical experts, Mao and the party sought to replicate the strategies used in its 1930s regrouping in Yan'an following the Long March: \"mass mobilization, social leveling, attacks on bureaucratism, [and] disdain for material obstacles\".\" The edge reads that sentence as: Long March inspired Great Leap Forward, and nothing more.",
+  "dispute": null
+}

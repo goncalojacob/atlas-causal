@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "sino-vietnamese-war--soviet-afghan-war--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Soviet–Afghan War\", revision 1375699993"
+    }
+  ],
+  "from": "sino-vietnamese-war",
+  "to": "soviet-afghan-war",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Soviet–Afghan War\" (revision 1375699993) says: \"Beijing also stated that the lacklustre worldwide reaction against Vietnam (in the Sino-Vietnamese War earlier in 1979) encouraged the Soviets to feel free invading Afghanistan.\" The edge reads that sentence as: Sino-Vietnamese War made Soviet-Afghan War possible, and nothing more.",
+  "dispute": null
+}

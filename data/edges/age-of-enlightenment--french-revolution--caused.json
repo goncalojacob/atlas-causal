@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "age-of-enlightenment--french-revolution--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Age of Enlightenment\", revision 1379866058"
+    }
+  ],
+  "from": "age-of-enlightenment",
+  "to": "french-revolution",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Age of Enlightenment\" (revision 1379866058) says: \"While the philosophes of the French Enlightenment were not revolutionaries and many were members of the nobility, their ideas played an important part in undermining the legitimacy of the Old Regime and shaping the French Revolution.\" The edge reads that sentence as: Age of Enlightenment caused French Revolution, and nothing more.",
+  "dispute": null
+}

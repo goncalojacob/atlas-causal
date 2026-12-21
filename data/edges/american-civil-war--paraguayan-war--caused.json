@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "american-civil-war--paraguayan-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Paraguayan War\", revision 1378705342"
+    }
+  ],
+  "from": "american-civil-war",
+  "to": "paraguayan-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Paraguayan War\" (revision 1378705342) says: \"Some left-wing historians of the 1960s and 1970s (most notably Eric Hobsbawm in his work \"The Age of Capital: 1848–1875\") claimed that the Paraguayan War broke out as a result of British influence on the continent, claiming that as Britain needed a new source of cotton during the American Civil War (as the blockaded American South had been their main cotton supplier before the war).\" The edge reads that sentence as: American Civil War caused Paraguayan War, and nothing more.",
+  "dispute": null
+}

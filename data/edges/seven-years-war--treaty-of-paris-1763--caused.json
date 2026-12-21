@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "seven-years-war--treaty-of-paris-1763--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Seven Years' War\", revision 1380112554"
+    }
+  ],
+  "from": "seven-years-war",
+  "to": "treaty-of-paris-1763",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Seven Years' War\" (revision 1380112554) says: \"The Anglo-French hostilities were ended in 1763 by the Treaty of Paris, which involved a complex series of land exchanges, the most important being France's cession to Spain of Louisiana, and to Great Britain the rest of New France.\" The edge reads that sentence as: Seven Years' War caused Treaty of Paris (1763), and nothing more.",
+  "dispute": null
+}
