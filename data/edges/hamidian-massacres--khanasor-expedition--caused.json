@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "hamidian-massacres--khanasor-expedition--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Khanasor Expedition\", revision 1370625681"
+    }
+  ],
+  "from": "hamidian-massacres",
+  "to": "khanasor-expedition",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Khanasor Expedition\" (revision 1370625681) says: \"About a year after the events in Van, the Armenian Revolutionary Federation decided to retaliate and \"punish\" the Kurdish Mazrik tribe for its role in the Hamidian massacres and its ambush of the defenders of Van.\" The edge reads that sentence as: Hamidian massacres caused Khanasor Expedition, and nothing more.",
+  "dispute": null
+}

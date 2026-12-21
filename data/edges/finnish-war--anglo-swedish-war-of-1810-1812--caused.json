@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "finnish-war--anglo-swedish-war-of-1810-1812--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Anglo-Swedish war of 1810–1812\", revision 1380960324"
+    }
+  ],
+  "from": "finnish-war",
+  "to": "anglo-swedish-war-of-1810-1812",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Anglo-Swedish war of 1810–1812\" (revision 1380960324) says: \"As a result of Sweden's defeat in the Finnish War and the Pomeranian War, and the following Treaty of Fredrikshamn and Treaty of Paris, Sweden declared war on the UK.\" The edge reads that sentence as: Finnish War caused Anglo-Swedish war of 1810–1812, and nothing more.",
+  "dispute": null
+}

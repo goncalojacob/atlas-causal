@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-revolution--krakow-uprising--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Kraków Uprising\", revision 1370626178"
+    }
+  ],
+  "from": "french-revolution",
+  "to": "krakow-uprising",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Kraków Uprising\" (revision 1370626178) says: \"That day it issued a radical \"Manifesto for the Polish Nation\", in which it ordered the end of many elements of serfdom, such as corvée, declared universal suffrage, and other revolutionary ideas inspired by the French Revolution.\" The edge reads that sentence as: French Revolution inspired Kraków Uprising, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "capture-of-mahdia-1550--invasion-of-gozo-1551--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Invasion of Gozo (1551)\", revision 1377061196"
+    }
+  ],
+  "from": "capture-of-mahdia-1550",
+  "to": "invasion-of-gozo-1551",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Invasion of Gozo (1551)\" (revision 1377061196) says: \"The attack, which was led by Sinan Pasha, Dragut, Kambil Bey and Salah Rais, appears to have been launched in retaliation for the capture of Mahdia by the Spanish and Hospitallers the previous year.\" The edge reads that sentence as: Invasion of Gozo (1551) was a response to Capture of Mahdia (1550), and nothing more.",
+  "dispute": null
+}

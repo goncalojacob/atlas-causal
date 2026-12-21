@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "second-opium-war--treaty-of-aigun--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Aigun\", revision 1365512169"
+    }
+  ],
+  "from": "second-opium-war",
+  "to": "treaty-of-aigun",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Aigun\" (revision 1365512169) says: \"Muraviev seized the opportunity when it was clear that China was losing the Second Opium War (1856–1860), and threatened China with a war on a second front.\" The edge reads that sentence as: Second Opium War made Treaty of Aigun possible, and nothing more.",
+  "dispute": null
+}

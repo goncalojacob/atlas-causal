@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-kesselsdorf--treaty-of-dresden--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"War of the Austrian Succession\", revision 1375907167"
+    }
+  ],
+  "from": "battle-of-kesselsdorf",
+  "to": "treaty-of-dresden",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"War of the Austrian Succession\" (revision 1375907167) says: \"On 15 December, Prussian victory at Kesseldorf led to the Treaty of Dresden on 25th.\" The edge reads that sentence as: Battle of Kesselsdorf caused Treaty of Dresden, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "american-revolution--decolonization-of-the-americas--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Decolonization of the Americas\", revision 1382341877"
+    }
+  ],
+  "from": "american-revolution",
+  "to": "decolonization-of-the-americas",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Decolonization of the Americas\" (revision 1382341877) says: \"This experience of self-government, along with the influence of Liberalism and the ideas of the French and American Revolutions, brought about a struggle for independence, led by the Libertadores.\" The edge reads that sentence as: American Revolution inspired Decolonization of the Americas, and nothing more.",
+  "dispute": null
+}

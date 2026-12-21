@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "loaisa-expedition--treaty-of-zaragoza--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Empresa de China\", revision 1376449611"
+    }
+  ],
+  "from": "loaisa-expedition",
+  "to": "treaty-of-zaragoza",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Empresa de China\" (revision 1376449611) says: \"However, due to the failure of the expeditions of García Jofre de Loaísa and Álvaro de Saavedra Cerón, the latter being sent by Cortés himself to rescue the survivors of the former, Charles abandoned his plans for the Pacific Ocean and forfeited his rights over Moluccas to the Kingdom of Portugal in the Treaty of Zaragoza.\" The edge reads that sentence as: Loaísa expedition caused Treaty of Zaragoza, and nothing more.",
+  "dispute": null
+}

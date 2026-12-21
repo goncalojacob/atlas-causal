@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "combat-of-the-coa--battle-of-bussaco--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Peninsular War\", revision 1370787208"
+    }
+  ],
+  "from": "combat-of-the-coa",
+  "to": "battle-of-bussaco",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Peninsular War\" (revision 1370787208) says: \"At the Battle of the Côa the French drove back Robert Crauford's Light Division after which Masséna moved to attack the held British position on the heights of Bussaco—a 10-mile (16 km)-long ridge—resulting in the Battle of Buçaco on 27 September.\" The edge reads that sentence as: Combat of the Côa caused Battle of Bussaco, and nothing more.",
+  "dispute": null
+}

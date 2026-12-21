@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "truce-of-deulino--smolensk-war--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Smolensk War\", revision 1371449845"
+    }
+  ],
+  "from": "truce-of-deulino",
+  "to": "smolensk-war",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Smolensk War\" (revision 1371449845) says: \"Russia's aim was to gain control of Smolensk, which it had ceded to the Commonwealth in 1618 at the Truce of Deulino, ending the last Russo-Polish War.\" The edge reads that sentence as: Smolensk War was a response to Truce of Deulino, and nothing more.",
+  "dispute": null
+}

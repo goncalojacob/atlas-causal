@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "white-lotus-rebellion--nian-rebellion--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Nian Rebellion\", revision 1379009563"
+    }
+  ],
+  "from": "white-lotus-rebellion",
+  "to": "nian-rebellion",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Nian Rebellion\" (revision 1379009563) says: \"The Nian rebels seemed to have been influenced by the previous 1794 White Lotus Rebellion, recruiting from secret societies and sects such as the White Lotus, and actively borrowing their terminology and symbols, examples being the practice of sworn brotherhood, five colours of banners, flags with eight trigrams, and the widespread use of units of woman warriors.\" The edge reads that sentence as: White Lotus Rebellion inspired Nian Rebellion, and nothing more.",
+  "dispute": null
+}

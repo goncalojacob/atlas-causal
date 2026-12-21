@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "history-of-egypt-under-the-british--fashoda-incident--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"New Imperialism\", revision 1379856005"
+    }
+  ],
+  "from": "history-of-egypt-under-the-british",
+  "to": "fashoda-incident",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"New Imperialism\" (revision 1379856005) says: \"Britain's formal occupation of Egypt in 1882, triggered by concern over the Suez Canal, contributed to a preoccupation over securing control of the Nile River, leading to the conquest of neighboring Sudan in 1896–1898, which in turn led to confrontation with a French military expedition at Fashoda in September 1898.\" The edge reads that sentence as: History of Egypt under the British caused Fashoda Incident, and nothing more.",
+  "dispute": null
+}

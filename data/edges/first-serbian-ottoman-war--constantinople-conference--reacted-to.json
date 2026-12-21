@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "first-serbian-ottoman-war--constantinople-conference--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"First Serbian–Ottoman War\", revision 1381242328"
+    }
+  ],
+  "from": "first-serbian-ottoman-war",
+  "to": "constantinople-conference",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"First Serbian–Ottoman War\" (revision 1381242328) says: \"The Russian Empire brokered a ceasefire in autumn of 1876 by threatening military intervention, and the European Great Powers then organized the Constantinople Conference to settle the war and wider issues in the Balkans.\" The edge reads that sentence as: Constantinople Conference was a response to First Serbian–Ottoman War, and nothing more.",
+  "dispute": null
+}

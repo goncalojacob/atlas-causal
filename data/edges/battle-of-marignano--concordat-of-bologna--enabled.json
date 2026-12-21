@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-marignano--concordat-of-bologna--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Concordat of Bologna\", revision 1365865874"
+    }
+  ],
+  "from": "battle-of-marignano",
+  "to": "concordat-of-bologna",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Concordat of Bologna\" (revision 1365865874) says: \"The Concordat of Bologna (1516)  was an agreement between King Francis I of France and Pope Leo X that Francis negotiated in the wake of his victory at Marignano in September 1515.\" The edge reads that sentence as: Battle of Marignano made Concordat of Bologna possible, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "grattan-massacre--sioux-wars--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Fort Laramie (1868)\", revision 1379516950"
+    }
+  ],
+  "from": "grattan-massacre",
+  "to": "sioux-wars",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Fort Laramie (1868)\" (revision 1379516950) says: \"The United States Army had further broken the 1851 treaty when it initiated an armed invasion that resulted in the Grattan massacre in 1854, which sparked the first Sioux War.\" The edge reads that sentence as: Grattan massacre caused Sioux Wars, and nothing more.",
+  "dispute": null
+}

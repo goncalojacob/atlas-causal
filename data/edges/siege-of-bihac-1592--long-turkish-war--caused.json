@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-bihac-1592--long-turkish-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Transformation of the Ottoman Empire\", revision 1381507282"
+    }
+  ],
+  "from": "siege-of-bihac-1592",
+  "to": "long-turkish-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Transformation of the Ottoman Empire\" (revision 1381507282) says: \"Local military ventures could occasionally lead to escalation, as in 1592-3 when the Long War was provoked by the Ottoman governor of Bosnia's conquest of Bihać.\" The edge reads that sentence as: Siege of Bihać (1592) caused Long Turkish War, and nothing more.",
+  "dispute": null
+}

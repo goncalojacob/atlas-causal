@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "mediterranean-campaign-of-1798--war-of-the-second-coalition--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Mediterranean campaign of 1798\", revision 1382487916"
+    }
+  ],
+  "from": "mediterranean-campaign-of-1798",
+  "to": "war-of-the-second-coalition",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Mediterranean campaign of 1798\" (revision 1382487916) says: \"With the French Navy in the Mediterranean defeated, other nations were encouraged to join the Second Coalition and go to war with France.\" The edge reads that sentence as: Mediterranean campaign of 1798 caused War of the Second Coalition, and nothing more.",
+  "dispute": null
+}

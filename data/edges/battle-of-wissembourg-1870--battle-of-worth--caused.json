@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-wissembourg-1870--battle-of-worth--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Wissembourg (1870)\", revision 1370276969"
+    }
+  ],
+  "from": "battle-of-wissembourg-1870",
+  "to": "battle-of-worth",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Wissembourg (1870)\" (revision 1370276969) says: \"The fall of Wissembourg allowed the Prussian army to move into France and compelled Marshal Patrice MacMahon to give battle, and suffer defeat, at the Battle of Wörth on 6 August.\" The edge reads that sentence as: Battle of Wissembourg (1870) caused Battle of Wörth, and nothing more.",
+  "dispute": null
+}

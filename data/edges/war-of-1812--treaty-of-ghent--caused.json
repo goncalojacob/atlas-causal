@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-1812--treaty-of-ghent--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Ghent\", revision 1371409266"
+    }
+  ],
+  "from": "war-of-1812",
+  "to": "treaty-of-ghent",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Ghent\" (revision 1371409266) says: \"218) was the peace treaty that ended the War of 1812 between the United States and the United Kingdom.\" The edge reads that sentence as: War of 1812 caused Treaty of Ghent, and nothing more.",
+  "dispute": null
+}

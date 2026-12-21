@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "greek-war-of-independence--russo-turkish-war-1828-1829--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Russo-Turkish War (1828–1829)\", revision 1371356411"
+    }
+  ],
+  "from": "greek-war-of-independence",
+  "to": "russo-turkish-war-1828-1829",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Russo-Turkish War (1828–1829)\" (revision 1371356411) says: \"The Russo-Turkish War of 1828–1829 resulted from the Greek War of Independence of 1821–1829; war broke out after the Ottoman Sultan Mahmud II closed the Dardanelles to Russian ships and in November 1827 revoked the 1826 Akkerman Convention\nin retaliation for the participation of the Imperial Russian Navy in the Battle of Navarino of October 1827.[page needed]\" The edge reads that sentence as: Greek War of Independence caused Russo-Turkish War (1828–1829), and nothing more.",
+  "dispute": null
+}

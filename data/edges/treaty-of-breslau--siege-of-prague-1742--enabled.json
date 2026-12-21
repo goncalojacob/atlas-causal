@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-breslau--siege-of-prague-1742--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Chotusitz\", revision 1370437178"
+    }
+  ],
+  "from": "treaty-of-breslau",
+  "to": "siege-of-prague-1742",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Chotusitz\" (revision 1370437178) says: \"The war ended with the Treaty of Breslau in June 1742, allowing Austria to recapture Prague in December.\" The edge reads that sentence as: Treaty of Breslau made Siege of Prague (1742) possible, and nothing more.",
+  "dispute": null
+}

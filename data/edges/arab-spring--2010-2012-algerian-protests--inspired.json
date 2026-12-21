@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "arab-spring--2010-2012-algerian-protests--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"2010–2012 Algerian protests\", revision 1373580732"
+    }
+  ],
+  "from": "arab-spring",
+  "to": "2010-2012-algerian-protests",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"2010–2012 Algerian protests\" (revision 1373580732) says: \"The protests were inspired by similar protests across the Middle East and North Africa.\" The edge reads that sentence as: Arab Spring inspired 2010–2012 Algerian protests, and nothing more.",
+  "dispute": null
+}

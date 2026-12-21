@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-revolutionary-wars--insurrection-of-10-august-1792--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"French Revolution\", revision 1375966584"
+    }
+  ],
+  "from": "french-revolutionary-wars",
+  "to": "insurrection-of-10-august-1792",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"French Revolution\" (revision 1375966584) says: \"King Louis XVI's attempted flight to Varennes in June 1791 further discredited the monarchy, and military defeats after the outbreak of the French Revolutionary Wars in April 1792 led to the insurrection of 10 August 1792.\" The edge reads that sentence as: French Revolutionary Wars caused Insurrection of 10 August 1792, and nothing more.",
+  "dispute": null
+}

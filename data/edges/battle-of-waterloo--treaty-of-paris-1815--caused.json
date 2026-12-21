@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-waterloo--treaty-of-paris-1815--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Quadruple Alliance (1815)\", revision 1337367818"
+    }
+  ],
+  "from": "battle-of-waterloo",
+  "to": "treaty-of-paris-1815",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Quadruple Alliance (1815)\" (revision 1337367818) says: \"In the wake of the final defeat of Napoleon at the Battle of Waterloo on 18 June 1815, the alliance was formalised with the signing of the Treaty of Paris on 20 November 1815.\" The edge reads that sentence as: Battle of Waterloo caused Treaty of Paris (1815), and nothing more.",
+  "dispute": null
+}

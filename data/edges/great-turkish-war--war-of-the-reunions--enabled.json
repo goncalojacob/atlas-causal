@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "great-turkish-war--war-of-the-reunions--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"War of the Reunions\", revision 1370750154"
+    }
+  ],
+  "from": "great-turkish-war",
+  "to": "war-of-the-reunions",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"War of the Reunions\" (revision 1370750154) says: \"When hostilities began in 1683, French support for the Ottomans in their war with Austria allowed Louis to capture Luxembourg and consolidate his position in Alsace.\" The edge reads that sentence as: Great Turkish War made War of the Reunions possible, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "arab-spring--2011-military-intervention-in-libya--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Libyan crisis\", revision 1378352207"
+    }
+  ],
+  "from": "arab-spring",
+  "to": "2011-military-intervention-in-libya",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Libyan crisis\" (revision 1378352207) says: \"The Libyan crisis is the current humanitarian crisis and political-military instability occurring in Libya, beginning with the Arab Spring protests of 2011, which led to two civil wars, foreign military intervention, and the ousting and killing of Muammar Gaddafi.\" The edge reads that sentence as: Arab Spring caused 2011 military intervention in Libya, and nothing more.",
+  "dispute": null
+}

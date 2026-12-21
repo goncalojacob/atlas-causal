@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "second-opium-war--battle-of-ky-hoa--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Kỳ Hòa\", revision 1370446709"
+    }
+  ],
+  "from": "second-opium-war",
+  "to": "battle-of-ky-hoa",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Kỳ Hòa\" (revision 1370446709) says: \"The end of the Second Opium War in 1860 allowed the French government to despatch reinforcements of 70 ships under Admiral Léonard Charner and 3,500 soldiers under Élie de Vassoigne to Saigon.\" The edge reads that sentence as: Second Opium War made Battle of Kỳ Hòa possible, and nothing more.",
+  "dispute": null
+}

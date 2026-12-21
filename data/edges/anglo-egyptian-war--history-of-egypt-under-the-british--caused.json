@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "anglo-egyptian-war--history-of-egypt-under-the-british--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Convention of Constantinople\", revision 1364810987"
+    }
+  ],
+  "from": "anglo-egyptian-war",
+  "to": "history-of-egypt-under-the-british",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Convention of Constantinople\" (revision 1364810987) says: \"The British victory in the ensuing Anglo–Egyptian War resulted in Britain acquiring physical control over Egypt, including the Suez Canal.\" The edge reads that sentence as: Anglo-Egyptian War caused History of Egypt under the British, and nothing more.",
+  "dispute": null
+}

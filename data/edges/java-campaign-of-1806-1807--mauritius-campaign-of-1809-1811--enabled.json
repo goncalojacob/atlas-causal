@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "java-campaign-of-1806-1807--mauritius-campaign-of-1809-1811--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Java campaign of 1806–1807\", revision 1370624937"
+    }
+  ],
+  "from": "java-campaign-of-1806-1807",
+  "to": "mauritius-campaign-of-1809-1811",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Java campaign of 1806–1807\" (revision 1370624937) says: \"The success of the campaign against the Dutch squadron in the East Indies allowed British forces in the Indian Ocean to focus exclusively on Isle de France and Isle Bonaparte, which proved difficult to subdue during the ensuing Mauritius campaign of 1809–1811.\" The edge reads that sentence as: Java campaign of 1806–1807 made Mauritius campaign of 1809–1811 possible, and nothing more.",
+  "dispute": null
+}

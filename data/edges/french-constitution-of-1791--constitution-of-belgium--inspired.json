@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-constitution-of-1791--constitution-of-belgium--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Constitution of Belgium\", revision 1382137791"
+    }
+  ],
+  "from": "french-constitution-of-1791",
+  "to": "constitution-of-belgium",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Constitution of Belgium\" (revision 1382137791) says: \"It was inspired by the precedents of the French constitutions of 1791, 1814 and 1830, the Dutch constitution of 1814 and English constitutional principles.\" The edge reads that sentence as: French Constitution of 1791 inspired Constitution of Belgium, and nothing more.",
+  "dispute": null
+}

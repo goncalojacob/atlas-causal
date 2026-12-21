@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "revolution-of-dignity--euromaidan--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Russo-Ukrainian war (2022–present)\", revision 1373153668"
+    }
+  ],
+  "from": "revolution-of-dignity",
+  "to": "euromaidan",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Russo-Ukrainian war (2022–present)\" (revision 1373153668) says: \"This coerced withdrawal sparked massive protests known as Euromaidan, culminating in the Revolution of Dignity in February 2014.\" The edge reads that sentence as: Revolution of Dignity caused Euromaidan, and nothing more.",
+  "dispute": null
+}

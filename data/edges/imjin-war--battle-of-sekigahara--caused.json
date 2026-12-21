@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "imjin-war--battle-of-sekigahara--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Sekigahara\", revision 1380043536"
+    }
+  ],
+  "from": "imjin-war",
+  "to": "battle-of-sekigahara",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Sekigahara\" (revision 1380043536) says: \"20th-21st century Japanese historians such as Kasaya Kazuhiko, Mizuno Goki, Watanabe Daimon and others pointed that among major factors which influenced the result of the battle of Sekigahara, it was the perceived unpopularity of Ishida Mitsunari and the resentment of many powerful daimyo lords of that time, particularly those who involved in the Japanese invasions of Korea, as they felt their achievements during the campaign was undermined by Mitsunari's report, or even Mitsunari's own mismanagement under Hideyoshi.\" The edge reads that sentence as: Imjin War caused Battle of Sekigahara, and nothing more.",
+  "dispute": null
+}

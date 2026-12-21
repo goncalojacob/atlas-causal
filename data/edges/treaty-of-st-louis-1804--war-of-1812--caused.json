@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-st-louis-1804--war-of-1812--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of St. Louis (1804)\", revision 1367504159"
+    }
+  ],
+  "from": "treaty-of-st-louis-1804",
+  "to": "war-of-1812",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of St. Louis (1804)\" (revision 1367504159) says: \"It alienated them from the United States and encouraged them to ally with Britain, contributing to their support for the British during the later War of 1812.\" The edge reads that sentence as: Treaty of St. Louis (1804) caused War of 1812, and nothing more.",
+  "dispute": null
+}

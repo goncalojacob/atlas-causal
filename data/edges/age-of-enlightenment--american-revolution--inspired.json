@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "age-of-enlightenment--american-revolution--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Age of Revolution\", revision 1376788977"
+    }
+  ],
+  "from": "age-of-enlightenment",
+  "to": "american-revolution",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Age of Revolution\" (revision 1376788977) says: \"Influenced by the new ideas of the Enlightenment, the American Revolution (1765–1783) is usually considered the starting point of the Age of Revolution.\" The edge reads that sentence as: Age of Enlightenment inspired American Revolution, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "revolutions-of-1848--praieira-revolt--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Praieira revolt\", revision 1370704983"
+    }
+  ],
+  "from": "revolutions-of-1848",
+  "to": "praieira-revolt",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Praieira revolt\" (revision 1370704983) says: \"The Praieira Revolt was the Brazilian response to the series of revolutions taking place at the same time in Europe.\" The edge reads that sentence as: Praieira revolt was a response to Revolutions of 1848, and nothing more.",
+  "dispute": null
+}

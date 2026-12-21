@@ -663,3 +663,73 @@ revision its record cites: the lead cache holds one revision per article.
   reader decide on sentences that name a third event.
 - More parents: the infobox "part of" field for the events still without
   one.
+
+## 20. 21 December: more parents, and links checked both ways
+
+**The owner's words.** Asked what would improve the project most, the
+assistant put the first screen first (about 2,500 main events are drawn at
+rest), then the links, then the parents. The owner: "Ok começa pelo 2 e 3,
+força" (start with 2 and 3, go ahead). Then: "Whatever you can automate by
+writing scripts do it, to save tokens".
+
+**Scripts.** The scripts of 2 November were in a session scratchpad and were
+lost. The new ones live in `~/atlas-ops/` on the owner's machine, outside the
+repository:
+- `checkin.sh` drops any parent that another parent already contains,
+  validates, commits the records, rebuilds the index, commits it and runs
+  `validate --index`.
+- `land.sh` merges a branch into `m0` in the `~/atlas-wt` worktree, runs the
+  pure test suite, pushes, opens or reuses the pull request to `main`, waits
+  for its check and merges it. It stops if `delete_branch_on_merge` is not
+  false.
+- `widefilter.mjs`, `judge-prep.mjs`, `judge.sh` and `judge-merge.mjs` choose
+  the link sentences, run two Sonnet readers through `claude -p` and keep a
+  link only where both agree. `links-run.sh` chains them with the writers and
+  the check-in. `judged-keys.txt` lists every sentence a reader has seen, so
+  no sentence is judged twice.
+
+**Parents.** `tools/links/infobox.mjs` reads the "part of" field of each
+event's English infobox at the revision the record cites.
+`tools/links/parents.mjs --infobox` adds those pairs to Wikidata's before
+the same filters. A list or a timeline is never a parent. 410 events gained
+a parent, against 214 on 2 November. The Sengoku period took 103 Japanese
+battles and sieges. The main events (part of nothing) fell from 2,954 to
+2,544.
+
+**Links.** `tools/links/edges.mjs --third` keeps a sentence that names a
+third held event, and the queue edge lists it in `thirdEvents`. The writer
+accepts a third event only when the edge lists every one it finds.
+`--between` also pairs two events a sentence links when neither is the
+article's own. For the 300 biggest events, 1,695 sentences went to two
+readers and 87 links were written. A second, blind check then showed the two
+events in a random order and asked which one the sentence names as the
+cause. 32 of the 87 failed, most of them backwards: the tool had set the
+direction from the start dates, and the first readers did not catch it. The
+32 are retracted. Since then the readers always name the cause blind, and a
+link stands only where both name its own start.
+
+The second round read all 7,535 articles in the cache with `--between`
+(`node --max-old-space-size=8500`, since the default heap ran out). It sent
+6,161 sentences that no reader had seen to the readers: those that name a
+third event, those that pair two linked events, and those with only a wider
+causal word. Both readers named the same cause and type for 691. 187 of
+those were dropped because the cause they named starts after the effect.
+460 links went to the writers and 448 were written. The atlas went from
+1,447 to 1,950 active links in the day. A sample of fifteen read by the
+assistant had one or two weak links, where the sentence names a policy
+rather than a cause.
+
+**Mistakes the check caught.** Pull request #92 failed three tests at first:
+the writer's recache had moved two lead caches off their most cited
+revision (it did so again in the second round; `checkin.sh` now runs
+`tools/cache-evidence.mjs --fill` over the whole corpus, which puts each
+lead back), six events kept a parent that a new filing already contained, and
+`CLAUDE.md` did not name the new module. All three are fixed, and
+`checkin.sh` and `land.sh` now catch the first two kinds.
+
+**What waits for the owner.**
+- The first screen: about 2,500 main events at rest. The proposal is to draw
+  the 150 to 200 with the most Wikipedia sitelinks and the rest on zoom.
+- `list-of-indigenous-rebellions-in-mexico-and-central-america` is a list
+  page held as an event, and the 28 United States Congress terms are
+  legislatures. Both should be retracted.

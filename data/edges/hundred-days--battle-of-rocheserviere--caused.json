@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "hundred-days--battle-of-rocheserviere--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"War in the Vendée\", revision 1378379356"
+    }
+  ],
+  "from": "hundred-days",
+  "to": "battle-of-rocheserviere",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"War in the Vendée\" (revision 1378379356) says: \"During Napoleon's Hundred Days in 1815, some of the population of the Vendée remained loyal to Louis XVIII, forcing Napoleon — who was short of troops to fight the Waterloo Campaign — to send a force of 10,000 under the command of Jean Maximilien Lamarque to pacify the 8,000 Vendeans led by Pierre Constant Suzannet, which ended with the Battle of Rocheservière.\" The edge reads that sentence as: Hundred Days caused Battle of Rocheserviere, and nothing more.",
+  "dispute": null
+}

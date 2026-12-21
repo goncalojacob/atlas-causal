@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "peruvian-bolivian-war-of-1828--gran-colombia-peru-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Peruvian–Bolivian War of 1828\", revision 1376658567"
+    }
+  ],
+  "from": "peruvian-bolivian-war-of-1828",
+  "to": "gran-colombia-peru-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Peruvian–Bolivian War of 1828\" (revision 1376658567) says: \"The intervention escalated tensions further, culminating in the Gran Colombia–Peru War.\" The edge reads that sentence as: Peruvian–Bolivian War of 1828 caused Gran Colombia–Peru War, and nothing more.",
+  "dispute": null
+}

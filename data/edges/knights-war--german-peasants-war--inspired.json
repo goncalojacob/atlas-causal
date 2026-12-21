@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "knights-war--german-peasants-war--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Knights' War\", revision 1370947288"
+    }
+  ],
+  "from": "knights-war",
+  "to": "german-peasants-war",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Knights' War\" (revision 1370947288) says: \"The private feud resulted in the death of Sickingen and likely inspired the German Peasants' War of 1524–1526.\" The edge reads that sentence as: Knights' War inspired German Peasants' War, and nothing more.",
+  "dispute": null
+}

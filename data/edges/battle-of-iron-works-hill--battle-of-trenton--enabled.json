@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-iron-works-hill--battle-of-trenton--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Iron Works Hill\", revision 1370266099"
+    }
+  ],
+  "from": "battle-of-iron-works-hill",
+  "to": "battle-of-trenton",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Iron Works Hill\" (revision 1370266099) says: \"While the American force of 600 was eventually forced from their positions by the larger Hessian force, the action prevented von Donop from being in his assigned base at Bordentown, New Jersey, and in a position to assist Johann Rall's brigade in Trenton, New Jersey, when it was attacked and defeated by George Washington after his troops crossed the Delaware on the night of December 25–26, 1776.\" The edge reads that sentence as: Battle of Iron Works Hill made Battle of Trenton possible, and nothing more.",
+  "dispute": null
+}

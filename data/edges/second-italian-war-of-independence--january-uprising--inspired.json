@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "second-italian-war-of-independence--january-uprising--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"January Uprising\", revision 1379026475"
+    }
+  ],
+  "from": "second-italian-war-of-independence",
+  "to": "january-uprising",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"January Uprising\" (revision 1379026475) says: \"The youth, encouraged by the success of the Italian independence movement, urgently desired the same outcome.\" The edge reads that sentence as: Second Italian War of Independence inspired January Uprising, and nothing more.",
+  "dispute": null
+}

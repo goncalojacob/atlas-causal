@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-paris-1783--alien-tort-statute--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Alien Tort Statute\", revision 1366404254"
+    }
+  ],
+  "from": "treaty-of-paris-1783",
+  "to": "alien-tort-statute",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Alien Tort Statute\" (revision 1366404254) says: \"The ATS may have been enacted in response to a number of international incidents caused by the unavailability of remedies for foreign citizens in the U.S. The peace treaty ending the American Revolutionary War provided for the satisfaction of debts to British creditors, but several states refused to enforce the payment of such debts, prompting threats of retaliation by Great Britain.\" The edge reads that sentence as: Alien Tort Statute was a response to Treaty of Paris (1783), and nothing more.",
+  "dispute": null
+}

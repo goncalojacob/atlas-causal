@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "revolt-of-horea-closca-and-crisan--french-revolution--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Revolt of Horea, Cloșca, and Crișan\", revision 1377765776"
+    }
+  ],
+  "from": "revolt-of-horea-closca-and-crisan",
+  "to": "french-revolution",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Revolt of Horea, Cloșca, and Crișan\" (revision 1377765776) says: \"It upset the feudal system and is considered by many to have inspired the French Revolution.\" The edge reads that sentence as: Revolt of Horea, Cloșca, and Crișan inspired French Revolution, and nothing more.",
+  "dispute": null
+}

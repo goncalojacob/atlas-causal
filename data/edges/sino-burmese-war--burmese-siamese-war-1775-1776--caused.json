@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "sino-burmese-war--burmese-siamese-war-1775-1776--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Burmese–Siamese War (1775–1776)\", revision 1370607033"
+    }
+  ],
+  "from": "sino-burmese-war",
+  "to": "burmese-siamese-war-1775-1776",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Burmese–Siamese War (1775–1776)\" (revision 1370607033) says: \"The Burmese, meanwhile, were preoccupied in having to contend with four major Qing invasions of Burma in 1765–69, thereby delaying an effective response to the new Siamese king.\" The edge reads that sentence as: Sino-Burmese War caused Burmese–Siamese War (1775–1776), and nothing more.",
+  "dispute": null
+}

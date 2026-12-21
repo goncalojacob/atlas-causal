@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "brabant-revolution--revolutions-of-1830--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Revolutions of 1830\", revision 1379617077"
+    }
+  ],
+  "from": "brabant-revolution",
+  "to": "revolutions-of-1830",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Revolutions of 1830\" (revision 1379617077) says: \"The following day, the revolutionaries began flying their own flag, clearly influenced by that of the Brabant Revolution of 1789.\" The edge reads that sentence as: Brabant Revolution inspired Revolutions of 1830, and nothing more.",
+  "dispute": null
+}

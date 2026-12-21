@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "cretan-war-1645-1669--koprulu-era--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Köprülü era\", revision 1318794179"
+    }
+  ],
+  "from": "cretan-war-1645-1669",
+  "to": "koprulu-era",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Köprülü era\" (revision 1318794179) says: \"The Köprülü rise to power was precipitated by a political crisis resulting from the government's financial struggles combined with a pressing need to break the Venetian blockade of the Dardanelles in the ongoing Cretan War.\" The edge reads that sentence as: Cretan War (1645–1669) caused Köprülü era, and nothing more.",
+  "dispute": null
+}

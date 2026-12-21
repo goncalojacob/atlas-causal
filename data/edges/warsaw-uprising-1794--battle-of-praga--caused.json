@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "warsaw-uprising-1794--battle-of-praga--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Praga\", revision 1382459978"
+    }
+  ],
+  "from": "warsaw-uprising-1794",
+  "to": "battle-of-praga",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Praga\" (revision 1382459978) says: \"After the battle ended, the Russian troops, against the orders given by Suvorov before the battle, started to smite, loot and, as mentioned, burn the entire borough of Warsaw partly in revenge for the slaughter of the Russian Garrison in Warsaw during the Warsaw Uprising in April 1794, when about 2,000 Russian soldiers died (plus a similar number of captives), and partly because, since so many of the ordinary inhabitants were armed, it was not always easy to distinguish soldier from civilian.\" The edge reads that sentence as: Warsaw Uprising (1794) caused Battle of Praga, and nothing more.",
+  "dispute": null
+}

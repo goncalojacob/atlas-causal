@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "mo-uhar-indin--french-revolution--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Laki\", revision 1373697920"
+    }
+  ],
+  "from": "mo-uhar-indin",
+  "to": "french-revolution",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Laki\" (revision 1373697920) says: \"These events contributed significantly to an increase in poverty and famine that may have contributed to the French Revolution in 1789.\" The edge reads that sentence as: Móðuharðindin caused French Revolution, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-crooked-river--1838-mormon-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Crooked River\", revision 1377492334"
+    }
+  ],
+  "from": "battle-of-crooked-river",
+  "to": "1838-mormon-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Crooked River\" (revision 1377492334) says: \"The Battle of Crooked River was a skirmish that occurred on October 25, 1838, and was a major escalator of the 1838 Mormon War.\" The edge reads that sentence as: Battle of Crooked River caused 1838 Mormon War, and nothing more.",
+  "dispute": null
+}

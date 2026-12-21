@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-plevna--congress-of-berlin--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Plevna\", revision 1381305865"
+    }
+  ],
+  "from": "siege-of-plevna",
+  "to": "congress-of-berlin",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Plevna\" (revision 1381305865) says: \"Although the declining Ottoman Empire was by this time often regarded as \"the sick man of Europe\", its five-month-long resistance against a much larger army earned a degree of admiration, which may have contributed to the unsympathetic treatment of Russia at the Congress of Berlin.\" The edge reads that sentence as: Siege of Plevna caused Congress of Berlin, and nothing more.",
+  "dispute": null
+}

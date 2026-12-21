@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "thermidorian-reaction--constitution-of-the-year-iii--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"French Constitution of 1793\", revision 1380689156"
+    }
+  ],
+  "from": "thermidorian-reaction",
+  "to": "constitution-of-the-year-iii",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"French Constitution of 1793\" (revision 1380689156) says: \"The Thermidorian Reaction shunned the Montagnard Constitution and eventually supplanted it by the Constitution of 1795, which established the Directory.\" The edge reads that sentence as: Thermidorian Reaction caused Constitution of the Year III, and nothing more.",
+  "dispute": null
+}

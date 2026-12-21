@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "thirty-years-war--the-fronde--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"The Fronde\", revision 1370750172"
+    }
+  ],
+  "from": "thirty-years-war",
+  "to": "the-fronde",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"The Fronde\" (revision 1370750172) says: \"These in turn were a response to the financial crisis caused by French involvement in the Thirty Years' War, which ended in 1648, and the ongoing Franco-Spanish War (1635–1659).\" The edge reads that sentence as: Thirty Years' War caused The Fronde, and nothing more.",
+  "dispute": null
+}

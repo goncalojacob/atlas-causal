@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-paris-1898--treaty-of-washington-1900--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaty of Washington (1900)\", revision 1372272670"
+    }
+  ],
+  "from": "treaty-of-paris-1898",
+  "to": "treaty-of-washington-1900",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaty of Washington (1900)\" (revision 1372272670) says: \"The treaty sought to remove any ground of misunderstanding growing out of the interpretation of Article III of the 1898 Treaty of Paris by clarifying specifics of territories relinquished to the United States by Spain.\" The edge reads that sentence as: Treaty of Washington (1900) was a response to Treaty of Paris (1898), and nothing more.",
+  "dispute": null
+}

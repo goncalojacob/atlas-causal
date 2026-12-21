@@ -13,6 +13,18 @@ hundred lines again, cut it the same way.
 
 ## Last updated
 
+2026-12-21, **M108** (branch `m108`): more parents and links checked both
+ways. The infobox's "part of" field gave 410 events a parent
+(`tools/links/parents.mjs --infobox`), and the main events fell from 2,954 to
+2,544. `tools/links/edges.mjs` gained `--third` and `--between`, and the
+writer accepts a sentence that names a third event when the edge lists it in
+`thirdEvents`. Two Sonnet readers, asked blind which event is the cause,
+judged 7,856 sentences in two rounds; active links went from 1,447 to 1,950.
+32 links of the first round were retracted as backwards. The first round
+landed as PR #92. The account is
+section 20 of `docs/assistant-standing-orders.md`; the scripts are in
+`~/atlas-ops/`.
+
 2026-09-22, after **M79** (`docs/m79-brief.md`, on the branch `m79`, lane A):
 **an event may be part of several umbrellas.** The owner, 22 September, shown
 the list of umbrellas: *"Can't we have many umbrellas for the same event? For

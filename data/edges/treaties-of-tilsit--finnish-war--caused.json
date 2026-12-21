@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaties-of-tilsit--finnish-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Treaties of Tilsit\", revision 1353479680"
+    }
+  ],
+  "from": "treaties-of-tilsit",
+  "to": "finnish-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Treaties of Tilsit\" (revision 1353479680) says: \"Napoleon not only cemented his control of Central Europe but also had Russia and the truncated Prussia ally with him against his two remaining enemies, the United Kingdom and Sweden, triggering the Anglo-Russian and Finnish wars.\" The edge reads that sentence as: Treaties of Tilsit caused Finnish War, and nothing more.",
+  "dispute": null
+}

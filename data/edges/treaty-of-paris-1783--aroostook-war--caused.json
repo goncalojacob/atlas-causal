@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-paris-1783--aroostook-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Aroostook War\", revision 1379611558"
+    }
+  ],
+  "from": "treaty-of-paris-1783",
+  "to": "aroostook-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Aroostook War\" (revision 1379611558) says: \"The Treaty of Paris (1783) ended the Revolutionary War but did not clearly determine the boundary between British North America (Quebec and New Brunswick) and the United States.\" The edge reads that sentence as: Treaty of Paris (1783) caused Aroostook War, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-lens--peace-of-westphalia--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Lens\", revision 1374682897"
+    }
+  ],
+  "from": "battle-of-lens",
+  "to": "peace-of-westphalia",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Lens\" (revision 1374682897) says: \"The French victory contributed to the signing of the Peace of Westphalia but the outbreak of the Fronde rebellion prevented the French from exploiting their victory to the hilt against the Spanish.\" The edge reads that sentence as: Battle of Lens caused Peace of Westphalia, and nothing more.",
+  "dispute": null
+}

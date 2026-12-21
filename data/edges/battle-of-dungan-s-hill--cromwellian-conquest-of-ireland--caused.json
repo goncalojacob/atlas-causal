@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-dungan-s-hill--cromwellian-conquest-of-ireland--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Dungan's Hill\", revision 1370439497"
+    }
+  ],
+  "from": "battle-of-dungan-s-hill",
+  "to": "cromwellian-conquest-of-ireland",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Dungan's Hill\" (revision 1370439497) says: \"The Parliamentarian victory there destroyed the Confederate Leinster Army and contributed to the collapse of the Confederate cause and the Cromwellian conquest of Ireland in 1649.\" The edge reads that sentence as: Battle of Dungan's Hill caused Cromwellian conquest of Ireland, and nothing more.",
+  "dispute": null
+}

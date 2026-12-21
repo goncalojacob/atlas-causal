@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-lodi--treaty-of-paris-1796--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Fall of the Republic of Venice\", revision 1377600455"
+    }
+  ],
+  "from": "battle-of-lodi",
+  "to": "treaty-of-paris-1796",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Fall of the Republic of Venice\" (revision 1377600455) says: \"Six days later, after winning the Battle of Lodi, Napoleon entered Milan, and forced King Victor Amadeus III of Sardinia to sign the humiliating Treaty of Paris, while the Habsburg forces withdrew to defend the Prince-Bishopric of Trent.\" The edge reads that sentence as: Battle of Lodi made Treaty of Paris (1796) possible, and nothing more.",
+  "dispute": null
+}

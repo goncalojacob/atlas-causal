@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-cape-passaro--battle-of-francavilla--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Milazzo (1718)\", revision 1375715960"
+    }
+  ],
+  "from": "battle-of-cape-passaro",
+  "to": "battle-of-francavilla",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Milazzo (1718)\" (revision 1375715960) says: \"This bridgehead and naval supremacy after the Battle of Cape Passaro, gave the Austrians a chance to send over more troops the next year, leading to the Battle of Francavilla.\" The edge reads that sentence as: Battle of Cape Passaro made Battle of Francavilla possible, and nothing more.",
+  "dispute": null
+}

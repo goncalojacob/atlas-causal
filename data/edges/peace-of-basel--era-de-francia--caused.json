@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "peace-of-basel--era-de-francia--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Spanish annexation of the Dominican Republic\", revision 1378087251"
+    }
+  ],
+  "from": "peace-of-basel",
+  "to": "era-de-francia",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Spanish annexation of the Dominican Republic\" (revision 1378087251) says: \"In the 1795 Peace of Basel, Spain ceded the Dominican territory to France, which controlled the colony of Saint-Domingue (Haiti) on the western side of the island, but French control wasn't effective until Toussaint Louverture occupied Santo Domingo in 1801.\" The edge reads that sentence as: Peace of Basel caused Era de Francia, and nothing more.",
+  "dispute": null
+}

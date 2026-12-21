@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "1740-batavia-massacre--java-war-1741-1743--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"1740 Batavia massacre\", revision 1379360311"
+    }
+  ],
+  "from": "1740-batavia-massacre",
+  "to": "java-war-1741-1743",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"1740 Batavia massacre\" (revision 1379360311) says: \"The following year, attacks on ethnic Chinese throughout Java sparked the two-year Java War that pitted ethnic Chinese and Javanese forces against Dutch troops.\" The edge reads that sentence as: 1740 Batavia massacre caused Java War (1741–1743), and nothing more.",
+  "dispute": null
+}

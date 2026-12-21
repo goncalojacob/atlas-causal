@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "meiji-restoration--akizuki-rebellion--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Akizuki rebellion\", revision 1370427414"
+    }
+  ],
+  "from": "meiji-restoration",
+  "to": "akizuki-rebellion",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Akizuki rebellion\" (revision 1370427414) says: \"Former samurai of the Akizuki Domain, opposed to the Westernization of Japan and loss of their class privileges after the Meiji Restoration, launched an uprising inspired by the failed Shinpūren rebellion three days earlier.\" The edge reads that sentence as: Meiji Restoration caused Akizuki rebellion, and nothing more.",
+  "dispute": null
+}

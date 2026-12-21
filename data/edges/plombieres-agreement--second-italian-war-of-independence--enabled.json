@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "plombieres-agreement--second-italian-war-of-independence--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Plombières Agreement\", revision 1379015133"
+    }
+  ],
+  "from": "plombieres-agreement",
+  "to": "second-italian-war-of-independence",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Plombières Agreement\" (revision 1379015133) says: \"Based on limited available evidence, there have been disputes on the details of what was agreed upon at the meeting, but as years passed it became apparent that the agreement had opened the way for the Franco-Piedmontese military alliance [fr], on 28 January 1859, and for the Second Italian War of Independence that became a vital step towards Italian unification, which was achieved within a decade of the agreement.\" The edge reads that sentence as: Plombières Agreement made Second Italian War of Independence possible, and nothing more.",
+  "dispute": null
+}

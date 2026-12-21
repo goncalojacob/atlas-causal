@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "wars-of-the-three-kingdoms--execution-of-charles-i-of-england--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Wars of the Three Kingdoms\", revision 1380576349"
+    }
+  ],
+  "from": "wars-of-the-three-kingdoms",
+  "to": "execution-of-charles-i-of-england",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Wars of the Three Kingdoms\" (revision 1380576349) says: \"They resulted in the execution of Charles I, the abolition of monarchy, and founding of the Commonwealth of England, a unitary state which controlled the British Isles until the Stuart Restoration in 1660.\" The edge reads that sentence as: Wars of the Three Kingdoms caused Execution of Charles I of England, and nothing more.",
+  "dispute": null
+}

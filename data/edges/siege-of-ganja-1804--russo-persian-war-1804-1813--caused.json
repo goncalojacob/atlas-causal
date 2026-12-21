@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-ganja-1804--russo-persian-war-1804-1813--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Ganja (1804)\", revision 1370741420"
+    }
+  ],
+  "from": "siege-of-ganja-1804",
+  "to": "russo-persian-war-1804-1813",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Ganja (1804)\" (revision 1370741420) says: \"The siege of Ganja (Persian: نبرد گنجه) or assault on Ganja or storming of Ganja (Russian: Штурм Гянджи) was the result of a Russian offensive in the South Caucasus intended to conquer the Ganja Khanate of Qajar Iran, which contributed to the escalation of the Russo-Persian War (1804–1813).\" The edge reads that sentence as: Siege of Ganja (1804) caused Russo-Persian War (1804–1813), and nothing more.",
+  "dispute": null
+}

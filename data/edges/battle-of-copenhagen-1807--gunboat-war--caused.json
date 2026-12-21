@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-copenhagen-1807--gunboat-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Copenhagen (1807)\", revision 1371917949"
+    }
+  ],
+  "from": "battle-of-copenhagen-1807",
+  "to": "gunboat-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Copenhagen (1807)\" (revision 1371917949) says: \"The battle led to the outbreak of the Anglo-Danish Gunboat War, and the Anglo-Russian War of 1807–1812.\" The edge reads that sentence as: Battle of Copenhagen (1807) caused Gunboat War, and nothing more.",
+  "dispute": null
+}

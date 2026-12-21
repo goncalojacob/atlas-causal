@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-the-volturno--siege-of-gaeta-1860-1861--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Gaeta (1860–1861)\", revision 1370741360"
+    }
+  ],
+  "from": "battle-of-the-volturno",
+  "to": "siege-of-gaeta-1860-1861",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Gaeta (1860–1861)\" (revision 1370741360) says: \"However, after Capua was lost to the Garibaldines in the aftermath of the battle of the Volturnus (October), he and his wife Marie Sophie took refuge in the strong coastal fortress of Gaeta.\" The edge reads that sentence as: Battle of the Volturno caused Siege of Gaeta (1860–1861), and nothing more.",
+  "dispute": null
+}

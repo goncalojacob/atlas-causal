@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "second-anglo-mysore-war--treaty-of-mangalore--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Tellicherry\", revision 1370590802"
+    }
+  ],
+  "from": "second-anglo-mysore-war",
+  "to": "treaty-of-mangalore",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Tellicherry\" (revision 1370590802) says: \"In December 1789, after five years of diplomatic wrangling about the terms of the Treaty of Mangalore that had ended the Second Anglo-Mysore War, Tipu Sultan, the ruler of Mysore, again declared war on the British East India Company and their allies in Southern India.\" The edge reads that sentence as: Second Anglo-Mysore War caused Treaty of Mangalore, and nothing more.",
+  "dispute": null
+}

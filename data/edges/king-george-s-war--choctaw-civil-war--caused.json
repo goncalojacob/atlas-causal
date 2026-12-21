@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "king-george-s-war--choctaw-civil-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Choctaw Civil War\", revision 1374108685"
+    }
+  ],
+  "from": "king-george-s-war",
+  "to": "choctaw-civil-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Choctaw Civil War\" (revision 1374108685) says: \"The Western Division was also running critically low on supplies, as the end of King George's War (1744–1748) had reduced the British need to undermine French Louisiana; according to one anecdote given by a British trader, the Western Division was so short on ammunition they were resorting to firing glass beads.\" The edge reads that sentence as: King George's War caused Choctaw Civil War, and nothing more.",
+  "dispute": null
+}

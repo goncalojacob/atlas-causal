@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-zenta--treaty-of-karlowitz--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Great Turkish War\", revision 1377330442"
+    }
+  ],
+  "from": "battle-of-zenta",
+  "to": "treaty-of-karlowitz",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Great Turkish War\" (revision 1377330442) says: \"Only when the Ottomans suffered yet another disastrous battle at the Battle of Zenta in 1697 did they sue for peace; the resulting Treaty of Karlowitz in 1699 secured territories, the rest of Hungary and overlordship of Transylvania for the Austrians.\" The edge reads that sentence as: Battle of Zenta caused Treaty of Karlowitz, and nothing more.",
+  "dispute": null
+}

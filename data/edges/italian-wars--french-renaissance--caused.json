@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "italian-wars--french-renaissance--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"French Renaissance\", revision 1381241918"
+    }
+  ],
+  "from": "italian-wars",
+  "to": "french-renaissance",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"French Renaissance\" (revision 1381241918) says: \"In the late 15th century, the French invasion of Italy and the proximity of the vibrant Burgundy court (with its Flemish connections) brought the French into contact with the goods, paintings, and the creative spirit of the Northern and Italian Renaissance, and the initial artistic changes in France were often carried out by Italian and Flemish artists, such as Jean Clouet and his son François Clouet and the Italians Rosso Fiorentino, Francesco Primaticcio and Niccolò dell'Abbate of the first School of Fontainebleau (from 1531).\" The edge reads that sentence as: Italian Wars caused French Renaissance, and nothing more.",
+  "dispute": null
+}

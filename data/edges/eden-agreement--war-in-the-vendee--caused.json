@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "eden-agreement--war-in-the-vendee--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Eden Agreement\", revision 1362634990"
+    }
+  ],
+  "from": "eden-agreement",
+  "to": "war-in-the-vendee",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Eden Agreement\" (revision 1362634990) says: \"Also, some contemporary French critics consider the effects of the Treaty as one of the main causes of the War in the Vendée.\" The edge reads that sentence as: Eden Agreement caused War in the Vendée, and nothing more.",
+  "dispute": null
+}

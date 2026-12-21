@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "siege-of-buda-1541--battle-of-algiers-1541--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Buda (1541)\", revision 1373785650"
+    }
+  ],
+  "from": "siege-of-buda-1541",
+  "to": "battle-of-algiers-1541",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Buda (1541)\" (revision 1373785650) says: \"Thirsty for revenge, he departed for an expedition against Algiers, which also ended in a sound defeat for the Habsburgs.\" The edge reads that sentence as: Siege of Buda (1541) caused Battle of Algiers (1541), and nothing more.",
+  "dispute": null
+}

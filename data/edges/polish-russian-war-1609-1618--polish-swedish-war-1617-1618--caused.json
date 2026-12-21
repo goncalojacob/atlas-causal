@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "polish-russian-war-1609-1618--polish-swedish-war-1617-1618--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Polish–Swedish War (1617–1618)\", revision 1378194572"
+    }
+  ],
+  "from": "polish-russian-war-1609-1618",
+  "to": "polish-swedish-war-1617-1618",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Polish–Swedish War (1617–1618)\" (revision 1378194572) says: \"Sigismund even considered another campaign in Sweden, but failed to do so, due to the ongoing war with Russia.\" The edge reads that sentence as: Polish–Russian War (1609–1618) caused Polish–Swedish War (1617–1618), and nothing more.",
+  "dispute": null
+}

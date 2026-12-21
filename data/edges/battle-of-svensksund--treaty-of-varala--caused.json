@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-svensksund--treaty-of-varala--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Svensksund\", revision 1381657975"
+    }
+  ],
+  "from": "battle-of-svensksund",
+  "to": "treaty-of-varala",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Svensksund\" (revision 1381657975) says: \"This defeat encouraged Russia to negotiate with Sweden, eventually signing the Treaty of Värälä on 14 August 1790.\" The edge reads that sentence as: Battle of Svensksund caused Treaty of Värälä, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "hungarian-revolution-of-1848--vienna-uprising--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Revolutions of 1848\", revision 1379173550"
+    }
+  ],
+  "from": "hungarian-revolution-of-1848",
+  "to": "vienna-uprising",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Revolutions of 1848\" (revision 1379173550) says: \"The beginning of the Hungarian War of Independence on 11 September led to the Vienna Uprising in October, during which radicals occupied the city for three weeks, until they were crushed by the forces of Jelačić and Windisch-Grätz on 31 October.\" The edge reads that sentence as: Hungarian Revolution of 1848 caused Vienna Uprising, and nothing more.",
+  "dispute": null
+}

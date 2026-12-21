@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "war-of-the-fifth-coalition--walcheren-campaign--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"War of the Fifth Coalition\", revision 1371442339"
+    }
+  ],
+  "from": "war-of-the-fifth-coalition",
+  "to": "walcheren-campaign",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"War of the Fifth Coalition\" (revision 1371442339) says: \"In July 1809, the British launched the Walcheren Campaign in the Netherlands to relieve the pressure on the Austrians and to weaken French naval power.\" The edge reads that sentence as: Walcheren Campaign was a response to War of the Fifth Coalition, and nothing more.",
+  "dispute": null
+}

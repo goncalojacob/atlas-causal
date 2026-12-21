@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-revolution--1798-revolt-of-the-alfaiates--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"1798 Revolt of the Alfaiates\", revision 1375770643"
+    }
+  ],
+  "from": "french-revolution",
+  "to": "1798-revolt-of-the-alfaiates",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"1798 Revolt of the Alfaiates\" (revision 1375770643) says: \"The conspiracy, largely inspired by the events of the French Revolution, had three specific demands: “full independence, the creation of a republic, racial equality, and the complete abolition of slavery”.\" The edge reads that sentence as: French Revolution inspired 1798 Revolt of the Alfaiates, and nothing more.",
+  "dispute": null
+}

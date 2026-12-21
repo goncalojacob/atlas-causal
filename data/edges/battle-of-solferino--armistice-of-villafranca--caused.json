@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-solferino--armistice-of-villafranca--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Second Italian War of Independence\", revision 1380954269"
+    }
+  ],
+  "from": "battle-of-solferino",
+  "to": "armistice-of-villafranca",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Second Italian War of Independence\" (revision 1380954269) says: \"The Austrians were defeated at the Battle of Magenta on 4 June and pushed back to Lombardy, where the Franco-Sardinian victory at the Battle of Solferino on 24 June resulted in the end of the war and the signing of the Armistice of Villafranca on 12 July.\" The edge reads that sentence as: Battle of Solferino caused Armistice of Villafranca, and nothing more.",
+  "dispute": null
+}

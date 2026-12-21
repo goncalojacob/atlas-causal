@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "the-fronde--siege-of-barcelona-1651--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Reapers' War\", revision 1380300624"
+    }
+  ],
+  "from": "the-fronde",
+  "to": "siege-of-barcelona-1651",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Reapers' War\" (revision 1380300624) says: \"Due to the ravages caused by the famine and the plague, the commitment made by Philip IV to respect the Catalan constitutions and institutions in 1644, and the outbreak of the Fronde conflict in France, the Spanish offensive was able to capture Barcelona in 1652 after a year of siege, bringing the Catalan capital under Spanish control again.\" The edge reads that sentence as: The Fronde made Siege of Barcelona (1651) possible, and nothing more.",
+  "dispute": null
+}

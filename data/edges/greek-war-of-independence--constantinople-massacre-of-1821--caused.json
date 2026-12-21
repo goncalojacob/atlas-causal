@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "greek-war-of-independence--constantinople-massacre-of-1821--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Constantinople massacre of 1821\", revision 1381495203"
+    }
+  ],
+  "from": "greek-war-of-independence",
+  "to": "constantinople-massacre-of-1821",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Constantinople massacre of 1821\" (revision 1381495203) says: \"On 24 March 1821, after news that the Greek War of Independence broke out, Sultan Mahmud II sought to aggress on the Greeks and ordered his men to kill all of the Greek Orthodox inhabitants living in Constantinople, while also asking for a fatwa from the Sheikh-ul Islam, Hacı Halil Efendi to authorize them.\" The edge reads that sentence as: Greek War of Independence caused Constantinople massacre of 1821, and nothing more.",
+  "dispute": null
+}

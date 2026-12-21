@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-chillianwala--indian-rebellion-of-1857--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Chillianwala\", revision 1380269718"
+    }
+  ],
+  "from": "battle-of-chillianwala",
+  "to": "indian-rebellion-of-1857",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Chillianwala\" (revision 1380269718) says: \"The loss of British prestige at Chillianwala was one of the factors which contributed to the Indian Rebellion of 1857 some nine years later.\" The edge reads that sentence as: Battle of Chillianwala caused Indian Rebellion of 1857, and nothing more.",
+  "dispute": null
+}

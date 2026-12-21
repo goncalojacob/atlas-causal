@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "constitution-of-belgium--constitution-of-the-ottoman-empire--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Constitution of the Ottoman Empire\", revision 1371626139"
+    }
+  ],
+  "from": "constitution-of-belgium",
+  "to": "constitution-of-the-ottoman-empire",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Constitution of the Ottoman Empire\" (revision 1371626139) says: \"Johann Strauss, author of \"A Constitution for a Multilingual Empire: Translations of the Kanun-ı Esasi and Other Official Texts into Minority Languages\", wrote that the Constitution of Belgium and the Constitution of Prussia (1850) \"seem to have influenced the Ottoman Constitution\".\" The edge reads that sentence as: Constitution of Belgium inspired Constitution of the Ottoman Empire, and nothing more.",
+  "dispute": null
+}

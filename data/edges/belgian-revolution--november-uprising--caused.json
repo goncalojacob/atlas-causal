@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "belgian-revolution--november-uprising--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"November Uprising\", revision 1378564588"
+    }
+  ],
+  "from": "belgian-revolution",
+  "to": "november-uprising",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"November Uprising\" (revision 1378564588) says: \"The final spark that ignited Warsaw was a Russian plan to use the Polish Army to suppress France's July Revolution and the Belgian Revolution, in clear violation of the Polish constitution.\" The edge reads that sentence as: Belgian Revolution caused November Uprising, and nothing more.",
+  "dispute": null
+}

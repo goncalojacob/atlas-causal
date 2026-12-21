@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-forts-jackson-and-st-philip--capture-of-new-orleans--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Siege of Port Hudson\", revision 1376386878"
+    }
+  ],
+  "from": "battle-of-forts-jackson-and-st-philip",
+  "to": "capture-of-new-orleans",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Siege of Port Hudson\" (revision 1376386878) says: \"From the mouth of the river, a fleet commanded by Flag Officer David G. Farragut fought its way through Confederate fortifications in the Battle of Forts Jackson and St. Philip, resulting in the capture of New Orleans.\" The edge reads that sentence as: Battle of Forts Jackson and St. Philip caused Capture of New Orleans, and nothing more.",
+  "dispute": null
+}

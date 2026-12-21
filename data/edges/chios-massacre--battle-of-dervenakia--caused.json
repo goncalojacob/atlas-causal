@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "chios-massacre--battle-of-dervenakia--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Dervenakia\", revision 1381235047"
+    }
+  ],
+  "from": "chios-massacre",
+  "to": "battle-of-dervenakia",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Dervenakia\" (revision 1381235047) says: \"Earlier that year, the Ottomans had committed the Chios Massacre, and refugees from Chios had brought vivid tales of the murder, rape and enslavement committed on Chios to the mainland; the news of Dramali Pasha's advance created panic all over the Morea.\" The edge reads that sentence as: Chios massacre caused Battle of Dervenakia, and nothing more.",
+  "dispute": null
+}

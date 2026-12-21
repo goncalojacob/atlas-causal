@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-canton-1857--treaty-of-tientsin--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Canton (1857)\", revision 1370436104"
+    }
+  ],
+  "from": "battle-of-canton-1857",
+  "to": "treaty-of-tientsin",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Canton (1857)\" (revision 1370436104) says: \"Partly due to the battle and subsequent occupation – the Chinese wanted to avoid a repeat of the battle in Beijing – the Treaty of Tientsin was signed on 26 June 1858, ending the Second Opium War.\" The edge reads that sentence as: Battle of Canton (1857) caused Treaty of Tientsin, and nothing more.",
+  "dispute": null
+}

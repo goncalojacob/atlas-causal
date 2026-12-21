@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "congress-of-paris-1856--treaty-of-paris-1856--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Crimean War\", revision 1379651110"
+    }
+  ],
+  "from": "congress-of-paris-1856",
+  "to": "treaty-of-paris-1856",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Crimean War\" (revision 1379651110) says: \"Peace negotiations at the Congress of Paris resulted in the signing of the Treaty of Paris on 30 March 1856.\" The edge reads that sentence as: Congress of Paris (1856) caused Treaty of Paris (1856), and nothing more.",
+  "dispute": null
+}

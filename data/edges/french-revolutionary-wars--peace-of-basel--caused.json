@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-revolutionary-wars--peace-of-basel--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Era de Francia\", revision 1382158037"
+    }
+  ],
+  "from": "french-revolutionary-wars",
+  "to": "peace-of-basel",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Era de Francia\" (revision 1382158037) says: \"In the history of the Dominican Republic, the period of Era de Francia ('Era of France', 'French Era', 'Age of France' or 'French Period') occurred in 1795 when France acquired the Captaincy General of Santo Domingo, annexed it into Saint-Domingue and briefly came to acquire the whole island of Hispaniola by the way of the Treaty of Basel, allowing Spain to cede the eastern province as a consequence of the French Revolutionary Wars.\" The edge reads that sentence as: French Revolutionary Wars caused Peace of Basel, and nothing more.",
+  "dispute": null
+}

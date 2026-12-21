@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-nordlingen-1634--peace-of-prague-1635--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Franco-Spanish War (1635–1659)\", revision 1377785411"
+    }
+  ],
+  "from": "battle-of-nordlingen-1634",
+  "to": "peace-of-prague-1635",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Franco-Spanish War (1635–1659)\" (revision 1377785411) says: \"Imperial-Spanish victory at Nördlingen in September 1634 forced the Swedes to abandon southern Germany, and most of their German allies made peace with Ferdinand II at Prague in April 1635.\" The edge reads that sentence as: Battle of Nördlingen (1634) caused Peace of Prague (1635), and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "white-lotus-rebellion--eight-trigrams-uprising-of-1813--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"White Lotus Rebellion\", revision 1379684328"
+    }
+  ],
+  "from": "white-lotus-rebellion",
+  "to": "eight-trigrams-uprising-of-1813",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"White Lotus Rebellion\" (revision 1379684328) says: \"The White Lotus continued to be active, and it might have influenced the next major domestic rebellion, the Eight Trigrams uprising of 1813.\" The edge reads that sentence as: White Lotus Rebellion inspired Eight Trigrams uprising of 1813, and nothing more.",
+  "dispute": null
+}

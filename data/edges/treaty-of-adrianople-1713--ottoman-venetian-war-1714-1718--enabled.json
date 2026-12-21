@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "treaty-of-adrianople-1713--ottoman-venetian-war-1714-1718--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Ottoman–Venetian War (1714–1718)\", revision 1381565988"
+    }
+  ],
+  "from": "treaty-of-adrianople-1713",
+  "to": "ottoman-venetian-war-1714-1718",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Ottoman–Venetian War (1714–1718)\" (revision 1381565988) says: \"This victory encouraged the Ottoman leadership and after the Russo-Turkish Treaty of Adrianople in June 1713, the way was open for an attack on Venice.\" The edge reads that sentence as: Treaty of Adrianople (1713) made Ottoman–Venetian War (1714–1718) possible, and nothing more.",
+  "dispute": null
+}

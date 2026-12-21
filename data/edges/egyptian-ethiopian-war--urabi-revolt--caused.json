@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "egyptian-ethiopian-war--urabi-revolt--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Egyptian–Ethiopian War\", revision 1379697506"
+    }
+  ],
+  "from": "egyptian-ethiopian-war",
+  "to": "urabi-revolt",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Egyptian–Ethiopian War\" (revision 1379697506) says: \"Resentment over the defeat contributed to the general dissatisfaction with Tewfik Pasha, whom the Great Powers selected as Isma'il's successor, provoking the Orabi Revolt against the monarchy.\" The edge reads that sentence as: Egyptian–Ethiopian War caused Urabi revolt, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-revolution--irish-rebellion-of-1798--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Revolutions of 1848\", revision 1379173550"
+    }
+  ],
+  "from": "french-revolution",
+  "to": "irish-rebellion-of-1798",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Revolutions of 1848\" (revision 1379173550) says: \"In Ireland, a current of nationalist, egalitarian and radicalist republicanism, inspired by the French Revolution, had been present since the 1790s –  being expressed initially in the Irish Rebellion of 1798.\" The edge reads that sentence as: French Revolution inspired Irish Rebellion of 1798, and nothing more.",
+  "dispute": null
+}

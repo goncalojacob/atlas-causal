@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "congo-crisis--portuguese-colonial-war-1961-1974--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Congo Crisis\", revision 1373847824"
+    }
+  ],
+  "from": "congo-crisis",
+  "to": "portuguese-colonial-war-1961-1974",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Congo Crisis\" (revision 1373847824) says: \"The turmoil of the Congo Crisis destabilised Central Africa and helped to ignite the Portuguese Colonial War, especially the war of independence in neighbouring Angola.\" The edge reads that sentence as: Congo Crisis caused The Portuguese Colonial War, and nothing more.",
+  "dispute": null
+}

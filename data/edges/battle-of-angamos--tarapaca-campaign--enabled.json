@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-angamos--tarapaca-campaign--enabled",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Angamos\", revision 1378713943"
+    }
+  ],
+  "from": "battle-of-angamos",
+  "to": "tarapaca-campaign",
+  "type": "enabled",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Angamos\" (revision 1378713943) says: \"It allowed to prepare the invasion of the Tarapacá department, carried out on early November.\" The edge reads that sentence as: Battle of Angamos made Tarapacá campaign possible, and nothing more.",
+  "dispute": null
+}

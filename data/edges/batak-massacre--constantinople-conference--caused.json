@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "batak-massacre--constantinople-conference--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Boyadzhik massacre\", revision 1358602723"
+    }
+  ],
+  "from": "batak-massacre",
+  "to": "constantinople-conference",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Boyadzhik massacre\" (revision 1358602723) says: \"In his description of the April Uprising, American writer Justin McCarthy confuses the much smaller and unrelated \"Boyadzhik massacre\" (spelled \"Boajic\") with the biggest Ottoman atrocity committed at Batak, which caused an enormous public outcry in Europe (dubbed \"The Bulgarian Horrors\") and led to the Bulgarian autonomy proposal of 1876.\" The edge reads that sentence as: Batak massacre caused Constantinople Conference, and nothing more.",
+  "dispute": null
+}

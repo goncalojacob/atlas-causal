@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "battle-of-hubbardton--battle-of-bennington--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Battle of Hubbardton\", revision 1370443318"
+    }
+  ],
+  "from": "battle-of-hubbardton",
+  "to": "battle-of-bennington",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Battle of Hubbardton\" (revision 1370443318) says: \"Though many Americans were taken prisoner and marched back to Fort Ticonderoga, the main body of Saint Clair's troops escaped, which led to American successes at the Battle of Bennington and Battles of Saratoga.\" The edge reads that sentence as: Battle of Hubbardton caused Battle of Bennington, and nothing more.",
+  "dispute": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "great-depression--japanese-invasion-of-manchuria--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Japanese invasion of Manchuria\", revision 1377456144"
+    }
+  ],
+  "from": "great-depression",
+  "to": "japanese-invasion-of-manchuria",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Japanese invasion of Manchuria\" (revision 1377456144) says: \"The conquest of Manchuria, a land rich in natural resources, was widely seen as an economic \"lifeline\" to save Japan from the effects of the Great Depression, generating much public support.\" The edge reads that sentence as: Japanese invasion of Manchuria was a response to Great Depression, and nothing more.",
+  "dispute": null
+}

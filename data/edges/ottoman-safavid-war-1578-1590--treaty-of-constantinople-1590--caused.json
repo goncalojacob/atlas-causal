@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "ottoman-safavid-war-1578-1590--treaty-of-constantinople-1590--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Ottoman–Safavid War (1578–1590)\", revision 1380235227"
+    }
+  ],
+  "from": "ottoman-safavid-war-1578-1590",
+  "to": "treaty-of-constantinople-1590",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Ottoman–Safavid War (1578–1590)\" (revision 1380235227) says: \"A peace of Constantinople was concluded on 21 March 1590, in which the Safavids were forced to confirm these Ottoman conquests, as well as promising to end Shiite propaganda in Ottoman territories and persecution of Sunnis in its own lands.\" The edge reads that sentence as: Ottoman–Safavid War (1578–1590) caused Treaty of Constantinople (1590), and nothing more.",
+  "dispute": null
+}

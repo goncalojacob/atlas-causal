@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "arab-spring--2011-bahraini-uprising--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"2011 Bahraini uprising\", revision 1374892677"
+    }
+  ],
+  "from": "arab-spring",
+  "to": "2011-bahraini-uprising",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"2011 Bahraini uprising\" (revision 1374892677) says: \"The protests were inspired by the unrest of the 2011 Arab Spring and protests in Tunisia and Egypt and escalated to daily clashes after the Bahraini government repressed the revolt with the support of the Gulf Cooperation Council's Peninsula Shield Force.\" The edge reads that sentence as: Arab Spring inspired 2011 Bahraini uprising, and nothing more.",
+  "dispute": null
+}
