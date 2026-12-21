@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q16537278",
+  "wikipedia": {
+    "en": "Battle of Herat (1598)"
+  },
   "sitelinks": {
     "count": 8,
     "on": "2026-10-29"
-  },
-  "wikipedia": {
-    "en": "Battle of Herat (1598)"
   },
   "sources": [
     {
@@ -52,6 +52,7 @@
   "place": "herat",
   "region": null,
   "regionNote": null,
+  "parent": "persian-uzbek-wars",
   "category": "war",
   "actors": []
 }

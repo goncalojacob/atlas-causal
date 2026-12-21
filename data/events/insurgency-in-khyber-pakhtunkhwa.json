@@ -61,6 +61,7 @@
   "place": "federally-administered-tribal-areas",
   "region": "asia",
   "regionNote": "The Wikidata import wrote this lane, derived from its own point. This event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "war-on-terror",
   "category": "war",
   "actors": [
     {

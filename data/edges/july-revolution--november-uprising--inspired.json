@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "july-revolution--november-uprising--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"July Revolution\", revision 1379395873"
+    }
+  ],
+  "from": "july-revolution",
+  "to": "november-uprising",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"July Revolution\" (revision 1379395873) says: \"The example of the July Revolution also inspired unsuccessful revolutions in Italy and the November Uprising in Poland.\" The edge reads that sentence as: July Revolution inspired November Uprising, and nothing more.",
+  "dispute": null
+}

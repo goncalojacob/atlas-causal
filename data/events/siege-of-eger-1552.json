@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q3321519",
-  "sitelinks": {
-    "count": 19,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q3321519",
   "wikipedia": {
     "en": "Siege of Eger (1552)",
     "pt": "Cerco de Eger (1552)"
+  },
+  "sitelinks": {
+    "count": 19,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "eger",
   "region": null,
   "regionNote": null,
+  "parent": "habsburg-ottoman-war-of-1551-1562",
   "category": "war",
   "actors": []
 }

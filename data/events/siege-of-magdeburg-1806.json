@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q3485939",
-  "sitelinks": {
-    "count": 6,
-    "on": "2026-10-31"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q3485939",
   "wikipedia": {
     "en": "Siege of Magdeburg (1806)",
     "pt": "Cerco de Magdeburgo (1806)"
+  },
+  "sitelinks": {
+    "count": 6,
+    "on": "2026-10-31"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "magdeburg",
   "region": null,
   "regionNote": null,
+  "parent": "war-of-the-fourth-coalition",
   "category": "war",
   "actors": []
 }

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-17",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q205422",
-  "sitelinks": {
-    "count": 49,
-    "on": "2026-10-17"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q205422",
   "wikipedia": {
     "en": "Battle of the Little Bighorn",
     "pt": "Batalha de Little Bighorn"
+  },
+  "sitelinks": {
+    "count": 49,
+    "on": "2026-10-17"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "little-bighorn-river",
   "region": null,
   "regionNote": null,
+  "parent": "great-sioux-war-of-1876",
   "category": "war",
   "actors": []
 }

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q698045",
-  "sitelinks": {
-    "count": 22,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q698045",
   "wikipedia": {
     "en": "Sack of Magdeburg",
     "pt": "Saque de Magdeburgo"
+  },
+  "sitelinks": {
+    "count": 22,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -55,6 +55,7 @@
   "place": "magdeburg",
   "region": null,
   "regionNote": null,
+  "parent": "swedish-intervention-in-the-thirty-years-war",
   "category": "war",
   "actors": []
 }

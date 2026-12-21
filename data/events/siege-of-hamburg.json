@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-30",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q7510071",
+  "wikipedia": {
+    "en": "Siege of Hamburg"
+  },
   "sitelinks": {
     "count": 7,
     "on": "2026-10-30"
-  },
-  "wikipedia": {
-    "en": "Siege of Hamburg"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "hamburg-q1055",
   "region": null,
   "regionNote": null,
+  "parent": "german-campaign-of-1813",
   "category": "war",
   "actors": []
 }

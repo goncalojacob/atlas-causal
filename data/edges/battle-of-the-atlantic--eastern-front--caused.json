@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "battle-of-the-atlantic--eastern-front--caused",
+  "kind": "edge",
+  "status": "retracted",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": "2026-12-21",
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Eastern Front (World War II)\", revision 1373107377"
+    }
+  ],
+  "from": "battle-of-the-atlantic",
+  "to": "eastern-front",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Eastern Front (World War II)\" (revision 1373107377) says: \"Meanwhile, Germany had been cut off from foreign trade for years by the time it invaded the USSR, was in the middle of two extended and costly theatres at air and sea that further limited production (Battle of the Atlantic and Defence of the Reich), and was forced to devote a large segment of its expenditures to goods the Soviets could cut back on (such as trucks) or which would never even be used against the Soviets (such as ships).\" The edge reads that sentence as: Battle of the Atlantic caused Eastern Front (World War II), and nothing more.",
+  "dispute": null,
+  "retraction": {
+    "on": "2026-12-21",
+    "reason": "M108: two readers were shown the two events in a random order with the sentence and asked which one the sentence presents as the cause. They did not both name this edge's start, so the direction or the link itself is not what the sentence states. The quote stays in this record; what is withdrawn is the claim that the article made the link."
+  }
+}

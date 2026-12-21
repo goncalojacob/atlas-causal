@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q2309898",
-  "sitelinks": {
-    "count": 28,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q2309898",
   "wikipedia": {
     "en": "Battle of Karánsebes",
     "pt": "Batalha de Karansebes"
+  },
+  "sitelinks": {
+    "count": 28,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "romania-q218",
   "region": null,
   "regionNote": null,
+  "parent": "austro-turkish-war-1788-1791",
   "category": "war",
   "actors": []
 }

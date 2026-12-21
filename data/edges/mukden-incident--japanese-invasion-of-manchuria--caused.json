@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "mukden-incident--japanese-invasion-of-manchuria--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Mukden incident\", revision 1379600986"
+    }
+  ],
+  "from": "mukden-incident",
+  "to": "japanese-invasion-of-manchuria",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Mukden incident\" (revision 1379600986) says: \"The Imperial Japanese Army accused Chinese dissidents of the act and responded with a full invasion that led to the occupation of Manchuria, in which Japan established its puppet state of Manchukuo five months later.\" The edge reads that sentence as: Mukden incident caused Japanese invasion of Manchuria, and nothing more.",
+  "dispute": null
+}

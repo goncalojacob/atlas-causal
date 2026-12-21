@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q3656346",
+  "wikipedia": {
+    "en": "Siege of Diriyah"
+  },
   "sitelinks": {
     "count": 6,
     "on": "2026-10-31"
-  },
-  "wikipedia": {
-    "en": "Siege of Diriyah"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "diriyah",
   "region": null,
   "regionNote": null,
+  "parent": "expedition-to-najd-1817-1818",
   "category": "war",
   "actors": []
 }

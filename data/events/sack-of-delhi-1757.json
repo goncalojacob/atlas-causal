@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q128996486",
+  "wikipedia": {
+    "en": "Sack of Delhi (1757)"
+  },
   "sitelinks": {
     "count": 6,
     "on": "2026-10-31"
-  },
-  "wikipedia": {
-    "en": "Sack of Delhi (1757)"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "delhi",
   "region": null,
   "regionNote": null,
+  "parent": "indian-campaign-of-ahmad-shah-durrani",
   "category": "war",
   "actors": []
 }

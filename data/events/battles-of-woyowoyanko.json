@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-11-02",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q1559790",
+  "wikipedia": {
+    "en": "Battles of Woyowoyanko"
+  },
   "sitelinks": {
     "count": 5,
     "on": "2026-11-02"
-  },
-  "wikipedia": {
-    "en": "Battles of Woyowoyanko"
   },
   "sources": [
     {
@@ -52,6 +52,7 @@
   "place": null,
   "region": "africa",
   "regionNote": "Lane written by the Wikidata import (named for this item in data/imports/wikidata-seeds.json): this event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "mandingo-wars",
   "category": "war",
   "actors": []
 }

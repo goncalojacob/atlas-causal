@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-17",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q2622890",
-  "sitelinks": {
-    "count": 19,
-    "on": "2026-10-17"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q2622890",
   "wikipedia": {
     "en": "Siege of Odawara (1590)",
     "pt": "Cerco de Odawara (1590)"
+  },
+  "sitelinks": {
+    "count": 19,
+    "on": "2026-10-17"
   },
   "sources": [
     {
@@ -55,6 +55,7 @@
   "place": "japan-q17",
   "region": null,
   "regionNote": null,
+  "parent": "sengoku-period",
   "category": "war",
   "actors": []
 }

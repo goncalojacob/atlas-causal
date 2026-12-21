@@ -59,6 +59,7 @@
   "place": "argentina-q414",
   "region": "americas",
   "regionNote": "The Wikidata import wrote this lane, working it out from the event's own point. The event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "operation-condor",
   "category": "revolution",
   "actors": [
     {

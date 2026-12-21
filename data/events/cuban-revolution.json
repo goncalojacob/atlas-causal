@@ -18,9 +18,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-09-05",
   "revised": "2026-09-16",
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -31,14 +28,17 @@
     ],
     "note": "A7: the span was 1959 alone, the day Havana fell, which put every action of the revolution's own fighting outside it. The cited article states its span in the infobox at the revision this record already cites, 1373305240 — \"26 July 1953 – 1 January 1959\" — and its lead names the same opening, the Moncada Barracks assault \"on 26 July 1953\". So the start is 1953 with that day; the end keeps the day it had. Nothing else is changed."
   },
-  "wikidata": "Q11264",
-  "sitelinks": {
-    "count": 85,
-    "on": "2026-09-05"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q11264",
   "wikipedia": {
     "en": "Cuban Revolution",
     "pt": "Revolução Cubana"
+  },
+  "sitelinks": {
+    "count": 85,
+    "on": "2026-09-05"
   },
   "sources": [
     {
@@ -68,6 +68,7 @@
   },
   "place": "havana",
   "region": "americas",
+  "parent": "cold-war",
   "actors": [
     {
       "actor": "cuba",

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "war-of-the-austrian-succession--seven-years-war--caused",
+  "kind": "edge",
+  "status": "retracted",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": "2026-12-21",
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"War of the Austrian Succession\", revision 1375907167"
+    }
+  ],
+  "from": "war-of-the-austrian-succession",
+  "to": "seven-years-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"War of the Austrian Succession\" (revision 1375907167) says: \"This led to the realignment known as the Diplomatic Revolution, and ultimately the outbreak of the Seven Years' War in 1756.\" The edge reads that sentence as: War of the Austrian Succession caused Seven Years' War, and nothing more.",
+  "dispute": null,
+  "retraction": {
+    "on": "2026-12-21",
+    "reason": "M108: two readers were shown the two events in a random order with the sentence and asked which one the sentence presents as the cause. They did not both name this edge's start, so the direction or the link itself is not what the sentence states. The quote stays in this record; what is withdrawn is the claim that the article made the link."
+  }
+}

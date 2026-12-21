@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "six-day-war--first-intifada--caused",
+  "kind": "edge",
+  "status": "retracted",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": "2026-12-21",
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"First Intifada\", revision 1378812902"
+    }
+  ],
+  "from": "six-day-war",
+  "to": "first-intifada",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"First Intifada\" (revision 1378812902) says: \"It was motivated by collective Palestinian frustration over Israel's military occupation of the West Bank and the Gaza Strip as it approached a twenty-year mark, having begun in the wake of the 1967 Arab–Israeli War.\" The edge reads that sentence as: Six-Day War caused First Intifada, and nothing more.",
+  "dispute": null,
+  "retraction": {
+    "on": "2026-12-21",
+    "reason": "M108: two readers were shown the two events in a random order with the sentence and asked which one the sentence presents as the cause. They did not both name this edge's start, so the direction or the link itself is not what the sentence states. The quote stays in this record; what is withdrawn is the claim that the article made the link."
+  }
+}

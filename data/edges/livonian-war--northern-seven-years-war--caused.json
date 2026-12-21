@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "livonian-war--northern-seven-years-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Livonian War\", revision 1376268115"
+    }
+  ],
+  "from": "livonian-war",
+  "to": "northern-seven-years-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Livonian War\" (revision 1376268115) says: \"This helped to precipitate the Northern Seven Years' War since in 1561, Frederick II had already protested against Swedish presence in Reval (Tallinn), claiming historical rights relating to Danish Estonia.\" The edge reads that sentence as: Livonian War caused Northern Seven Years' War, and nothing more.",
+  "dispute": null
+}

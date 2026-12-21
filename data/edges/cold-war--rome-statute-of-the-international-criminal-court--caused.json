@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "cold-war--rome-statute-of-the-international-criminal-court--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Rome Statute\", revision 1363920501"
+    }
+  ],
+  "from": "cold-war",
+  "to": "rome-statute-of-the-international-criminal-court",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Rome Statute\" (revision 1363920501) says: \"The geopolitical tensions of the Cold War also contributed to the delays.\" The edge reads that sentence as: Cold War caused Rome Statute of the International Criminal Court, and nothing more.",
+  "dispute": null
+}

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q783310",
+  "wikipedia": {
+    "en": "Orlov revolt"
+  },
   "sitelinks": {
     "count": 24,
     "on": "2026-10-28"
-  },
-  "wikipedia": {
-    "en": "Orlov revolt"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "peloponnese",
   "region": null,
   "regionNote": null,
+  "parent": "russo-turkish-war-1768-1774",
   "category": "revolution",
   "actors": []
 }

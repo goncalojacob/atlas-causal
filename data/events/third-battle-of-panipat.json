@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q1259218",
+  "wikipedia": {
+    "en": "Third Battle of Panipat"
+  },
   "sitelinks": {
     "count": 38,
     "on": "2026-10-28"
-  },
-  "wikipedia": {
-    "en": "Third Battle of Panipat"
   },
   "sources": [
     {
@@ -52,6 +52,7 @@
   "place": "panipat",
   "region": null,
   "regionNote": null,
+  "parent": "afghan-maratha-war",
   "category": "war",
   "actors": []
 }

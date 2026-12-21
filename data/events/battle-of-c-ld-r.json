@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q3652215",
+  "wikipedia": {
+    "en": "Battle of Çıldır"
+  },
   "sitelinks": {
     "count": 10,
     "on": "2026-10-29"
-  },
-  "wikipedia": {
-    "en": "Battle of Çıldır"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "c-ld-r",
   "region": null,
   "regionNote": null,
+  "parent": "ottoman-safavid-war-1578-1590",
   "category": "war",
   "actors": []
 }

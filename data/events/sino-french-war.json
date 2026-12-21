@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-15",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q706183",
-  "sitelinks": {
-    "count": 37,
-    "on": "2026-10-15"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q706183",
   "wikipedia": {
     "en": "Sino-French War",
     "pt": "Guerra Sino-Francesa"
+  },
+  "sitelinks": {
+    "count": 37,
+    "on": "2026-10-15"
   },
   "sources": [
     {
@@ -54,6 +54,10 @@
   "place": "china-q29520",
   "region": null,
   "regionNote": null,
+  "parent": [
+    "tonkin-campaign",
+    "french-conquest-of-vietnam"
+  ],
   "category": "war",
   "actors": []
 }

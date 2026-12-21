@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q3485964",
+  "wikipedia": {
+    "en": "Siege of Montpellier"
+  },
   "sitelinks": {
     "count": 5,
     "on": "2026-10-31"
-  },
-  "wikipedia": {
-    "en": "Siege of Montpellier"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "montpellier",
   "region": null,
   "regionNote": null,
+  "parent": "huguenot-rebellions",
   "category": "war",
   "actors": []
 }

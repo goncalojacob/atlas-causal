@@ -13,7 +13,7 @@
   ],
   "license": "CC-BY-SA-4.0",
   "created": "2026-11-02",
-  "revised": null,
+  "revised": "2026-12-21",
   "review": {
     "status": "draft",
     "flags": [
@@ -54,10 +54,7 @@
   "place": "sj-llands-odde",
   "region": null,
   "regionNote": null,
-  "parent": [
-    "english-wars-scandinavia",
-    "gunboat-war"
-  ],
+  "parent": "gunboat-war",
   "category": "war",
   "actors": []
 }

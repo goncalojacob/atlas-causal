@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q974166",
-  "sitelinks": {
-    "count": 19,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q974166",
   "wikipedia": {
     "en": "Battle of Montenotte",
     "pt": "Batalha de Montenotte"
+  },
+  "sitelinks": {
+    "count": 19,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "cairo-montenotte",
   "region": null,
   "regionNote": null,
+  "parent": "italian-campaign-of-1796-1797",
   "category": "war",
   "actors": []
 }

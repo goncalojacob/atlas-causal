@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q3799261",
+  "wikipedia": {
+    "en": "Radical War"
+  },
   "sitelinks": {
     "count": 5,
     "on": "2026-10-29"
-  },
-  "wikipedia": {
-    "en": "Radical War"
   },
   "sources": [
     {
@@ -54,5 +54,6 @@
   "place": "central-lowlands",
   "region": null,
   "regionNote": null,
+  "parent": "revolutions-during-the-1820s",
   "actors": []
 }

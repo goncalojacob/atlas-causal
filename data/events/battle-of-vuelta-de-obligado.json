@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q2890596",
-  "sitelinks": {
-    "count": 13,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q2890596",
   "wikipedia": {
     "en": "Battle of Vuelta de Obligado",
     "pt": "Batalha da Vuelta de Obligado"
+  },
+  "sitelinks": {
+    "count": 13,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "parana-river",
   "region": null,
   "regionNote": null,
+  "parent": "anglo-french-blockade-of-the-rio-de-la-plata",
   "category": "war",
   "actors": []
 }

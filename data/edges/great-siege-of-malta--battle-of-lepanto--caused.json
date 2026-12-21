@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "great-siege-of-malta--battle-of-lepanto--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Great Siege of Malta\", revision 1378836993"
+    }
+  ],
+  "from": "great-siege-of-malta",
+  "to": "battle-of-lepanto",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Great Siege of Malta\" (revision 1378836993) says: \"This example had a major impact, bringing together the kings of Europe in an alliance against the previously seemingly invincible Ottomans; the result was the vast union of forces against the Ottomans at the Battle of Lepanto six years later.\" The edge reads that sentence as: Great Siege of Malta caused Battle of Lepanto, and nothing more.",
+  "dispute": null
+}

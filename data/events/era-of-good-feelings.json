@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q5384794",
-  "sitelinks": {
-    "count": 11,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q5384794",
   "wikipedia": {
     "en": "Era of Good Feelings",
     "pt": "Era dos Bons Sentimentos"
+  },
+  "sitelinks": {
+    "count": 11,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -52,5 +52,6 @@
   "place": "united-states-q30",
   "region": null,
   "regionNote": null,
+  "parent": "antebellum-south",
   "actors": []
 }

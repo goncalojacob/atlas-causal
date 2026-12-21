@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-17",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q16931833",
+  "wikipedia": {
+    "en": "Siege of Laghouat"
+  },
   "sitelinks": {
     "count": 4,
     "on": "2026-10-17"
-  },
-  "wikipedia": {
-    "en": "Siege of Laghouat"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "laghouat",
   "region": null,
   "regionNote": null,
+  "parent": "french-conquest-of-algeria",
   "category": "war",
   "actors": []
 }

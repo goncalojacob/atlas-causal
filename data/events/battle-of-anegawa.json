@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q964983",
-  "sitelinks": {
-    "count": 22,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q964983",
   "wikipedia": {
     "en": "Battle of Anegawa",
     "pt": "Batalha de Anegawa"
+  },
+  "sitelinks": {
+    "count": 22,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "ane-river",
   "region": null,
   "regionNote": null,
+  "parent": "sengoku-period",
   "category": "war",
   "actors": []
 }

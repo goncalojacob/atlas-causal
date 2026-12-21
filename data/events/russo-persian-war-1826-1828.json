@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-17",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q1420115",
-  "sitelinks": {
-    "count": 40,
-    "on": "2026-10-17"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1420115",
   "wikipedia": {
     "en": "Russo-Persian War (1826–1828)",
     "pt": "Guerra Russo-Persa (1826–1828)"
+  },
+  "sitelinks": {
+    "count": 40,
+    "on": "2026-10-17"
   },
   "sources": [
     {
@@ -55,6 +55,7 @@
   "place": "south-caucasus",
   "region": null,
   "regionNote": null,
+  "parent": "russo-persian-wars",
   "category": "war",
   "actors": []
 }

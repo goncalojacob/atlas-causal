@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-17",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q7676213",
+  "wikipedia": {
+    "en": "Spanish–Taíno War of San Juan–Borikén"
+  },
   "sitelinks": {
     "count": 3,
     "on": "2026-10-17"
-  },
-  "wikipedia": {
-    "en": "Spanish–Taíno War of San Juan–Borikén"
   },
   "sources": [
     {
@@ -52,5 +52,6 @@
   "place": "island-of-puerto-rico",
   "region": null,
   "regionNote": null,
+  "parent": "indigenous-depopulation-of-the-greater-antilles",
   "actors": []
 }

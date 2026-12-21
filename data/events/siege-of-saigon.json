@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q1998999",
+  "wikipedia": {
+    "en": "Siege of Saigon"
+  },
   "sitelinks": {
     "count": 9,
     "on": "2026-10-29"
-  },
-  "wikipedia": {
-    "en": "Siege of Saigon"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "ho-chi-minh-city",
   "region": null,
   "regionNote": null,
+  "parent": "cochinchina-campaign",
   "category": "war",
   "actors": []
 }

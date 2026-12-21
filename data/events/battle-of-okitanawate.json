@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q2888011",
+  "wikipedia": {
+    "en": "Battle of Okitanawate"
+  },
   "sitelinks": {
     "count": 9,
     "on": "2026-10-29"
-  },
-  "wikipedia": {
-    "en": "Battle of Okitanawate"
   },
   "sources": [
     {
@@ -52,6 +52,7 @@
   "place": "shimabara-peninsula",
   "region": null,
   "regionNote": null,
+  "parent": "sengoku-period",
   "category": "war",
   "actors": []
 }

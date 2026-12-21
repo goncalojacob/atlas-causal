@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-11-01",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q28227623",
+  "wikipedia": {
+    "en": "White River War"
+  },
   "sitelinks": {
     "count": 5,
     "on": "2026-11-01"
-  },
-  "wikipedia": {
-    "en": "White River War"
   },
   "sources": [
     {
@@ -53,5 +53,6 @@
   "place": "white-river-green-river-tributary",
   "region": null,
   "regionNote": null,
+  "parent": "ute-wars",
   "actors": []
 }

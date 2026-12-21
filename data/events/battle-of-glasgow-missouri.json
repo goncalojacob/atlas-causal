@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-30",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q4871102",
+  "wikipedia": {
+    "en": "Battle of Glasgow, Missouri"
+  },
   "sitelinks": {
     "count": 6,
     "on": "2026-10-30"
-  },
-  "wikipedia": {
-    "en": "Battle of Glasgow, Missouri"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "glasgow-missouri",
   "region": null,
   "regionNote": null,
+  "parent": "price-s-missouri-expedition",
   "category": "war",
   "actors": []
 }

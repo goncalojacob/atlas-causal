@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-17",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q169598",
-  "sitelinks": {
-    "count": 24,
-    "on": "2026-10-17"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q169598",
   "wikipedia": {
     "en": "Honnō-ji Incident",
     "pt": "Incidente de Honnō-ji"
+  },
+  "sitelinks": {
+    "count": 24,
+    "on": "2026-10-17"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "kyoto",
   "region": null,
   "regionNote": null,
+  "parent": "sengoku-period",
   "category": "revolution",
   "actors": []
 }

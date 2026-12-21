@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-30",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q15094110",
-  "sitelinks": {
-    "count": 9,
-    "on": "2026-10-30"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q15094110",
   "wikipedia": {
     "en": "Abaza rebellion",
     "pt": "Rebelião de Abaza"
+  },
+  "sitelinks": {
+    "count": 9,
+    "on": "2026-10-30"
   },
   "sources": [
     {
@@ -54,5 +54,6 @@
   "place": "ottoman-empire-q12560",
   "region": null,
   "regionNote": null,
+  "parent": "celali-rebellions",
   "actors": []
 }

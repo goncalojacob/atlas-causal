@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q14940740",
+  "wikipedia": {
+    "en": "Uzbek invasion of Khorasan (1578)"
+  },
   "sitelinks": {
     "count": 5,
     "on": "2026-10-31"
-  },
-  "wikipedia": {
-    "en": "Uzbek invasion of Khorasan (1578)"
   },
   "sources": [
     {
@@ -51,5 +51,6 @@
   "place": "khorasan",
   "region": null,
   "regionNote": null,
+  "parent": "persian-uzbek-wars",
   "actors": []
 }

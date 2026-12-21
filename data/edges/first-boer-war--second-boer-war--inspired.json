@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "first-boer-war--second-boer-war--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"First Boer War\", revision 1379911011"
+    }
+  ],
+  "from": "first-boer-war",
+  "to": "second-boer-war",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"First Boer War\" (revision 1379911011) says: \"This defeat had such an impact that during the Second Boer War, one of the British slogans was \"Remember Majuba\".\" The edge reads that sentence as: First Boer War inspired Second Boer War, and nothing more.",
+  "dispute": null
+}

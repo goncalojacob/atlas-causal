@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "paris-peace-conference--world-war-ii--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Paris Peace Conference (1919–1920)\", revision 1371739974"
+    }
+  ],
+  "from": "paris-peace-conference",
+  "to": "world-war-ii",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Paris Peace Conference (1919–1920)\" (revision 1371739974) says: \"The arrangements made by this conference are considered one of the greatest watersheds of 20th century geopolitical history which would lead to World War II.\" The edge reads that sentence as: Paris Peace Conference (1919–1920) caused World War II, and nothing more.",
+  "dispute": null
+}

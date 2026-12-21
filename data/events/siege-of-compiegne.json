@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q668577",
-  "sitelinks": {
-    "count": 13,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q668577",
   "wikipedia": {
     "en": "Siege of Compiègne",
     "pt": "Cerco de Compiègne"
+  },
+  "sitelinks": {
+    "count": 13,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -55,6 +55,7 @@
   "place": "compiegne",
   "region": null,
   "regionNote": null,
+  "parent": "hundred-years-war-1415-1453",
   "category": "war",
   "actors": []
 }

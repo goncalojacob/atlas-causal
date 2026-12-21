@@ -55,6 +55,7 @@
   "place": null,
   "region": "europe",
   "regionNote": "The Wikidata import wrote this lane, from the lane named for this item in data/imports/wikidata-seeds.json. The event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "age-of-enlightenment",
   "category": "revolution",
   "actors": []
 }

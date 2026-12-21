@@ -65,6 +65,10 @@
   },
   "place": "iran",
   "region": "asia",
+  "parent": [
+    "iran-internal-crisis-2025-present",
+    "middle-eastern-crisis-2023-present"
+  ],
   "actors": [
     {
       "actor": "iran-persia",

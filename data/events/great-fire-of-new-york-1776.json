@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q2740393",
-  "sitelinks": {
-    "count": 18,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q2740393",
   "wikipedia": {
     "en": "Great Fire of New York (1776)",
     "pt": "Grande Incêndio de Nova Iorque (1776)"
+  },
+  "sitelinks": {
+    "count": 18,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -54,5 +54,6 @@
   "place": "new-york",
   "region": null,
   "regionNote": null,
+  "parent": "new-york-and-new-jersey-campaign",
   "actors": []
 }

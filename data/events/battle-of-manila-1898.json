@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q303176",
-  "sitelinks": {
-    "count": 7,
-    "on": "2026-10-31"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q303176",
   "wikipedia": {
     "en": "Battle of Manila (1898)",
     "pt": "Batalha de Manila (1898)"
+  },
+  "sitelinks": {
+    "count": 7,
+    "on": "2026-10-31"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "manila",
   "region": null,
   "regionNote": null,
+  "parent": "philippine-revolution",
   "category": "war",
   "actors": []
 }

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "decolonisation-of-asia--world-war-ii--caused",
+  "kind": "edge",
+  "status": "retracted",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": "2026-12-21",
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"World War II\", revision 1372726772"
+    }
+  ],
+  "from": "decolonisation-of-asia",
+  "to": "world-war-ii",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"World War II\" (revision 1372726772) says: \"In the wake of Europe's devastation, the influence of its great powers waned, triggering the decolonisation of Africa and of Asia.\" The edge reads that sentence as: Decolonisation of Asia caused World War II, and nothing more.",
+  "dispute": null,
+  "retraction": {
+    "on": "2026-12-21",
+    "reason": "M108: two readers were shown the two events in a random order with the sentence and asked which one the sentence presents as the cause. They did not both name this edge's start, so the direction or the link itself is not what the sentence states. The quote stays in this record; what is withdrawn is the claim that the article made the link."
+  }
+}

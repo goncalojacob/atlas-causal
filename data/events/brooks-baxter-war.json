@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q4975141",
-  "sitelinks": {
-    "count": 5,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q4975141",
   "wikipedia": {
     "en": "Brooks–Baxter War",
     "pt": "Guerra Brooks–Baxter"
+  },
+  "sitelinks": {
+    "count": 5,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -55,5 +55,6 @@
   "place": "little-rock-arkansas",
   "region": null,
   "regionNote": null,
+  "parent": "reconstruction-era",
   "actors": []
 }

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q1207310",
-  "sitelinks": {
-    "count": 25,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1207310",
   "wikipedia": {
     "en": "Battle of Orsha",
     "pt": "Batalha de Orsha"
+  },
+  "sitelinks": {
+    "count": 25,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "orsha",
   "region": null,
   "regionNote": null,
+  "parent": "lithuanian-muscovite-war-1512-1522",
   "category": "war",
   "actors": []
 }

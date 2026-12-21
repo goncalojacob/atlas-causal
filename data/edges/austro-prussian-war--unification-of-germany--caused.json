@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "austro-prussian-war--unification-of-germany--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Austro-Prussian War\", revision 1377702207"
+    }
+  ],
+  "from": "austro-prussian-war",
+  "to": "unification-of-germany",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Austro-Prussian War\" (revision 1377702207) says: \"It resulted in the abolition of the German Confederation and its partial replacement by the unification of all of the northern German states in the North German Confederation that excluded Austria and the other southern German states, a Kleindeutsches Reich.\" The edge reads that sentence as: Austro-Prussian War caused Unification of Germany, and nothing more.",
+  "dispute": null
+}

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q371409",
-  "sitelinks": {
-    "count": 12,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q371409",
   "wikipedia": {
     "en": "Battle of Stångebro",
     "pt": "Batalha de Stångebro"
+  },
+  "sitelinks": {
+    "count": 12,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "linkoping",
   "region": null,
   "regionNote": null,
+  "parent": "war-against-sigismund",
   "category": "war",
   "actors": []
 }

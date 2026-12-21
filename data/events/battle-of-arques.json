@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q2408921",
+  "wikipedia": {
+    "en": "Battle of Arques"
+  },
   "sitelinks": {
     "count": 10,
     "on": "2026-10-29"
-  },
-  "wikipedia": {
-    "en": "Battle of Arques"
   },
   "sources": [
     {
@@ -54,6 +54,10 @@
   "place": "arques-la-bataille",
   "region": null,
   "regionNote": null,
+  "parent": [
+    "war-of-the-three-henrys",
+    "anglo-spanish-war-1585-1604"
+  ],
   "category": "war",
   "actors": []
 }

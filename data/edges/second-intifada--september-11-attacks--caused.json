@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "second-intifada--september-11-attacks--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"September 11 attacks\", revision 1379360542"
+    }
+  ],
+  "from": "second-intifada",
+  "to": "september-11-attacks",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"September 11 attacks\" (revision 1379360542) says: \"In a 2002 manifesto, he listed multiple factors implied to have motivated 9/11, including U.S. support of Israel against Lebanon during their occupation of Southern Lebanon and Palestinians during the Second Intifada, support of the Philippines against Muslim militants, support of Russia against Muslim militants, and support of India against Muslim civilians in Kashmir.\" The edge reads that sentence as: Second Intifada caused September 11 attacks, and nothing more.",
+  "dispute": null
+}

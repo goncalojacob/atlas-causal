@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "world-war-i--new-deal--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"New Deal\", revision 1379744402"
+    }
+  ],
+  "from": "world-war-i",
+  "to": "new-deal",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"New Deal\" (revision 1379744402) says: \"Other leaders such as Hugh S. Johnson of the NRA took ideas from the Woodrow Wilson Administration, advocating techniques used to mobilize the economy for World War I. They brought ideas and experience from the government controls and spending of 1917–1918.\" The edge reads that sentence as: World War I inspired New Deal, and nothing more.",
+  "dispute": null
+}

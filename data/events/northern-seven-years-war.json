@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-16",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q158677",
-  "sitelinks": {
-    "count": 37,
-    "on": "2026-10-16"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q158677",
   "wikipedia": {
     "en": "Northern Seven Years' War",
     "pt": "Guerra Nórdica dos Sete Anos"
+  },
+  "sitelinks": {
+    "count": 37,
+    "on": "2026-10-16"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "scandinavia",
   "region": null,
   "regionNote": null,
+  "parent": "livonian-war",
   "category": "war",
   "actors": []
 }

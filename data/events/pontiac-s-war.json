@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-15",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q179077",
-  "sitelinks": {
-    "count": 23,
-    "on": "2026-10-15"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q179077",
   "wikipedia": {
     "en": "Pontiac's War",
     "pt": "Guerra de Pontiac"
+  },
+  "sitelinks": {
+    "count": 23,
+    "on": "2026-10-15"
   },
   "sources": [
     {
@@ -52,6 +52,7 @@
   "place": "great-lakes-region",
   "region": null,
   "regionNote": null,
+  "parent": "american-indian-wars",
   "category": "war",
   "actors": []
 }

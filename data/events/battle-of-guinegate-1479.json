@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q1456533",
+  "wikipedia": {
+    "en": "Battle of Guinegate (1479)"
+  },
   "sitelinks": {
     "count": 9,
     "on": "2026-10-29"
-  },
-  "wikipedia": {
-    "en": "Battle of Guinegate (1479)"
   },
   "sources": [
     {
@@ -52,6 +52,7 @@
   "place": "enguinegatte",
   "region": null,
   "regionNote": null,
+  "parent": "war-of-the-burgundian-succession",
   "category": "war",
   "actors": []
 }

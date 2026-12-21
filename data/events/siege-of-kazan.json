@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-16",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q2670327",
+  "wikipedia": {
+    "en": "Siege of Kazan"
+  },
   "sitelinks": {
     "count": 17,
     "on": "2026-10-16"
-  },
-  "wikipedia": {
-    "en": "Siege of Kazan"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "kazan",
   "region": null,
   "regionNote": null,
+  "parent": "russo-kazan-wars",
   "category": "war",
   "actors": []
 }

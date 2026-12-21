@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-15",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q1106847",
-  "sitelinks": {
-    "count": 10,
-    "on": "2026-10-15"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1106847",
   "wikipedia": {
     "en": "Portuguese conquest of Hormuz",
     "pt": "Conquista de Ormuz"
+  },
+  "sitelinks": {
+    "count": 10,
+    "on": "2026-10-15"
   },
   "sources": [
     {
@@ -52,6 +52,7 @@
   "place": "hormuz-island",
   "region": null,
   "regionNote": null,
+  "parent": "portuguese-safavid-wars",
   "category": "war",
   "actors": []
 }

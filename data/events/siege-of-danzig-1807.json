@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q901954",
-  "sitelinks": {
-    "count": 17,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q901954",
   "wikipedia": {
     "en": "Siege of Danzig (1807)",
     "pt": "Cerco de Danzigue (1807)"
+  },
+  "sitelinks": {
+    "count": 17,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -55,6 +55,7 @@
   "place": "gdansk",
   "region": null,
   "regionNote": null,
+  "parent": "war-of-the-fourth-coalition",
   "category": "war",
   "actors": []
 }
