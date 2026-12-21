@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "battles-of-lexington-and-concord--american-revolution--caused",
   "kind": "edge",
-  "status": "active",
+  "status": "retracted",
   "supersededBy": null,
   "aliases": [],
   "authors": [
@@ -13,7 +13,7 @@
   ],
   "license": "CC-BY-SA-4.0",
   "created": "2026-12-21",
-  "revised": null,
+  "revised": "2026-12-21",
   "review": {
     "status": "draft",
     "flags": [
@@ -36,5 +36,9 @@
   "type": "caused",
   "confidence": "probable",
   "explanation": "The English Wikipedia article \"American Revolution\" (revision 1378206757) says: \"The British attempted to disarm the colonists, resulting in the Battles of Lexington and Concord, starting the Revolutionary War.\" The edge reads that sentence as: Battles of Lexington and Concord caused American Revolution, and nothing more.",
-  "dispute": null
+  "dispute": null,
+  "retraction": {
+    "on": "2026-12-21",
+    "reason": "M108: two readers were shown the two events in a random order with the sentence and asked which one the sentence presents as the cause. They did not both name this edge's start, so the direction or the link itself is not what the sentence states. The quote stays in this record; what is withdrawn is the claim that the article made the link."
+  }
 }

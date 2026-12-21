@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "sack-of-delhi-1757--battle-of-plassey--enabled",
   "kind": "edge",
-  "status": "active",
+  "status": "retracted",
   "supersededBy": null,
   "aliases": [],
   "authors": [
@@ -13,7 +13,7 @@
   ],
   "license": "CC-BY-SA-4.0",
   "created": "2026-12-21",
-  "revised": null,
+  "revised": "2026-12-21",
   "review": {
     "status": "draft",
     "flags": [
@@ -36,5 +36,9 @@
   "type": "enabled",
   "confidence": "probable",
   "explanation": "The English Wikipedia article \"Battle of Plassey\" (revision 1370586228) says: \"The victory was made possible by the betrayal of Mir Jafar, Nawab Siraj-ud-Daulah's commander in chief, as well as much of the Bengal Subah's armies being earlier committed against an Afghan invasion led by Ahmad Shah Durrani against the Mughal Empire.\" The edge reads that sentence as: Sack of Delhi (1757) made Battle of Plassey possible, and nothing more.",
-  "dispute": null
+  "dispute": null,
+  "retraction": {
+    "on": "2026-12-21",
+    "reason": "M108: two readers were shown the two events in a random order with the sentence and asked which one the sentence presents as the cause. They did not both name this edge's start, so the direction or the link itself is not what the sentence states. The quote stays in this record; what is withdrawn is the claim that the article made the link."
+  }
 }

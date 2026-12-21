@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "manhattan-project--attack-on-pearl-harbor--reacted-to",
   "kind": "edge",
-  "status": "active",
+  "status": "retracted",
   "supersededBy": null,
   "aliases": [],
   "authors": [
@@ -13,7 +13,7 @@
   ],
   "license": "CC-BY-SA-4.0",
   "created": "2026-12-21",
-  "revised": null,
+  "revised": "2026-12-21",
   "review": {
     "status": "draft",
     "flags": [
@@ -36,5 +36,9 @@
   "type": "reacted-to",
   "confidence": "probable",
   "explanation": "The English Wikipedia article \"Manhattan Project\" (revision 1376923826) says: \"The S-1 Committee meeting on 18 December 1941 was \"pervaded by an atmosphere of enthusiasm and urgency\" in the wake of the attack on Pearl Harbor and the United States declaration of war on Japan and on Germany.\" The edge reads that sentence as: Attack on Pearl Harbor was a response to Manhattan Project, and nothing more.",
-  "dispute": null
+  "dispute": null,
+  "retraction": {
+    "on": "2026-12-21",
+    "reason": "M108: two readers were shown the two events in a random order with the sentence and asked which one the sentence presents as the cause. They did not both name this edge's start, so the direction or the link itself is not what the sentence states. The quote stays in this record; what is withdrawn is the claim that the article made the link."
+  }
 }

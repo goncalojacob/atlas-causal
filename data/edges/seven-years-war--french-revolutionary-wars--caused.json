@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "seven-years-war--french-revolutionary-wars--caused",
   "kind": "edge",
-  "status": "active",
+  "status": "retracted",
   "supersededBy": null,
   "aliases": [],
   "authors": [
@@ -13,7 +13,7 @@
   ],
   "license": "CC-BY-SA-4.0",
   "created": "2026-12-21",
-  "revised": null,
+  "revised": "2026-12-21",
   "review": {
     "status": "draft",
     "flags": [
@@ -36,5 +36,9 @@
   "type": "caused",
   "confidence": "probable",
   "explanation": "The English Wikipedia article \"French Revolutionary Wars\" (revision 1373816386) says: \"In 1791 the Legislative Assembly passed the \"Drill-Book\" legislation, implementing a series of infantry doctrines created by French theorists because of their defeat by the Prussians in the Seven Years' War.\" The edge reads that sentence as: Seven Years' War caused French Revolutionary Wars, and nothing more.",
-  "dispute": null
+  "dispute": null,
+  "retraction": {
+    "on": "2026-12-21",
+    "reason": "M108: two readers were shown the two events in a random order with the sentence and asked which one the sentence presents as the cause. They did not both name this edge's start, so the direction or the link itself is not what the sentence states. The quote stays in this record; what is withdrawn is the claim that the article made the link."
+  }
 }
