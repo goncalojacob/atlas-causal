@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q2530449",
-  "sitelinks": {
-    "count": 9,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q2530449",
   "wikipedia": {
     "en": "Battle of Tennōji",
     "pt": "Batalha de Tennōji (1615)"
+  },
+  "sitelinks": {
+    "count": 9,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "japan-q17",
   "region": null,
   "regionNote": null,
+  "parent": "summer-siege-of-osaka",
   "category": "war",
   "actors": []
 }

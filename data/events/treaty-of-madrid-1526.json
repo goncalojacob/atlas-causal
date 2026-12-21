@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "article-is-redirect"
     ]
   },
-  "wikidata": "Q1322711",
-  "sitelinks": {
-    "count": 17,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1322711",
   "wikipedia": {
     "en": "Treaty of Madrid (1526)",
     "pt": "Tratado de Madrid (1526)"
+  },
+  "sitelinks": {
+    "count": 17,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -49,6 +49,7 @@
   "place": "madrid",
   "region": null,
   "regionNote": null,
+  "parent": "italian-wars",
   "category": "treaty",
   "actors": []
 }

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "july-revolution--belgian-revolution--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"July Revolution\", revision 1379395873"
+    }
+  ],
+  "from": "july-revolution",
+  "to": "belgian-revolution",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"July Revolution\" (revision 1379395873) says: \"This renewed French Revolution sparked an August uprising in Brussels and the Southern Provinces of the United Kingdom of the Netherlands, leading to separation and the establishment of the Kingdom of Belgium.\" The edge reads that sentence as: July Revolution caused Belgian Revolution, and nothing more.",
+  "dispute": null
+}

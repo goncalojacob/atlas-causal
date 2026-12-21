@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "iraq-war--2008-financial-crisis--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Iraq War\", revision 1373215695"
+    }
+  ],
+  "from": "iraq-war",
+  "to": "2008-financial-crisis",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Iraq War\" (revision 1373215695) says: \"Bilmes also argued the war diverted resources from Afghanistan, raised oil prices, increased US federal debt, and contributed to the 2008 financial crisis.\" The edge reads that sentence as: Iraq War caused 2008 financial crisis, and nothing more.",
+  "dispute": null
+}

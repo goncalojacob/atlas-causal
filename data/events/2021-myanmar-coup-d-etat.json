@@ -61,6 +61,7 @@
   "place": "myanmar",
   "region": "asia",
   "regionNote": "The Wikidata import wrote this lane, working it out from the event's own point. The event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "myanmar-conflict",
   "category": "revolution",
   "actors": []
 }

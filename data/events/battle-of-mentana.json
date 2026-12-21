@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q2530200",
-  "sitelinks": {
-    "count": 13,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q2530200",
   "wikipedia": {
     "en": "Battle of Mentana",
     "pt": "Batalha de Mentana"
+  },
+  "sitelinks": {
+    "count": 13,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "mentana",
   "region": null,
   "regionNote": null,
+  "parent": "unification-of-italy",
   "category": "war",
   "actors": []
 }

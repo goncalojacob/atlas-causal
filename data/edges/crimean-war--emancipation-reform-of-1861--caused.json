@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "crimean-war--emancipation-reform-of-1861--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Crimean War\", revision 1379651110"
+    }
+  ],
+  "from": "crimean-war",
+  "to": "emancipation-reform-of-1861",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Crimean War\" (revision 1379651110) says: \"It became a catalyst for reforms of Russia's social institutions, including the emancipation reform of 1861, which abolished serfdom in Russia, and overhauls in the justice system, local self-government, education, and military service.\" The edge reads that sentence as: Crimean War caused Emancipation reform of 1861, and nothing more.",
+  "dispute": null
+}

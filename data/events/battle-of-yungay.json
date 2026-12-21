@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q2890439",
+  "wikipedia": {
+    "en": "Battle of Yungay"
+  },
   "sitelinks": {
     "count": 11,
     "on": "2026-10-28"
-  },
-  "wikipedia": {
-    "en": "Battle of Yungay"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "yungay-peru",
   "region": null,
   "regionNote": null,
+  "parent": "war-of-the-confederation",
   "category": "war",
   "actors": []
 }

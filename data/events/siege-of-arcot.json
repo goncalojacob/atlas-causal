@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-30",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q2887875",
+  "wikipedia": {
+    "en": "Siege of Arcot"
+  },
   "sitelinks": {
     "count": 6,
     "on": "2026-10-30"
-  },
-  "wikipedia": {
-    "en": "Siege of Arcot"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "arcot-tamil-nadu",
   "region": null,
   "regionNote": null,
+  "parent": "second-carnatic-war",
   "category": "war",
   "actors": []
 }

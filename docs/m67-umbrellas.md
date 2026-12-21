@@ -9990,3 +9990,11 @@ Writer B filed it there because the planner's queue asked for it in item `2026-1
 ## Writer B, 2026-11-03: `battle-of-santiago-1863`, filed under `dominican-restoration-war` with neither an actor nor a place
 
 Writer B filed it there because the planner's queue asked for it in item `2026-11-02-americas-023`, rank `child-of:dominican-restoration-war`. Its span and its subject put it inside the umbrella.
+
+## Writer B, 2026-12-21: `ottoman-portuguese-conflicts-1538-1560`, filed under `ottoman-portuguese-confrontations` with neither an actor nor a place
+
+Writer B filed it there because the planner's queue asked for it in item `2026-12-21-asia-127`, rank `child-of:ottoman-portuguese-confrontatio`. Its span and its subject put it inside the umbrella.
+
+## Writer B, 2026-12-21: `atlantic-revolutions`, filed under `age-of-enlightenment` with neither an actor nor a place
+
+Writer B filed it there because the planner's queue asked for it in item `2026-12-21-europe-074`, rank `child-of:age-of-enlightenment`. Its span and its subject put it inside the umbrella.

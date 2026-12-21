@@ -15,7 +15,7 @@ import {
   directionsFor, reaches, chooseSubjects, buildCandidates, wikidataPairs, buildQueue, explanationFor,
   usedSerials, CLAUSES, pinnedRevision, leadRevisionOf, parsePageUrl, claimsUrl, USER_AGENT,
 } from '../tools/links/edges.mjs';
-import { checkQueue } from '../tools/queue/queue.mjs';
+import { checkQueue, verdictForEdge } from '../tools/queue/queue.mjs';
 
 const ev = (id, q, start, end, over = {}) => ({
   kind: 'event', status: 'active', id, title: id.toUpperCase().replace(/-/g, ' '), wikidata: q,
@@ -339,4 +339,49 @@ test('an article asked for by oldid is that revision, kept by number, and a diff
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
+});
+
+// M108: the owner's 21 December 2026 go-ahead to let readers decide on a
+// sentence that names a third held event.
+test('with third, a sentence naming more held events is kept for each pair, with the others it names', () => {
+  const html = `<p>The Great War, which led to the ${link('Spring Revolt')} after the Peace Treaty was signed in the city.</p>`;
+  const { candidates, counts } = buildCandidates({ articles: [{ ...article, html }], qidOfTitle: qids, atlas, third: true });
+  assert.equal(candidates.length, 1);
+  assert.equal(candidates[0].other, 'revolt');
+  assert.deepEqual(candidates[0].thirds, ['treaty']);
+  assert.equal(counts.thirdEvent, 1);
+  const two = `<p>The ${link('Spring Revolt')} and the ${link('Winter Famine')} were both caused by the Great War in that country.</p>`;
+  const b = buildCandidates({ articles: [{ ...article, html: two }], qidOfTitle: qids, atlas, third: true });
+  assert.deepEqual(b.candidates.map((c) => [c.other, c.thirds]).sort(), [['famine', ['revolt']], ['revolt', ['famine']]]);
+  const queue = buildQueue({ candidates: b.candidates, judgments: Object.fromEntries(b.candidates.map((c) => [c.key, { accept: true, type: 'caused' }])), atlas, date: '2026-12-21', planned: '2026-12-21T10:00Z' });
+  assert.deepEqual(queue.queue.items[0].edges.map((e) => e.thirdEvents).sort(), [['famine'], ['revolt']]);
+  assert.deepEqual(checkQueue('q.json', queue.queue, { regions: [{ id: 'europe' }] }), []);
+});
+
+test('the writer accepts a third event only when the edge lists every one it finds', () => {
+  const quote = 'The Great War, which led to the Spring Revolt after the Peace Treaty was signed in the city.';
+  const named = [war, treaty, revolt].map((r) => ({ id: r.id, names: [r.title], when: r.when }));
+  const edge = { from: 'war', to: 'revolt', type: 'caused', confidence: 'probable', article: 'Great War', revision: 1, quote, explanation: 'x'.repeat(60) };
+  const ask = (e) => verdictForEdge(e, { subject: 'war', activeEvents: new Set(['war', 'revolt', 'treaty']), candidates: named, text: e.quote });
+  assert.equal(ask(edge).ok, false);
+  assert.equal(ask({ ...edge, thirdEvents: ['treaty'] }).ok, true);
+  assert.equal(ask({ ...edge, thirdEvents: ['famine'] }).ok, false);
+  // A sentence that only gives the order of events is refused whatever is listed.
+  const after = 'After the Peace Treaty, the Great War gave way to the Spring Revolt in the city.';
+  assert.equal(ask({ ...edge, quote: after, thirdEvents: ['treaty'] }).ok, false);
+});
+
+test('with between, two events a sentence links may be the ends, though neither is the article', () => {
+  const two = `<p>The ${link('Spring Revolt')} was caused by the ${link('Winter Famine')} in the north of the country.</p>`;
+  const plain = buildCandidates({ articles: [{ ...article, html: two }], qidOfTitle: qids, atlas, third: true });
+  assert.ok(!plain.candidates.some((c) => c.between));
+  const { candidates } = buildCandidates({ articles: [{ ...article, html: two }], qidOfTitle: qids, atlas, third: true, between: true });
+  const pair = candidates.find((c) => c.between);
+  assert.deepEqual([pair.from, pair.to], ['revolt', 'famine']);
+  assert.equal(pair.article, 'Great War');
+  // The article's own event is not named in the sentence, so it is not a third event.
+  assert.deepEqual(pair.thirds, []);
+  const queue = buildQueue({ candidates: [pair], judgments: { [pair.key]: { accept: true, type: 'caused' } }, atlas, date: '2026-12-21', planned: '2026-12-21T10:00Z' });
+  assert.equal(queue.queue.items[0].existing, 'revolt');
+  assert.deepEqual(checkQueue('q.json', queue.queue, { regions: [{ id: 'europe' }] }), []);
 });

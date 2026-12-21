@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q1887932",
-  "sitelinks": {
-    "count": 13,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1887932",
   "wikipedia": {
     "en": "Battle of Castelfidardo",
     "pt": "Batalha de Castelfidardo"
+  },
+  "sitelinks": {
+    "count": 13,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -55,6 +55,7 @@
   "place": "castelfidardo",
   "region": null,
   "regionNote": null,
+  "parent": "unification-of-italy",
   "category": "war",
   "actors": []
 }

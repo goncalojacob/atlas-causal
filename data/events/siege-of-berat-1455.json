@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q3300177",
+  "wikipedia": {
+    "en": "Siege of Berat (1455)"
+  },
   "sitelinks": {
     "count": 11,
     "on": "2026-10-29"
-  },
-  "wikipedia": {
-    "en": "Siege of Berat (1455)"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "berat",
   "region": null,
   "regionNote": null,
+  "parent": "albanian-ottoman-wars-1432-1479",
   "category": "war",
   "actors": []
 }

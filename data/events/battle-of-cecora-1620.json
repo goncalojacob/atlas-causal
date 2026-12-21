@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q650411",
+  "wikipedia": {
+    "en": "Battle of Cecora (1620)"
+  },
   "sitelinks": {
     "count": 18,
     "on": "2026-10-28"
-  },
-  "wikipedia": {
-    "en": "Battle of Cecora (1620)"
   },
   "sources": [
     {
@@ -54,6 +54,10 @@
   "place": "prut",
   "region": null,
   "regionNote": null,
+  "parent": [
+    "polish-ottoman-war-1620-1621",
+    "moldavian-magnate-wars"
+  ],
   "category": "war",
   "actors": []
 }

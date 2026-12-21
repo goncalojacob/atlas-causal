@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q2676019",
+  "wikipedia": {
+    "en": "Second Battle of Fort Wagner"
+  },
   "sitelinks": {
     "count": 10,
     "on": "2026-10-29"
-  },
-  "wikipedia": {
-    "en": "Second Battle of Fort Wagner"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "morris-island",
   "region": null,
   "regionNote": null,
+  "parent": "american-civil-war",
   "category": "war",
   "actors": []
 }

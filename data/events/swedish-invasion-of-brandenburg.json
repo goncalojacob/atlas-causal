@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q1717438",
+  "wikipedia": {
+    "en": "Swedish invasion of Brandenburg"
+  },
   "sitelinks": {
     "count": 6,
     "on": "2026-10-31"
-  },
-  "wikipedia": {
-    "en": "Swedish invasion of Brandenburg"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": null,
   "region": "europe",
   "regionNote": "Lane written by the Wikidata import (named for this item in data/imports/wikidata-seeds.json): this event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "franco-dutch-war",
   "category": "war",
   "actors": []
 }

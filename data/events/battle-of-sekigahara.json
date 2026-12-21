@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-15",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q234188",
-  "sitelinks": {
-    "count": 47,
-    "on": "2026-10-15"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q234188",
   "wikipedia": {
     "en": "Battle of Sekigahara",
     "pt": "Batalha de Sekigahara"
+  },
+  "sitelinks": {
+    "count": 47,
+    "on": "2026-10-15"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "gifu",
   "region": null,
   "regionNote": null,
+  "parent": "sekigahara-campaign",
   "category": "war",
   "actors": []
 }

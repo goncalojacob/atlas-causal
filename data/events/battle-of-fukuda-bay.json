@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-30",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q21741364",
-  "sitelinks": {
-    "count": 8,
-    "on": "2026-10-30"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q21741364",
   "wikipedia": {
     "en": "Battle of Fukuda Bay",
     "pt": "Batalha da Baía de Fukuda"
+  },
+  "sitelinks": {
+    "count": 8,
+    "on": "2026-10-30"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "japan-q17",
   "region": null,
   "regionNote": null,
+  "parent": "sengoku-period",
   "category": "war",
   "actors": []
 }

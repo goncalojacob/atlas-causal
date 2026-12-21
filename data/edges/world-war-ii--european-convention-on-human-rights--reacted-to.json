@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "world-war-ii--european-convention-on-human-rights--reacted-to",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"European Convention on Human Rights\", revision 1366403378"
+    }
+  ],
+  "from": "world-war-ii",
+  "to": "european-convention-on-human-rights",
+  "type": "reacted-to",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"European Convention on Human Rights\" (revision 1366403378) says: \"First, in the aftermath of the Second World War, the convention, drawing on the inspiration of the Universal Declaration of Human Rights, can be seen as part of a wider response from the Allied powers in delivering a human rights agenda to prevent the most serious human rights violations which had occurred during the Second World War from happening again.\" The edge reads that sentence as: European Convention on Human Rights was a response to World War II, and nothing more.",
+  "dispute": null
+}

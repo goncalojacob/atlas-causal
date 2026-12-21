@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q1638031",
-  "sitelinks": {
-    "count": 14,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1638031",
   "wikipedia": {
     "en": "Battle of Brunkeberg",
     "pt": "Batalha de Brunkeberg"
+  },
+  "sitelinks": {
+    "count": 14,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "stockholm",
   "region": null,
   "regionNote": null,
+  "parent": "dano-swedish-war-1470-1471",
   "category": "war",
   "actors": []
 }

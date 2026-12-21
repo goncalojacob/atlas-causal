@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-16",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q1233121",
-  "sitelinks": {
-    "count": 23,
-    "on": "2026-10-16"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1233121",
   "wikipedia": {
     "en": "Pilgrimage of Grace",
     "pt": "Peregrinação da Graça"
+  },
+  "sitelinks": {
+    "count": 23,
+    "on": "2026-10-16"
   },
   "sources": [
     {
@@ -53,5 +53,6 @@
   "place": "york",
   "region": null,
   "regionNote": null,
+  "parent": "european-wars-of-religion",
   "actors": []
 }

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-13",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q128160",
-  "sitelinks": {
-    "count": 87,
-    "on": "2026-10-13"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q128160",
   "wikipedia": {
     "en": "Cuban Missile Crisis",
     "pt": "Crise dos mísseis de Cuba"
+  },
+  "sitelinks": {
+    "count": 87,
+    "on": "2026-10-13"
   },
   "sources": [
     {
@@ -55,6 +55,7 @@
   "place": "cuba-q14905932",
   "region": null,
   "regionNote": null,
+  "parent": "cold-war",
   "category": "other",
   "actors": []
 }

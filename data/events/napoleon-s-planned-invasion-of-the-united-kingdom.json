@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-27",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q729861",
-  "sitelinks": {
-    "count": 11,
-    "on": "2026-10-27"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q729861",
   "wikipedia": {
     "en": "Napoleon's planned invasion of the United Kingdom",
     "pt": "Plano de invasão do Reino Unido por Napoleão"
+  },
+  "sitelinks": {
+    "count": 11,
+    "on": "2026-10-27"
   },
   "sources": [
     {
@@ -52,6 +52,7 @@
   "place": "english-channel",
   "region": null,
   "regionNote": null,
+  "parent": "napoleonic-wars",
   "category": "war",
   "actors": []
 }

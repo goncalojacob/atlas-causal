@@ -19,97 +19,97 @@
       "to": 1399
     },
     {
-      "file": "index/attributes-1400-1499-ecd2e8e3c36b.json",
+      "file": "index/attributes-1400-1499-c538a86222c9.json",
       "from": 1400,
       "key": "1400-1499",
       "to": 1499
     },
     {
-      "file": "index/attributes-1500-1599-67b7dd740056.json",
+      "file": "index/attributes-1500-1599-98bd0126b400.json",
       "from": 1500,
       "key": "1500-1599",
       "to": 1599
     },
     {
-      "file": "index/attributes-1600-1699-d7dbdc541b83.json",
+      "file": "index/attributes-1600-1699-e48ae8390364.json",
       "from": 1600,
       "key": "1600-1699",
       "to": 1699
     },
     {
-      "file": "index/attributes-1700-1799-9da758294900.json",
+      "file": "index/attributes-1700-1799-593a7c483bf6.json",
       "from": 1700,
       "key": "1700-1799",
       "to": 1799
     },
     {
-      "file": "index/attributes-1800-1809-a61e76ca9dcf.json",
+      "file": "index/attributes-1800-1809-8b6bf17d67e6.json",
       "from": 1800,
       "key": "1800-1809",
       "to": 1809
     },
     {
-      "file": "index/attributes-1810-1819-301f5eeeaafd.json",
+      "file": "index/attributes-1810-1819-e5f2f251c4be.json",
       "from": 1810,
       "key": "1810-1819",
       "to": 1819
     },
     {
-      "file": "index/attributes-1820-1829-77aa53607732.json",
+      "file": "index/attributes-1820-1829-92853fe9ec26.json",
       "from": 1820,
       "key": "1820-1829",
       "to": 1829
     },
     {
-      "file": "index/attributes-1830-1839-44fc8b604852.json",
+      "file": "index/attributes-1830-1839-c98838ebcf83.json",
       "from": 1830,
       "key": "1830-1839",
       "to": 1839
     },
     {
-      "file": "index/attributes-1840-1849-9dd3a6198c69.json",
+      "file": "index/attributes-1840-1849-c55f5eed8804.json",
       "from": 1840,
       "key": "1840-1849",
       "to": 1849
     },
     {
-      "file": "index/attributes-1850-1859-a297cc75eefb.json",
+      "file": "index/attributes-1850-1859-46c63daf30e8.json",
       "from": 1850,
       "key": "1850-1859",
       "to": 1859
     },
     {
-      "file": "index/attributes-1860-1869-792649e2e5e6.json",
+      "file": "index/attributes-1860-1869-5ecdfc684832.json",
       "from": 1860,
       "key": "1860-1869",
       "to": 1869
     },
     {
-      "file": "index/attributes-1870-1879-6a425b82d84b.json",
+      "file": "index/attributes-1870-1879-b6491eed0ae0.json",
       "from": 1870,
       "key": "1870-1879",
       "to": 1879
     },
     {
-      "file": "index/attributes-1880-1889-f5dfdb37ac2f.json",
+      "file": "index/attributes-1880-1889-dd2710351fa7.json",
       "from": 1880,
       "key": "1880-1889",
       "to": 1889
     },
     {
-      "file": "index/attributes-1890-1899-90c6bdf08f43.json",
+      "file": "index/attributes-1890-1899-256d60236c6b.json",
       "from": 1890,
       "key": "1890-1899",
       "to": 1899
     },
     {
-      "file": "index/attributes-1900-1999-70f63e59de22.json",
+      "file": "index/attributes-1900-1999-db83f5f3304f.json",
       "from": 1900,
       "key": "1900-1999",
       "to": 1999
     },
     {
-      "file": "index/attributes-2000-2099-97c75e78d9dd.json",
+      "file": "index/attributes-2000-2099-461324d75e28.json",
       "from": 2000,
       "key": "2000-2099",
       "to": 2099
@@ -1078,7 +1078,7 @@
   ],
   "counts": {
     "actors": 2699,
-    "edges": 1447,
+    "edges": 1534,
     "events": 7929,
     "narratives": 2,
     "offices": 11,
@@ -1096,140 +1096,140 @@
       "to": 1499
     },
     {
-      "file": "index/explanations-1500-1599-6ca66a2d3538.json",
+      "file": "index/explanations-1500-1599-4a414c0bbbff.json",
       "from": 1500,
       "to": 1599
     },
     {
-      "file": "index/explanations-1600-1699-231b821845b5.json",
+      "file": "index/explanations-1600-1699-57b57d3e4b37.json",
       "from": 1600,
       "to": 1699
     },
     {
-      "file": "index/explanations-1700-1799-0c3d9f3df2c2.json",
+      "file": "index/explanations-1700-1799-cc5f5c669b4a.json",
       "from": 1700,
       "to": 1799
     },
     {
-      "file": "index/explanations-1800-1899-beb69da0f618.json",
+      "file": "index/explanations-1800-1899-22843002d724.json",
       "from": 1800,
       "to": 1899
     },
     {
-      "file": "index/explanations-1900-1999-8bf47f382a61.json",
+      "file": "index/explanations-1900-1999-636ae9ce1372.json",
       "from": 1900,
       "to": 1999
     },
     {
-      "file": "index/explanations-2000-2099-03120f81023c.json",
+      "file": "index/explanations-2000-2099-962c0548537e.json",
       "from": 2000,
       "to": 2099
     }
   ],
   "files": {
-    "citers": "index/citers-8d3a9e3424af",
-    "core": "index/core-d41ca79cec88.json",
+    "citers": "index/citers-7a1ea8cec010",
+    "core": "index/core-67f5572f5b3a.json",
     "grounds": "index/grounds-2f59ca9d4d5c.json",
     "presences": "index/presences-8ed0e0b86ad1.json",
-    "review": "index/review-a4cb4fb66128.json",
-    "search": "index/search-308d7cb0a1a1.json",
-    "sources": "index/sources-77fcaa51d82f.json",
+    "review": "index/review-1065380aa358.json",
+    "search": "index/search-a9d1250305bd.json",
+    "sources": "index/sources-1f8e816d7ef3.json",
     "territories": "index/territories-826f06a57284.json"
   },
   "historyShards": [
     {
-      "file": "index/history-event-1400-1499-11c3b2955e1f.json",
+      "file": "index/history-event-1400-1499-6fa2cfca1cbd.json",
       "from": 1400,
       "key": "1400-1499",
       "kind": "event",
       "to": 1499
     },
     {
-      "file": "index/history-event-1500-1599-17352b9d4fff.json",
+      "file": "index/history-event-1500-1599-d24e590318f0.json",
       "from": 1500,
       "key": "1500-1599",
       "kind": "event",
       "to": 1599
     },
     {
-      "file": "index/history-event-1600-1699-f5a97ccdc886.json",
+      "file": "index/history-event-1600-1699-4ba279a75d40.json",
       "from": 1600,
       "key": "1600-1699",
       "kind": "event",
       "to": 1699
     },
     {
-      "file": "index/history-event-1700-1799-0359afe15f1c.json",
+      "file": "index/history-event-1700-1799-208bb9348620.json",
       "from": 1700,
       "key": "1700-1799",
       "kind": "event",
       "to": 1799
     },
     {
-      "file": "index/history-event-1800-1899-7bbf0e9f16cb.json",
+      "file": "index/history-event-1800-1899-3d45ed38d9d0.json",
       "from": 1800,
       "key": "1800-1899",
       "kind": "event",
       "to": 1899
     },
     {
-      "file": "index/history-event-1900-1999-8cdceba68523.json",
+      "file": "index/history-event-1900-1999-ef7f039ec1b2.json",
       "from": 1900,
       "key": "1900-1999",
       "kind": "event",
       "to": 1999
     },
     {
-      "file": "index/history-event-2000-2099-2557b60fd3e8.json",
+      "file": "index/history-event-2000-2099-279906d764ba.json",
       "from": 2000,
       "key": "2000-2099",
       "kind": "event",
       "to": 2099
     },
     {
-      "file": "index/history-edge-1400-1499-29ff37355032.json",
+      "file": "index/history-edge-1400-1499-ab45322103fc.json",
       "from": 1400,
       "key": "1400-1499",
       "kind": "edge",
       "to": 1499
     },
     {
-      "file": "index/history-edge-1500-1599-8e098247b033.json",
+      "file": "index/history-edge-1500-1599-cb79c771bf25.json",
       "from": 1500,
       "key": "1500-1599",
       "kind": "edge",
       "to": 1599
     },
     {
-      "file": "index/history-edge-1600-1699-ee6c8aea48dc.json",
+      "file": "index/history-edge-1600-1699-ee67c4f2242a.json",
       "from": 1600,
       "key": "1600-1699",
       "kind": "edge",
       "to": 1699
     },
     {
-      "file": "index/history-edge-1700-1799-3e09542861b0.json",
+      "file": "index/history-edge-1700-1799-ade9a3468b3a.json",
       "from": 1700,
       "key": "1700-1799",
       "kind": "edge",
       "to": 1799
     },
     {
-      "file": "index/history-edge-1800-1899-fafb2ae49354.json",
+      "file": "index/history-edge-1800-1899-376d4f4ac544.json",
       "from": 1800,
       "key": "1800-1899",
       "kind": "edge",
       "to": 1899
     },
     {
-      "file": "index/history-edge-1900-1999-bf4450054895.json",
+      "file": "index/history-edge-1900-1999-fc9586dcbb89.json",
       "from": 1900,
       "key": "1900-1999",
       "kind": "edge",
       "to": 1999
     },
     {
-      "file": "index/history-edge-2000-2099-e02e09080ec8.json",
+      "file": "index/history-edge-2000-2099-b980e809ff35.json",
       "from": 2000,
       "key": "2000-2099",
       "kind": "edge",
@@ -1571,8 +1571,8 @@
     }
   },
   "links": {
-    "active": 1435,
-    "explained": 1435
+    "active": 1490,
+    "explained": 1490
   },
   "officesByEvent": {
     "1908-portuguese-legislative-election": [

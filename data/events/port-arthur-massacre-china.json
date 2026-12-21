@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q708189",
-  "sitelinks": {
-    "count": 17,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q708189",
   "wikipedia": {
     "en": "Port Arthur massacre (China)",
     "pt": "Massacre de Port Arthur (China)"
+  },
+  "sitelinks": {
+    "count": 17,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -53,5 +53,6 @@
   "place": "lushunkou",
   "region": null,
   "regionNote": null,
+  "parent": "first-sino-japanese-war",
   "actors": []
 }

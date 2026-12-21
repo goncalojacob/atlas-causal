@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q700218",
+  "wikipedia": {
+    "en": "Battle of Kagul"
+  },
   "sitelinks": {
     "count": 17,
     "on": "2026-10-29"
-  },
-  "wikipedia": {
-    "en": "Battle of Kagul"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "cahul",
   "region": null,
   "regionNote": null,
+  "parent": "russo-turkish-war-1768-1774",
   "category": "war",
   "actors": []
 }

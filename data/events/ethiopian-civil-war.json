@@ -60,6 +60,7 @@
   "place": "ethiopia-q115",
   "region": "africa",
   "regionNote": "The Wikidata import wrote this lane, derived from its own point. This event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "eritrean-war-of-independence",
   "category": "war",
   "actors": []
 }

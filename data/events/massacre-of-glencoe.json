@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q1254804",
-  "sitelinks": {
-    "count": 22,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1254804",
   "wikipedia": {
     "en": "Massacre of Glencoe",
     "pt": "Massacre de Glencoe"
+  },
+  "sitelinks": {
+    "count": 22,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -54,5 +54,6 @@
   "place": "glencoe-highland",
   "region": null,
   "regionNote": null,
+  "parent": "jacobite-rising-of-1689",
   "actors": []
 }

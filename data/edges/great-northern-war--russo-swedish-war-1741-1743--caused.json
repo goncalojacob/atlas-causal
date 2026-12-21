@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "great-northern-war--russo-swedish-war-1741-1743--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Great Northern War\", revision 1379314713"
+    }
+  ],
+  "from": "great-northern-war",
+  "to": "russo-swedish-war-1741-1743",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Great Northern War\" (revision 1379314713) says: \"Sweden's dissatisfaction with the result led to fruitless attempts at recovering the lost territories in the course of the following century, such as the Russo-Swedish War of 1741–1743, and the Russo-Swedish War of 1788–1790.\" The edge reads that sentence as: Great Northern War caused Russo-Swedish War (1741–1743), and nothing more.",
+  "dispute": null
+}

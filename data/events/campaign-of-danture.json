@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q5027837",
-  "sitelinks": {
-    "count": 6,
-    "on": "2026-10-31"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q5027837",
   "wikipedia": {
     "en": "Campaign of Danture",
     "pt": "Campanha de Danture"
+  },
+  "sitelinks": {
+    "count": 6,
+    "on": "2026-10-31"
   },
   "sources": [
     {
@@ -55,6 +55,7 @@
   "place": "danture",
   "region": null,
   "regionNote": null,
+  "parent": "sinhalese-portuguese-conflicts",
   "category": "war",
   "actors": []
 }

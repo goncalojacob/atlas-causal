@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-17",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q16931483",
+  "wikipedia": {
+    "en": "Mughal–Safavid war (1649–1653)"
+  },
   "sitelinks": {
     "count": 12,
     "on": "2026-10-17"
-  },
-  "wikipedia": {
-    "en": "Mughal–Safavid war (1649–1653)"
   },
   "sources": [
     {
@@ -51,6 +51,7 @@
   "place": null,
   "region": "asia",
   "regionNote": "Lane written by the Wikidata import (derived from its own point): this event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "mughal-persian-wars",
   "category": "war",
   "actors": []
 }

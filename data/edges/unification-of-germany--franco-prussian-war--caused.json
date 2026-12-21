@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "unification-of-germany--franco-prussian-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Franco-Prussian War\", revision 1379901903"
+    }
+  ],
+  "from": "unification-of-germany",
+  "to": "franco-prussian-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Franco-Prussian War\" (revision 1379901903) says: \"The causes of the Franco-Prussian War are rooted in the events surrounding the lead up to the unification of the German states under Otto von Bismarck.\" The edge reads that sentence as: Unification of Germany caused Franco-Prussian War, and nothing more.",
+  "dispute": null
+}

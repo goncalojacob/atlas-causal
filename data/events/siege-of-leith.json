@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q7510186",
-  "sitelinks": {
-    "count": 4,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q7510186",
   "wikipedia": {
     "en": "Siege of Leith",
     "pt": "Cerco de Leith"
+  },
+  "sitelinks": {
+    "count": 4,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -55,6 +55,7 @@
   "place": "leith",
   "region": null,
   "regionNote": null,
+  "parent": "european-wars-of-religion",
   "category": "war",
   "actors": []
 }

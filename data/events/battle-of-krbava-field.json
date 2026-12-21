@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q694379",
-  "sitelinks": {
-    "count": 28,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q694379",
   "wikipedia": {
     "en": "Battle of Krbava Field",
     "pt": "Batalha do Campo de Krbava"
+  },
+  "sitelinks": {
+    "count": 28,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "krbavsko-plain",
   "region": null,
   "regionNote": null,
+  "parent": "hundred-years-croatian-ottoman-war",
   "category": "war",
   "actors": []
 }

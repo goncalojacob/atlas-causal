@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q1139887",
-  "sitelinks": {
-    "count": 37,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1139887",
   "wikipedia": {
     "en": "Russo-Persian War (1804–1813)",
     "pt": "Guerra Russo-Persa (1804–1813)"
+  },
+  "sitelinks": {
+    "count": 37,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -53,6 +53,10 @@
   "place": "north-caucasus",
   "region": null,
   "regionNote": null,
+  "parent": [
+    "napoleonic-wars",
+    "russian-conquest-of-the-caucasus"
+  ],
   "category": "war",
   "actors": []
 }

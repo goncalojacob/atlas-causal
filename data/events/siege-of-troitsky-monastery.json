@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q4463439",
+  "wikipedia": {
+    "en": "Siege of Troitsky monastery"
+  },
   "sitelinks": {
     "count": 5,
     "on": "2026-10-31"
-  },
-  "wikipedia": {
-    "en": "Siege of Troitsky monastery"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "sergiyev-posad",
   "region": null,
   "regionNote": null,
+  "parent": "time-of-troubles",
   "category": "war",
   "actors": []
 }

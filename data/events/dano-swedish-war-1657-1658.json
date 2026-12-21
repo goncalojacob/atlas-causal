@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-17",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q632313",
+  "wikipedia": {
+    "en": "Dano-Swedish War (1657–1658)"
+  },
   "sitelinks": {
     "count": 19,
     "on": "2026-10-17"
-  },
-  "wikipedia": {
-    "en": "Dano-Swedish War (1657–1658)"
   },
   "sources": [
     {
@@ -51,6 +51,7 @@
   "place": "denmark-q35",
   "region": null,
   "regionNote": null,
+  "parent": "northern-war-of-1655-1660",
   "category": "war",
   "actors": []
 }

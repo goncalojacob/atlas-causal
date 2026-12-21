@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-16",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q1132994",
+  "wikipedia": {
+    "en": "Polish–Ottoman War (1683–1699)"
+  },
   "sitelinks": {
     "count": 18,
     "on": "2026-10-16"
-  },
-  "wikipedia": {
-    "en": "Polish–Ottoman War (1683–1699)"
   },
   "sources": [
     {
@@ -52,6 +52,7 @@
   "place": "podolia",
   "region": null,
   "regionNote": null,
+  "parent": "great-turkish-war",
   "category": "war",
   "actors": []
 }

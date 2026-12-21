@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "french-revolution--romanticism--inspired",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Romanticism\", revision 1382562461"
+    }
+  ],
+  "from": "french-revolution",
+  "to": "romanticism",
+  "type": "inspired",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Romanticism\" (revision 1382562461) says: \"The events and ideologies of the French Revolution were also direct influences on the movement; many early Romantics throughout Europe sympathized with the ideals and achievements of French revolutionaries.\" The edge reads that sentence as: French Revolution inspired Romanticism, and nothing more.",
+  "dispute": null
+}

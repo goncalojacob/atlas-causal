@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-27",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q4554402",
-  "sitelinks": {
-    "count": 9,
-    "on": "2026-10-27"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q4554402",
   "wikipedia": {
     "en": "Peasant's revolt in Palestine",
     "pt": "Revolta dos camponeses na Palestina"
+  },
+  "sitelinks": {
+    "count": 9,
+    "on": "2026-10-27"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "palestine-q23792",
   "region": null,
   "regionNote": null,
+  "parent": "syrian-peasant-revolt-1834-1835",
   "category": "revolution",
   "actors": []
 }

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q1031465",
+  "wikipedia": {
+    "en": "Anglo-Persian capture of Hormuz"
+  },
   "sitelinks": {
     "count": 16,
     "on": "2026-10-28"
-  },
-  "wikipedia": {
-    "en": "Anglo-Persian capture of Hormuz"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "hormuz-island",
   "region": null,
   "regionNote": null,
+  "parent": "portuguese-safavid-war-1621-1630",
   "category": "war",
   "actors": []
 }

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-17",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q622774",
-  "sitelinks": {
-    "count": 52,
-    "on": "2026-10-17"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q622774",
   "wikipedia": {
     "en": "French Revolution of 1848",
     "pt": "Revolução francesa de 1848"
+  },
+  "sitelinks": {
+    "count": 52,
+    "on": "2026-10-17"
   },
   "sources": [
     {
@@ -54,5 +54,6 @@
   "place": null,
   "region": "europe",
   "regionNote": "Lane written by the Wikidata import (derived from its own point): this event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "revolutions-of-1848",
   "actors": []
 }

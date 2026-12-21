@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "fall-of-kabul-2021--full-scale-russo-ukrainian-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Fall of Kabul (2021)\", revision 1372101001"
+    }
+  ],
+  "from": "fall-of-kabul-2021",
+  "to": "full-scale-russo-ukrainian-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Fall of Kabul (2021)\" (revision 1372101001) says: \"Russia invaded Ukraine six months after the fall of Kabul; former Prime Minister of Sweden Carl Bildt wrote in The Diplomatic Courier that failure in Afghanistan may have caused Russia to feel safer to attack Ukraine.\" The edge reads that sentence as: Fall of Kabul (2021) caused full-scale Russo-Ukrainian war, and nothing more.",
+  "dispute": null
+}

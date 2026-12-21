@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "article-is-redirect"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q132555025",
+  "wikipedia": {
+    "en": "Siege of Baghdad (1821)"
+  },
   "sitelinks": {
     "count": 17,
     "on": "2026-10-28"
-  },
-  "wikipedia": {
-    "en": "Siege of Baghdad (1821)"
   },
   "sources": [
     {
@@ -47,6 +47,7 @@
   "place": "baghdad",
   "region": null,
   "regionNote": null,
+  "parent": "ottoman-persian-war-1820-1823",
   "category": "war",
   "actors": []
 }

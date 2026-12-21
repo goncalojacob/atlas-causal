@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "louisiana-purchase--american-civil-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Louisiana Purchase\", revision 1382192502"
+    }
+  ],
+  "from": "louisiana-purchase",
+  "to": "american-civil-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Louisiana Purchase\" (revision 1382192502) says: \"The institutionalization of slavery under U.S. law in the Louisiana Territory contributed to the American Civil War a half century later.\" The edge reads that sentence as: Louisiana Purchase caused American Civil War, and nothing more.",
+  "dispute": null
+}

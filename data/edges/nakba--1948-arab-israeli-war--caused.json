@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "nakba--1948-arab-israeli-war--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-B"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Nakba\", revision 1375157174"
+    }
+  ],
+  "from": "nakba",
+  "to": "1948-arab-israeli-war",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Nakba\" (revision 1375157174) says: \"This fact was named as a casus belli for the entry of the Arab League into the country, sparking the 1948 Arab–Israeli War.\" The edge reads that sentence as: Nakba caused 1948 Arab–Israeli War, and nothing more.",
+  "dispute": null
+}

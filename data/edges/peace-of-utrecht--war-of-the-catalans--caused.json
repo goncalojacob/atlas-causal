@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "peace-of-utrecht--war-of-the-catalans--caused",
+  "kind": "edge",
+  "status": "active",
+  "supersededBy": null,
+  "aliases": [],
+  "authors": [
+    {
+      "name": "Claude (assistant draft, unreviewed)",
+      "github": null
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-21",
+  "revised": null,
+  "review": {
+    "status": "draft",
+    "flags": [
+      "edge-drafted",
+      "queued"
+    ]
+  },
+  "origin": {
+    "tool": "assistant",
+    "run": "m90-writer-A"
+  },
+  "sources": [
+    {
+      "source": "wikipedia-en",
+      "locator": "\"Peace of Utrecht\", revision 1371581149"
+    }
+  ],
+  "from": "peace-of-utrecht",
+  "to": "war-of-the-catalans",
+  "type": "caused",
+  "confidence": "probable",
+  "explanation": "The English Wikipedia article \"Peace of Utrecht\" (revision 1371581149) says: \"This lack of guarantees led to the prolongation of the war between the Principality of Catalonia and the Bourbon Crown, in a separate conflict known as the War of the Catalans (1713–1714).\" The edge reads that sentence as: Peace of Utrecht caused War of the Catalans, and nothing more.",
+  "dispute": null
+}

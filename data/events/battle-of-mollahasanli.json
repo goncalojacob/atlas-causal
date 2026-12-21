@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-30",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q16537286",
+  "wikipedia": {
+    "en": "Battle of Mollahasanli"
+  },
   "sitelinks": {
     "count": 5,
     "on": "2026-10-30"
-  },
-  "wikipedia": {
-    "en": "Battle of Mollahasanli"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "pirh-s-nli",
   "region": null,
   "regionNote": null,
+  "parent": "ottoman-safavid-war-1578-1590",
   "category": "war",
   "actors": []
 }

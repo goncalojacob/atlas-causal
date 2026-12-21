@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q16626785",
+  "wikipedia": {
+    "en": "Battle of Centane"
+  },
   "sitelinks": {
     "count": 3,
     "on": "2026-10-29"
-  },
-  "wikipedia": {
-    "en": "Battle of Centane"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "centane",
   "region": null,
   "regionNote": null,
+  "parent": "xhosa-wars",
   "category": "war",
   "actors": []
 }
