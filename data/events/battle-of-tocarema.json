@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-11-01",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q5723054",
+  "wikipedia": {
+    "en": "Battle of Tocarema"
+  },
   "sitelinks": {
     "count": 5,
     "on": "2026-11-01"
-  },
-  "wikipedia": {
-    "en": "Battle of Tocarema"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "cachipay-cundinamarca",
   "region": null,
   "regionNote": null,
+  "parent": "spanish-colonization-of-the-americas",
   "category": "war",
   "actors": []
 }

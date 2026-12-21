@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-11-01",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q656061",
-  "sitelinks": {
-    "count": 4,
-    "on": "2026-11-01"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q656061",
   "wikipedia": {
     "en": "Battle of Los Pozos",
     "pt": "Batalha de Los Pozos"
+  },
+  "sitelinks": {
+    "count": 4,
+    "on": "2026-11-01"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "rio-de-la-plata",
   "region": null,
   "regionNote": null,
+  "parent": "cisplatine-war",
   "category": "war",
   "actors": []
 }

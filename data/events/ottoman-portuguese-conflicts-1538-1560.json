@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-02",
   "revised": "2026-10-13",
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q762191",
-  "sitelinks": {
-    "count": 10,
-    "on": "2026-10-02"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q762191",
   "wikipedia": {
     "en": "Ottoman–Portuguese conflicts (1538–1560)",
     "pt": "Guerra Turco-Portuguesa"
+  },
+  "sitelinks": {
+    "count": 10,
+    "on": "2026-10-02"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": null,
   "region": "asia",
   "regionNote": "The Wikidata import wrote this lane, named for this item in data/imports/wikidata-seeds.json. The event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "ottoman-portuguese-confrontations",
   "category": "war",
   "actors": []
 }

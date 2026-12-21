@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q2348233",
+  "wikipedia": {
+    "en": "Mehmed II's 1467 Albanian campaign"
+  },
   "sitelinks": {
     "count": 7,
     "on": "2026-10-31"
-  },
-  "wikipedia": {
-    "en": "Mehmed II's 1467 Albanian campaign"
   },
   "sources": [
     {
@@ -51,6 +51,10 @@
   "place": "kruje",
   "region": null,
   "regionNote": null,
+  "parent": [
+    "ottoman-venetian-war-1463-1479",
+    "albanian-ottoman-wars-1432-1479"
+  ],
   "category": "war",
   "actors": []
 }

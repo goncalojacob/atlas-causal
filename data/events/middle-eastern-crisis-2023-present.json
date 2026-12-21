@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-01",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q124373310",
+  "wikipedia": {
+    "en": "Middle Eastern crisis (2023–present)"
+  },
   "sitelinks": {
     "count": 22,
     "on": "2026-10-01"
-  },
-  "wikipedia": {
-    "en": "Middle Eastern crisis (2023–present)"
   },
   "sources": [
     {
@@ -53,5 +53,9 @@
   "place": "middle-east",
   "region": null,
   "regionNote": null,
+  "parent": [
+    "arab-israeli-conflict",
+    "war-on-terror"
+  ],
   "actors": []
 }

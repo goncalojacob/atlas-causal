@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q688436",
-  "sitelinks": {
-    "count": 19,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q688436",
   "wikipedia": {
     "en": "Siege of Barcelona (1713–1714)",
     "pt": "Cerco de Barcelona"
+  },
+  "sitelinks": {
+    "count": 19,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "barcelona",
   "region": null,
   "regionNote": null,
+  "parent": "war-of-the-catalans",
   "category": "war",
   "actors": []
 }

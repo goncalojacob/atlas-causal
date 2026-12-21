@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-30",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,13 +22,16 @@
       "a9-place"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q3394726",
+  "wikipedia": {
+    "en": "Battle of Tashkessen"
+  },
   "sitelinks": {
     "count": 7,
     "on": "2026-10-30"
-  },
-  "wikipedia": {
-    "en": "Battle of Tashkessen"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "bulgaria-q219",
   "region": null,
   "regionNote": null,
+  "parent": "russo-turkish-war-1877-1878",
   "category": "war",
   "actors": []
 }

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q1545288",
-  "sitelinks": {
-    "count": 11,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1545288",
   "wikipedia": {
     "en": "Veronese Easter",
     "pt": "Páscoa veronesa"
+  },
+  "sitelinks": {
+    "count": 11,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -53,5 +53,6 @@
   "place": "verona",
   "region": null,
   "regionNote": null,
+  "parent": "fall-of-the-republic-of-venice",
   "actors": []
 }

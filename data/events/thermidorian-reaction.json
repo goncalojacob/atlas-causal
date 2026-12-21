@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q474757",
-  "sitelinks": {
-    "count": 23,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q474757",
   "wikipedia": {
     "en": "Thermidorian Reaction",
     "pt": "Reação termidoriana"
+  },
+  "sitelinks": {
+    "count": 23,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -54,5 +54,6 @@
   "place": "paris",
   "region": null,
   "regionNote": null,
+  "parent": "french-revolution",
   "actors": []
 }

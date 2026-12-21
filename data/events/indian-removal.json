@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-28",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q2519192",
-  "sitelinks": {
-    "count": 21,
-    "on": "2026-10-28"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q2519192",
   "wikipedia": {
     "en": "Indian removal",
     "pt": "Remoção indígena"
+  },
+  "sitelinks": {
+    "count": 21,
+    "on": "2026-10-28"
   },
   "sources": [
     {
@@ -52,5 +52,6 @@
   "place": "united-states-q30",
   "region": null,
   "regionNote": null,
+  "parent": "native-american-genocide-in-the-united-states",
   "actors": []
 }

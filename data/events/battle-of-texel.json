@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q2064362",
-  "sitelinks": {
-    "count": 13,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q2064362",
   "wikipedia": {
     "en": "Battle of Texel",
     "pt": "Batalha de Texel"
+  },
+  "sitelinks": {
+    "count": 13,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -53,6 +53,10 @@
   "place": "texel",
   "region": null,
   "regionNote": null,
+  "parent": [
+    "third-anglo-dutch-war",
+    "franco-dutch-war"
+  ],
   "category": "war",
   "actors": []
 }

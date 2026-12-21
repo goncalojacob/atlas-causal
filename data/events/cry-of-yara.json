@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-11-01",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q2174715",
-  "sitelinks": {
-    "count": 6,
-    "on": "2026-11-01"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q2174715",
   "wikipedia": {
     "en": "Cry of Yara",
     "pt": "Grito de Yara"
+  },
+  "sitelinks": {
+    "count": 6,
+    "on": "2026-11-01"
   },
   "sources": [
     {
@@ -54,5 +54,6 @@
   "place": "cuba-q14905932",
   "region": null,
   "regionNote": null,
+  "parent": "ten-years-war",
   "actors": []
 }

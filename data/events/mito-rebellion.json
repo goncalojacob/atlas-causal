@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-27",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q1040831",
-  "sitelinks": {
-    "count": 9,
-    "on": "2026-10-27"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1040831",
   "wikipedia": {
     "en": "Mito Rebellion",
     "pt": "Rebelião de Mito"
+  },
+  "sitelinks": {
+    "count": 9,
+    "on": "2026-10-27"
   },
   "sources": [
     {
@@ -55,5 +55,6 @@
   "place": "japan-q17",
   "region": null,
   "regionNote": null,
+  "parent": "bakumatsu",
   "actors": []
 }

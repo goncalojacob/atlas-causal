@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-15",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q475780",
-  "sitelinks": {
-    "count": 32,
-    "on": "2026-10-15"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q475780",
   "wikipedia": {
     "en": "Siege of Osaka",
     "pt": "Cerco de Osaka"
+  },
+  "sitelinks": {
+    "count": 32,
+    "on": "2026-10-15"
   },
   "sources": [
     {
@@ -55,6 +55,7 @@
   "place": "japan-q17",
   "region": null,
   "regionNote": null,
+  "parent": "edo-period",
   "category": "war",
   "actors": []
 }

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-15",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q233507",
-  "sitelinks": {
-    "count": 44,
-    "on": "2026-10-15"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q233507",
   "wikipedia": {
     "en": "Second Anglo-Afghan War",
     "pt": "Segunda Guerra Anglo-Afegã"
+  },
+  "sitelinks": {
+    "count": 44,
+    "on": "2026-10-15"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "afghanistan-q889",
   "region": null,
   "regionNote": null,
+  "parent": "great-game",
   "category": "war",
   "actors": []
 }

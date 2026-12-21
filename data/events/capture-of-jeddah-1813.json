@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q3656242",
-  "sitelinks": {
-    "count": 9,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q3656242",
   "wikipedia": {
     "en": "Capture of Jeddah (1813)",
     "pt": "Batalha de Gidá (1813)"
+  },
+  "sitelinks": {
+    "count": 9,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -52,6 +52,7 @@
   "place": "jeddah",
   "region": null,
   "regionNote": null,
+  "parent": "ottoman-wahhabi-war",
   "category": "war",
   "actors": []
 }

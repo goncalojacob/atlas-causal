@@ -54,5 +54,6 @@
   "place": null,
   "region": "americas",
   "regionNote": "The Wikidata import wrote this lane, named for this item in data/imports/wikidata-seeds.json. The event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "european-colonization-of-the-americas",
   "actors": []
 }

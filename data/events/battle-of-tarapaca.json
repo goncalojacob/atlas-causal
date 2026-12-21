@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-11-02",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q3357987",
+  "wikipedia": {
+    "en": "Battle of Tarapacá"
+  },
   "sitelinks": {
     "count": 7,
     "on": "2026-11-02"
-  },
-  "wikipedia": {
-    "en": "Battle of Tarapacá"
   },
   "sources": [
     {
@@ -52,6 +52,7 @@
   "place": null,
   "region": "americas",
   "regionNote": "Lane written by the Wikidata import (named for this item in data/imports/wikidata-seeds.json): this event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "war-of-the-pacific",
   "category": "war",
   "actors": []
 }

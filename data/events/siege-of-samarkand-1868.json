@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q60791909",
+  "wikipedia": {
+    "en": "Siege of Samarkand (1868)"
+  },
   "sitelinks": {
     "count": 5,
     "on": "2026-10-31"
-  },
-  "wikipedia": {
-    "en": "Siege of Samarkand (1868)"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "samarkand",
   "region": null,
   "regionNote": null,
+  "parent": "russian-conquest-of-bukhara",
   "category": "war",
   "actors": []
 }

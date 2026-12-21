@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q1269777",
-  "sitelinks": {
-    "count": 18,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1269777",
   "wikipedia": {
     "en": "Dano-Swedish War (1808–1809)",
     "pt": "Guerra Dano-Sueca (1808–1809)"
+  },
+  "sitelinks": {
+    "count": 18,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "scandinavia",
   "region": null,
   "regionNote": null,
+  "parent": "napoleonic-wars",
   "category": "war",
   "actors": []
 }

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-17",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q207576",
-  "sitelinks": {
-    "count": 47,
-    "on": "2026-10-17"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q207576",
   "wikipedia": {
     "en": "Siege of Vienna (1529)",
     "pt": "Primeiro Cerco Otomano a Viena"
+  },
+  "sitelinks": {
+    "count": 47,
+    "on": "2026-10-17"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "vienna",
   "region": null,
   "regionNote": null,
+  "parent": "habsburg-ottoman-war-of-1529-1533",
   "category": "war",
   "actors": []
 }

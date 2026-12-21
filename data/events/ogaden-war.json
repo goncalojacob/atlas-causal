@@ -61,6 +61,7 @@
   "place": "ogaden",
   "region": "africa",
   "regionNote": "The Wikidata import wrote this lane from the event's own point. The event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "ethiopian-civil-war",
   "category": "war",
   "actors": [
     {

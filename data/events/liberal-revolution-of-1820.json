@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q1822923",
-  "sitelinks": {
-    "count": 18,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1822923",
   "wikipedia": {
     "en": "Liberal Revolution of 1820",
     "pt": "Revolução liberal do Porto"
+  },
+  "sitelinks": {
+    "count": 18,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -53,5 +53,6 @@
   "place": "porto",
   "region": null,
   "regionNote": null,
+  "parent": "revolutions-during-the-1820s",
   "actors": []
 }

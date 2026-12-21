@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-17",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q1143044",
-  "sitelinks": {
-    "count": 22,
-    "on": "2026-10-17"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q1143044",
   "wikipedia": {
     "en": "Battles of Kawanakajima",
     "pt": "Batalha de Kawanakajima"
+  },
+  "sitelinks": {
+    "count": 22,
+    "on": "2026-10-17"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "japan-q17",
   "region": null,
   "regionNote": null,
+  "parent": "sengoku-period",
   "category": "war",
   "actors": []
 }

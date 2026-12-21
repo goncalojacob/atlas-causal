@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q686961",
+  "wikipedia": {
+    "en": "Fire of Moscow (1571)"
+  },
   "sitelinks": {
     "count": 12,
     "on": "2026-10-29"
-  },
-  "wikipedia": {
-    "en": "Fire of Moscow (1571)"
   },
   "sources": [
     {
@@ -51,5 +51,9 @@
   "place": "moscow",
   "region": null,
   "regionNote": null,
+  "parent": [
+    "russo-crimean-wars",
+    "russo-turkish-wars"
+  ],
   "actors": []
 }

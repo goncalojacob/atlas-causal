@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-15",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q189508",
-  "sitelinks": {
-    "count": 64,
-    "on": "2026-10-15"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q189508",
   "wikipedia": {
     "en": "Glorious Revolution",
     "pt": "Revolução Gloriosa"
+  },
+  "sitelinks": {
+    "count": 64,
+    "on": "2026-10-15"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "british-isles",
   "region": null,
   "regionNote": null,
+  "parent": "nine-years-war",
   "category": "revolution",
   "actors": []
 }

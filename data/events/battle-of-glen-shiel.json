@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-29",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q2485365",
-  "sitelinks": {
-    "count": 16,
-    "on": "2026-10-29"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q2485365",
   "wikipedia": {
     "en": "Battle of Glen Shiel",
     "pt": "Batalha de Glen Shiel"
+  },
+  "sitelinks": {
+    "count": 16,
+    "on": "2026-10-29"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "glen-shiel",
   "region": null,
   "regionNote": null,
+  "parent": "jacobite-rising-of-1719",
   "category": "war",
   "actors": []
 }

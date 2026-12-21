@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-27",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q126306",
-  "sitelinks": {
-    "count": 46,
-    "on": "2026-10-27"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q126306",
   "wikipedia": {
     "en": "Decembrist revolt",
     "pt": "Revolta Dezembrista"
+  },
+  "sitelinks": {
+    "count": 46,
+    "on": "2026-10-27"
   },
   "sources": [
     {
@@ -54,5 +54,6 @@
   "place": "senate-square-saint-petersburg",
   "region": null,
   "regionNote": null,
+  "parent": "revolutions-during-the-1820s",
   "actors": []
 }

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-13",
   "revised": "2026-10-13",
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q156017",
-  "sitelinks": {
-    "count": 46,
-    "on": "2026-10-13"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q156017",
   "wikipedia": {
     "en": "Operation Condor",
     "pt": "Operação Condor"
+  },
+  "sitelinks": {
+    "count": 46,
+    "on": "2026-10-13"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": null,
   "region": "americas",
   "regionNote": "The Wikidata import wrote this lane from the event's own point. The event points at no place record, so the timeline has nothing else to go on.",
+  "parent": "cold-war",
   "category": "war",
   "actors": []
 }

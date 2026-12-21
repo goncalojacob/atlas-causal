@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,14 +21,17 @@
       "summary-from-lead"
     ]
   },
-  "wikidata": "Q4273940",
-  "sitelinks": {
-    "count": 11,
-    "on": "2026-10-31"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q4273940",
   "wikipedia": {
     "en": "Siege of Malacca (1568)",
     "pt": "Cerco de Malaca (1568)"
+  },
+  "sitelinks": {
+    "count": 11,
+    "on": "2026-10-31"
   },
   "sources": [
     {
@@ -52,6 +52,11 @@
   "place": "malacca-city",
   "region": null,
   "regionNote": null,
+  "parent": [
+    "acehnese-portuguese-conflicts",
+    "malay-portuguese-conflicts",
+    "ottoman-portuguese-confrontations"
+  ],
   "category": "war",
   "actors": []
 }

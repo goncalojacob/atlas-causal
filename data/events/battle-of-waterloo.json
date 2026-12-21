@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-17",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -25,14 +22,17 @@
       "a9-place"
     ]
   },
-  "wikidata": "Q48314",
-  "sitelinks": {
-    "count": 94,
-    "on": "2026-10-17"
+  "origin": {
+    "tool": "wikidata"
   },
+  "wikidata": "Q48314",
   "wikipedia": {
     "en": "Battle of Waterloo",
     "pt": "Batalha de Waterloo"
+  },
+  "sitelinks": {
+    "count": 94,
+    "on": "2026-10-17"
   },
   "sources": [
     {
@@ -54,6 +54,7 @@
   "place": "waterloo-battlefield",
   "region": null,
   "regionNote": null,
+  "parent": "waterloo-campaign",
   "category": "war",
   "actors": []
 }

@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q4438427",
+  "wikipedia": {
+    "en": "Battle of Tendra"
+  },
   "sitelinks": {
     "count": 6,
     "on": "2026-10-31"
-  },
-  "wikipedia": {
-    "en": "Battle of Tendra"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "tendra-spit",
   "region": null,
   "regionNote": null,
+  "parent": "russo-turkish-war-1787-1792",
   "category": "war",
   "actors": []
 }

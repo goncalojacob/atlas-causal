@@ -14,9 +14,6 @@
   "license": "CC-BY-SA-4.0",
   "created": "2026-10-31",
   "revised": null,
-  "origin": {
-    "tool": "wikidata"
-  },
   "review": {
     "status": "draft",
     "flags": [
@@ -24,13 +21,16 @@
       "summary-from-lead"
     ]
   },
+  "origin": {
+    "tool": "wikidata"
+  },
   "wikidata": "Q25466274",
+  "wikipedia": {
+    "en": "Siege of Buda (1529)"
+  },
   "sitelinks": {
     "count": 6,
     "on": "2026-10-31"
-  },
-  "wikipedia": {
-    "en": "Siege of Buda (1529)"
   },
   "sources": [
     {
@@ -53,6 +53,7 @@
   "place": "buda",
   "region": null,
   "regionNote": null,
+  "parent": "habsburg-ottoman-war-of-1529-1533",
   "category": "war",
   "actors": []
 }
