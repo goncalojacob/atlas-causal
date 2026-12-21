@@ -10562,12 +10562,6 @@
     },
     {
       "dissent": false,
-      "id": "second-turkish-siege-of-vienna--september-11-attacks--inspired",
-      "kind": "edge",
-      "locator": "\"Battle of Vienna\", revision 1382603505"
-    },
-    {
-      "dissent": false,
       "id": "secret-treaty-of-dover--third-anglo-dutch-war--caused",
       "kind": "edge",
       "locator": "\"Secret Treaty of Dover\", revision 1376157471"
@@ -11237,12 +11231,6 @@
       "id": "siege-of-tripoli-1551--attack-on-zuwarah--reacted-to",
       "kind": "edge",
       "locator": "\"Siege of Tripoli (1551)\", revision 1370746050"
-    },
-    {
-      "dissent": false,
-      "id": "siege-of-vienna-1529--second-turkish-siege-of-vienna--caused",
-      "kind": "edge",
-      "locator": "\"Battle of Vienna\", revision 1382603505"
     },
     {
       "dissent": false,

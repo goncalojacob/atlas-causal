@@ -188109,7 +188109,6 @@
         "wikidata"
       ],
       "created": "2026-10-17",
-      "degree": 2,
       "id": "second-turkish-siege-of-vienna",
       "kind": "event",
       "origin": {
@@ -188409,7 +188408,7 @@
         "wikipedia-en"
       ],
       "created": "2026-10-13",
-      "degree": 7,
+      "degree": 6,
       "id": "september-11-attacks",
       "kind": "event",
       "origin": {
@@ -209749,7 +209748,6 @@
         "wikipedia-en"
       ],
       "created": "2026-10-17",
-      "degree": 1,
       "id": "siege-of-vienna-1529",
       "kind": "event",
       "origin": {
@@ -267519,6 +267517,12 @@
     {
       "id": "second-turkish-siege-of-vienna",
       "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "second-turkish-siege-of-vienna",
+      "kind": "event",
       "message": "nobody has written a summary: this is still the sentence the import wrote about its own item",
       "rule": "summary-imported"
     },
@@ -271046,6 +271050,12 @@
     },
     {
       "id": "siege-of-veterani-cave",
+      "kind": "event",
+      "message": "event has no edges and began no tenure",
+      "rule": "degree-zero"
+    },
+    {
+      "id": "siege-of-vienna-1529",
       "kind": "event",
       "message": "event has no edges and began no tenure",
       "rule": "degree-zero"

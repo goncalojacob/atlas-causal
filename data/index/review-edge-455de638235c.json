@@ -41629,36 +41629,6 @@
         "wikipedia-en"
       ],
       "created": "2026-12-21",
-      "from": "second-turkish-siege-of-vienna",
-      "id": "second-turkish-siege-of-vienna--september-11-attacks--inspired",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "september-11-attacks",
-      "type": "inspired"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
       "from": "secret-treaty-of-dover",
       "id": "secret-treaty-of-dover--third-anglo-dutch-war--caused",
       "kind": "edge",
@@ -44457,36 +44427,6 @@
       "status": "active",
       "to": "attack-on-zuwarah",
       "type": "reacted-to"
-    },
-    {
-      "authors": [
-        {
-          "github": null,
-          "name": "Claude (assistant draft, unreviewed)"
-        }
-      ],
-      "cites": [
-        "wikipedia-en"
-      ],
-      "created": "2026-12-21",
-      "from": "siege-of-vienna-1529",
-      "id": "siege-of-vienna-1529--second-turkish-siege-of-vienna--caused",
-      "kind": "edge",
-      "origin": {
-        "run": "m90-writer-A",
-        "tool": "assistant"
-      },
-      "review": {
-        "flags": [
-          "edge-drafted",
-          "queued"
-        ],
-        "status": "draft"
-      },
-      "revised": null,
-      "status": "active",
-      "to": "second-turkish-siege-of-vienna",
-      "type": "caused"
     },
     {
       "authors": [
