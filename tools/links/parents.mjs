@@ -3,7 +3,7 @@
 //
 //   node tools/links/parents.mjs [--data data] [--cache /tmp/oc-m104-cache]
 //                                [--out <queue.json>] [--top 50] [--budget 2000] [--maxlag 5]
-//                                [--date 2026-11-02] [--json]
+//                                [--date 2026-11-02] [--infobox] [--article-cache <dir>] [--json]
 //
 // The atlas holds about 3,100 active events that are part of nothing. Wikidata
 // often knows better: P361 ("part of") on the event, or P527 ("has part") on a
@@ -346,7 +346,7 @@ const rankFor = (parent) => `child-of:${parent}`.slice(0, 40);
 // The lane is the child's, or the parent's where the child's is not one the
 // atlas writes to (the queue admits only those). A child with neither is
 // skipped and counted. Ids run from 001 in each lane; writers take turns.
-export function buildItems(chosen, { byId, laneOf, sourcesOf = () => ['P361, part of'], date, planned }) {
+export function buildItems(chosen, { byId, laneOf, sourcesOf = () => [SOURCE_LABELS.P361], date, planned }) {
   const picked = new Set(chosen.map((c) => c.parent));
   const order = new Map(chosen.map((c, i) => [c.parent, i]));
   const children = new Map();
@@ -369,7 +369,8 @@ export function buildItems(chosen, { byId, laneOf, sourcesOf = () => ['P361, par
     serial.set(lane, n);
     const record = byId.get(child);
     const names = parents.map((p) => `"${byId.get(p).title}"`).join(' and ');
-    const sources = [...new Set(parents.flatMap((p) => sourcesOf(child, p)))].join(' and ');
+    const said = [...new Set(parents.flatMap((p) => sourcesOf(child, p)))];
+    const sources = said.map((x, i) => (i === 0 ? x : x.replace(/^The /, 'the '))).join(' and ');
     items.push({
       id: `${date}-${lane}-${String(n).padStart(3, '0')}`,
       planned,
@@ -380,7 +381,7 @@ export function buildItems(chosen, { byId, laneOf, sourcesOf = () => ['P361, par
       parents,
       edges: [],
       rank: rankFor(parents[0]),
-      why: `Wikidata (${sources}) puts this event inside ${names}. Its dates lie inside theirs at both ends, `
+      why: `${sources} ${said.length > 1 ? 'put' : 'puts'} this event inside ${names}. Its dates lie inside theirs at both ends, `
         + 'and it shares a lane, an actor or a place with them. It has no parent now.',
     });
   });
@@ -390,30 +391,62 @@ export function buildItems(chosen, { byId, laneOf, sourcesOf = () => ['P361, par
 // --- the command line -------------------------------------------------------
 
 export const USAGE = 'usage: node tools/links/parents.mjs [--data <dir>] [--cache <dir>] [--out <file>]'
-  + ' [--top 50] [--budget 2000] [--maxlag 5] [--date YYYY-MM-DD] [--json]';
+  + ' [--top 50] [--budget 2000] [--maxlag 5] [--date YYYY-MM-DD] [--infobox] [--article-cache <dir>] [--json]';
+
+// What an item's `why` calls each source.
+export const SOURCE_LABELS = Object.freeze({
+  P361: 'Wikidata (P361, part of)',
+  'P361-chain': 'Wikidata (P361, part of)',
+  P527: 'Wikidata (P527, has part)',
+  infobox: 'The infobox of its English Wikipedia article ("part of")',
+});
 
 export async function run({
   dataDir = path.join(ROOT, 'data'), cacheDir = DEFAULT_CACHE, top = DEFAULT_TOP, budget = DEFAULT_BUDGET,
   date = new Date().toISOString().slice(0, 10), maxlag = MAXLAG, fetcher = createWikidataFetcher({ budget }),
+  infobox = false, articleCache, wikipediaFetcher,
 } = {}) {
   const corpus = await loadCorpus(dataDir);
   const { events, byId, laneOf } = corpus;
   const children = candidateChildren(events);
   const known = await fetchEntities(firstIds(events), { fetcher, cacheDir, maxlag });
   const pairs = await offeredPairs(events, known, (ids) => fetchEntities(ids, { fetcher, cacheDir, maxlag }));
+  // M108: the "part of" field of each child's own infobox, as a second source.
+  // Its pairs join Wikidata's before the filters, so both meet the same ones.
+  let infoboxCounts = null;
+  if (infobox) {
+    const ib = await import('./infobox.mjs');
+    const heldBy = new Map(events.filter((r) => qidOf(r)).map((r) => [qidOf(r), r]));
+    const found = await ib.infoboxPairs(children, {
+      heldBy, eligible, dataDir, cacheDir: articleCache ?? ib.DEFAULT_CACHE,
+      ...(wikipediaFetcher ? { fetcher: wikipediaFetcher } : {}),
+    });
+    infoboxCounts = { ...found.counts, calls: found.calls };
+    for (const p of found.pairs) {
+      const same = pairs.find((q) => q.child === p.child && q.parent === p.parent);
+      if (same) { if (!same.sources.includes(ib.SOURCE)) same.sources.push(ib.SOURCE); } else pairs.push(p);
+    }
+    // A list or a timeline is not a whole that anything is part of, whichever
+    // source named it.
+    for (let i = pairs.length - 1; i >= 0; i -= 1) {
+      if (ib.NOT_A_PARENT.test(byId.get(pairs[i].parent)?.title ?? '')) pairs.splice(i, 1);
+    }
+    pairs.sort((a, b) => a.child.localeCompare(b.child) || a.parent.localeCompare(b.parent));
+  }
   const { counts, accepted, refused } = filterPairs(pairs, { byId, laneOf });
   const sourceOf = new Map(pairs.map((p) => [`${p.child}\u0000${p.parent}`, p.sources]));
   const chosen = topParents(accepted, top);
   const planned = `${new Date().toISOString().slice(0, 16)}Z`;
   const built = buildItems(chosen, {
     byId, laneOf, date, planned,
-    sourcesOf: (c, p) => (sourceOf.get(`${c}\u0000${p}`) ?? ['P361']).map((s) => (s === 'P527' ? 'P527, has part' : 'P361, part of')),
+    sourcesOf: (c, p) => [...new Set((sourceOf.get(`${c}\u0000${p}`) ?? ['P361']).map((s) => SOURCE_LABELS[s] ?? SOURCE_LABELS.P361))],
   });
   const bySource = {};
   for (const p of pairs) for (const s of p.sources) bySource[s] = (bySource[s] ?? 0) + 1;
   return {
     considered: children.length,
     askedWikidata: fetcher.calls,
+    infobox: infoboxCounts,
     bySource,
     counts,
     refused,
@@ -429,6 +462,8 @@ export function report(result) {
   const lines = [
     `Events with no parent that may be given one: ${result.considered}`,
     `Wikidata calls made (cached ones not counted): ${result.askedWikidata}`,
+    ...(result.infobox ? [`Infobox "part of": ${result.infobox.withField} of ${result.infobox.children} children have the field; `
+      + `${result.infobox.links} links, ${result.infobox.held} to a held event (Wikipedia calls made: ${result.infobox.calls})`] : []),
     `Pairs offered: ${c.offered} (${Object.entries(result.bySource).map(([k, v]) => `${k} ${v}`).join(', ')}; a pair can come from two)`,
     `  both ends dated: ${c.dated}`,
     `  child inside parent at both ends: ${c.insideBothEnds}`,
@@ -457,6 +492,8 @@ export async function main(argv) {
     else if (arg === '--date') opts.date = argv[++i];
     else if (arg === '--maxlag') opts.maxlag = Number(argv[++i]);
     else if (arg === '--json') asJson = true;
+    else if (arg === '--infobox') opts.infobox = true;
+    else if (arg === '--article-cache') opts.articleCache = path.resolve(argv[++i]);
     else { console.error(`unknown argument ${arg}\n${USAGE}`); return 2; }
   }
   const result = await run(opts);
@@ -470,5 +507,8 @@ export async function main(argv) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  process.exitCode = await main(process.argv.slice(2));
+  // Not a top-level await: `--infobox` imports ./infobox.mjs, which reaches
+  // this module again through ./edges.mjs, and that import would wait for
+  // this module to finish evaluating.
+  main(process.argv.slice(2)).then((code) => { process.exitCode = code; });
 }
